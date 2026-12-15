@@ -1,0 +1,3296 @@
+{
+  "created": "2026-12-13T21:13:16+09:00",
+  "k6_manifest_sha256": "8eccfbb9dc0e0c272c3f56b2b975c1a8deab5dba22e7ca86d9557fcf478b126a",
+  "models": [
+    "PP-Former",
+    "PatchTST",
+    "TimeBridge",
+    "TimeMixer",
+    "ModernTCN",
+    "iTransformer"
+  ],
+  "folds": [
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tuning_jobs": [
+    {
+      "id": "PP-Former_F2_c0_s0",
+      "model": "PP-Former",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F2_c0_s0",
+      "model": "PatchTST",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F2_c0_s0",
+      "model": "TimeBridge",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F2_c0_s0",
+      "model": "TimeMixer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F2_c0_s0",
+      "model": "ModernTCN",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F2_c0_s0",
+      "model": "iTransformer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F3_c0_s0",
+      "model": "PP-Former",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F3_c0_s0",
+      "model": "PatchTST",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F3_c0_s0",
+      "model": "TimeBridge",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F3_c0_s0",
+      "model": "TimeMixer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F3_c0_s0",
+      "model": "ModernTCN",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F3_c0_s0",
+      "model": "iTransformer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F4_c0_s0",
+      "model": "PP-Former",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F4_c0_s0",
+      "model": "PatchTST",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F4_c0_s0",
+      "model": "TimeBridge",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F4_c0_s0",
+      "model": "TimeMixer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F4_c0_s0",
+      "model": "ModernTCN",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F4_c0_s0",
+      "model": "iTransformer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F5_c0_s0",
+      "model": "PP-Former",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F5_c0_s0",
+      "model": "PatchTST",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F5_c0_s0",
+      "model": "TimeBridge",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F5_c0_s0",
+      "model": "TimeMixer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F5_c0_s0",
+      "model": "ModernTCN",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F5_c0_s0",
+      "model": "iTransformer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F2_c1_s0",
+      "model": "PP-Former",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F2_c1_s0",
+      "model": "PatchTST",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F2_c1_s0",
+      "model": "TimeBridge",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F2_c1_s0",
+      "model": "TimeMixer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F2_c1_s0",
+      "model": "ModernTCN",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F2_c1_s0",
+      "model": "iTransformer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F3_c1_s0",
+      "model": "PP-Former",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F3_c1_s0",
+      "model": "PatchTST",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F3_c1_s0",
+      "model": "TimeBridge",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F3_c1_s0",
+      "model": "TimeMixer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F3_c1_s0",
+      "model": "ModernTCN",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F3_c1_s0",
+      "model": "iTransformer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F4_c1_s0",
+      "model": "PP-Former",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F4_c1_s0",
+      "model": "PatchTST",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F4_c1_s0",
+      "model": "TimeBridge",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F4_c1_s0",
+      "model": "TimeMixer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F4_c1_s0",
+      "model": "ModernTCN",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F4_c1_s0",
+      "model": "iTransformer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F5_c1_s0",
+      "model": "PP-Former",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F5_c1_s0",
+      "model": "PatchTST",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F5_c1_s0",
+      "model": "TimeBridge",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F5_c1_s0",
+      "model": "TimeMixer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F5_c1_s0",
+      "model": "ModernTCN",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F5_c1_s0",
+      "model": "iTransformer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F2_c2_s0",
+      "model": "PP-Former",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F2_c2_s0",
+      "model": "PatchTST",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F2_c2_s0",
+      "model": "TimeBridge",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F2_c2_s0",
+      "model": "TimeMixer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F2_c2_s0",
+      "model": "ModernTCN",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F2_c2_s0",
+      "model": "iTransformer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F3_c2_s0",
+      "model": "PP-Former",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F3_c2_s0",
+      "model": "PatchTST",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F3_c2_s0",
+      "model": "TimeBridge",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F3_c2_s0",
+      "model": "TimeMixer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F3_c2_s0",
+      "model": "ModernTCN",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F3_c2_s0",
+      "model": "iTransformer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F4_c2_s0",
+      "model": "PP-Former",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F4_c2_s0",
+      "model": "PatchTST",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F4_c2_s0",
+      "model": "TimeBridge",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F4_c2_s0",
+      "model": "TimeMixer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F4_c2_s0",
+      "model": "ModernTCN",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F4_c2_s0",
+      "model": "iTransformer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F5_c2_s0",
+      "model": "PP-Former",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F5_c2_s0",
+      "model": "PatchTST",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F5_c2_s0",
+      "model": "TimeBridge",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F5_c2_s0",
+      "model": "TimeMixer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F5_c2_s0",
+      "model": "ModernTCN",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F5_c2_s0",
+      "model": "iTransformer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F2_c3_s0",
+      "model": "PP-Former",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c3",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F2_c3_s0",
+      "model": "PatchTST",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F2_c3_s0",
+      "model": "TimeBridge",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F2_c3_s0",
+      "model": "TimeMixer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F2_c3_s0",
+      "model": "ModernTCN",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F2_c3_s0",
+      "model": "iTransformer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F3_c3_s0",
+      "model": "PP-Former",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c3",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F3_c3_s0",
+      "model": "PatchTST",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F3_c3_s0",
+      "model": "TimeBridge",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F3_c3_s0",
+      "model": "TimeMixer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F3_c3_s0",
+      "model": "ModernTCN",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F3_c3_s0",
+      "model": "iTransformer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F4_c3_s0",
+      "model": "PP-Former",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c3",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F4_c3_s0",
+      "model": "PatchTST",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F4_c3_s0",
+      "model": "TimeBridge",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F4_c3_s0",
+      "model": "TimeMixer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F4_c3_s0",
+      "model": "ModernTCN",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F4_c3_s0",
+      "model": "iTransformer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F5_c3_s0",
+      "model": "PP-Former",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c3",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F5_c3_s0",
+      "model": "PatchTST",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F5_c3_s0",
+      "model": "TimeBridge",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F5_c3_s0",
+      "model": "TimeMixer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F5_c3_s0",
+      "model": "ModernTCN",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F5_c3_s0",
+      "model": "iTransformer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F2_c4_s0",
+      "model": "PP-Former",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F2_c4_s0",
+      "model": "PatchTST",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F2_c4_s0",
+      "model": "TimeBridge",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F2_c4_s0",
+      "model": "TimeMixer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F2_c4_s0",
+      "model": "ModernTCN",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F2_c4_s0",
+      "model": "iTransformer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F3_c4_s0",
+      "model": "PP-Former",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F3_c4_s0",
+      "model": "PatchTST",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F3_c4_s0",
+      "model": "TimeBridge",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F3_c4_s0",
+      "model": "TimeMixer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F3_c4_s0",
+      "model": "ModernTCN",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F3_c4_s0",
+      "model": "iTransformer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F4_c4_s0",
+      "model": "PP-Former",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F4_c4_s0",
+      "model": "PatchTST",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F4_c4_s0",
+      "model": "TimeBridge",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F4_c4_s0",
+      "model": "TimeMixer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F4_c4_s0",
+      "model": "ModernTCN",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F4_c4_s0",
+      "model": "iTransformer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F5_c4_s0",
+      "model": "PP-Former",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F5_c4_s0",
+      "model": "PatchTST",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F5_c4_s0",
+      "model": "TimeBridge",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F5_c4_s0",
+      "model": "TimeMixer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F5_c4_s0",
+      "model": "ModernTCN",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F5_c4_s0",
+      "model": "iTransformer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F2_c5_s0",
+      "model": "PP-Former",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F2_c5_s0",
+      "model": "PatchTST",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F2_c5_s0",
+      "model": "TimeBridge",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F2_c5_s0",
+      "model": "TimeMixer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F2_c5_s0",
+      "model": "ModernTCN",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F2_c5_s0",
+      "model": "iTransformer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F3_c5_s0",
+      "model": "PP-Former",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F3_c5_s0",
+      "model": "PatchTST",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F3_c5_s0",
+      "model": "TimeBridge",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F3_c5_s0",
+      "model": "TimeMixer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F3_c5_s0",
+      "model": "ModernTCN",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F3_c5_s0",
+      "model": "iTransformer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F4_c5_s0",
+      "model": "PP-Former",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F4_c5_s0",
+      "model": "PatchTST",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F4_c5_s0",
+      "model": "TimeBridge",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F4_c5_s0",
+      "model": "TimeMixer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F4_c5_s0",
+      "model": "ModernTCN",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F4_c5_s0",
+      "model": "iTransformer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F5_c5_s0",
+      "model": "PP-Former",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F5_c5_s0",
+      "model": "PatchTST",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F5_c5_s0",
+      "model": "TimeBridge",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F5_c5_s0",
+      "model": "TimeMixer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F5_c5_s0",
+      "model": "ModernTCN",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F5_c5_s0",
+      "model": "iTransformer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F2_c6_s0",
+      "model": "PP-Former",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F2_c6_s0",
+      "model": "PatchTST",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F2_c6_s0",
+      "model": "TimeBridge",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F2_c6_s0",
+      "model": "TimeMixer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F2_c6_s0",
+      "model": "ModernTCN",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F2_c6_s0",
+      "model": "iTransformer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F3_c6_s0",
+      "model": "PP-Former",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F3_c6_s0",
+      "model": "PatchTST",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F3_c6_s0",
+      "model": "TimeBridge",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F3_c6_s0",
+      "model": "TimeMixer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F3_c6_s0",
+      "model": "ModernTCN",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F3_c6_s0",
+      "model": "iTransformer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F4_c6_s0",
+      "model": "PP-Former",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F4_c6_s0",
+      "model": "PatchTST",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F4_c6_s0",
+      "model": "TimeBridge",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F4_c6_s0",
+      "model": "TimeMixer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F4_c6_s0",
+      "model": "ModernTCN",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F4_c6_s0",
+      "model": "iTransformer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F5_c6_s0",
+      "model": "PP-Former",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F5_c6_s0",
+      "model": "PatchTST",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F5_c6_s0",
+      "model": "TimeBridge",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F5_c6_s0",
+      "model": "TimeMixer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F5_c6_s0",
+      "model": "ModernTCN",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F5_c6_s0",
+      "model": "iTransformer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F2_c7_s0",
+      "model": "PP-Former",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F2_c7_s0",
+      "model": "PatchTST",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F2_c7_s0",
+      "model": "TimeBridge",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F2_c7_s0",
+      "model": "TimeMixer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F2_c7_s0",
+      "model": "ModernTCN",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F2_c7_s0",
+      "model": "iTransformer",
+      "fold": "F2",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F3_c7_s0",
+      "model": "PP-Former",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F3_c7_s0",
+      "model": "PatchTST",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F3_c7_s0",
+      "model": "TimeBridge",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F3_c7_s0",
+      "model": "TimeMixer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F3_c7_s0",
+      "model": "ModernTCN",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F3_c7_s0",
+      "model": "iTransformer",
+      "fold": "F3",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F4_c7_s0",
+      "model": "PP-Former",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F4_c7_s0",
+      "model": "PatchTST",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F4_c7_s0",
+      "model": "TimeBridge",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F4_c7_s0",
+      "model": "TimeMixer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F4_c7_s0",
+      "model": "ModernTCN",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F4_c7_s0",
+      "model": "iTransformer",
+      "fold": "F4",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_F5_c7_s0",
+      "model": "PP-Former",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_F5_c7_s0",
+      "model": "PatchTST",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_F5_c7_s0",
+      "model": "TimeBridge",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_F5_c7_s0",
+      "model": "TimeMixer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_F5_c7_s0",
+      "model": "ModernTCN",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_F5_c7_s0",
+      "model": "iTransformer",
+      "fold": "F5",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    }
+  ],
+  "hashes": {
+    "engine.py": "5a25accc52db325a75e028a7b35159c1c029b3a1ac119f229dba0234cf3ce3d2",
+    "launch.py": "bec9c4a2eb2c91cd565f5675867c11333ddd124435b878b1d3c9d18388c615c2",
+    "PROTOCOL_KO.md": "b33c7803388e9b90987ef3cd6ab4d0158db9d276448ee54549feae061a317d6a"
+  }
+}

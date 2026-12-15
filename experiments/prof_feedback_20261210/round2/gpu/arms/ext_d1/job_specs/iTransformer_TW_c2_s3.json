@@ -1,0 +1,1 @@
+{"id": "iTransformer_TW_c2_s3", "model": "iTransformer", "fold": "TW", "spec": {"candidate": "c2", "width": 64, "depth": 2, "dropout": 0.3, "lr": 0.001, "loss": "pinball", "source": null, "joint": false, "anchor": false}, "seed": 3}

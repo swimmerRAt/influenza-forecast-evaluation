@@ -1,0 +1,34 @@
+{
+  "france_ili.csv": {
+    "url": "https://www.sentiweb.fr/api/v1/datasets/rest/dataset?id=inc-3-PAY&span=all&$format=csv",
+    "final_url": "https://www.sentiweb.fr/api/v1/datasets/rest/dataset?id=inc-3-PAY&span=all&$format=csv",
+    "content_type": "text/csv;charset=ISO-8859-1",
+    "bytes": 99363,
+    "sha256": "d9ed64920d24168400434977554e84bab021b7ceb371f932808b90b9c65dc774",
+    "checked_date": "2026-11-22"
+  },
+  "portugal_daily.csv": {
+    "url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/atendimentos-nos-csp-gripe/exports/csv?lang=en&timezone=UTC&use_labels=false&delimiter=%2C",
+    "final_url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/atendimentos-nos-csp-gripe/exports/csv?lang=en&timezone=UTC&use_labels=false&delimiter=%2C",
+    "content_type": "text/csv; charset=utf-8",
+    "bytes": 885261,
+    "sha256": "99b3a00eef98f7af47844ff2698ab2b3a76ad508426a2e2406776e03cbe46066",
+    "checked_date": "2026-11-22"
+  },
+  "hongkong_2026.html": {
+    "url": "https://www.chp.gov.hk/en/statistics/data/10/26/44/292/7105.html?f=486",
+    "final_url": "https://www.chp.gov.hk/en/statistics/data/10/26/44/292/7105.html?f=486",
+    "content_type": "text/html",
+    "bytes": 35121,
+    "sha256": "d87a1613ec888695a2593a3922ef7dbbe5768b72cb6a6fec45a7d7624c1d963a",
+    "checked_date": "2026-11-22"
+  },
+  "canada_explore.html": {
+    "url": "https://health-infobase.canada.ca/respiratory-virus-surveillance/explore.html",
+    "final_url": "https://health-infobase.canada.ca/respiratory-virus-surveillance/explore.html",
+    "content_type": "text/html",
+    "bytes": 53229,
+    "sha256": "8320dce3b42dd67cb90487866a7e653de2cc9d077308b734f4b50b3c62097c1a",
+    "checked_date": "2026-11-22"
+  }
+}

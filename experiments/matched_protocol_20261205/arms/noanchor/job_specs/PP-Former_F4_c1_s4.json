@@ -1,0 +1,17 @@
+{
+  "id": "PP-Former_F4_c1_s4",
+  "model": "PP-Former",
+  "fold": "F4",
+  "spec": {
+    "candidate": "c1",
+    "width": 64,
+    "depth": 3,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "loss": "pinball",
+    "source": "bignh",
+    "joint": false,
+    "anchor": false
+  },
+  "seed": 4
+}

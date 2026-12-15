@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "part": "all",
+  "baseline_reproduced": true,
+  "keys_targets_sd_matched": true,
+  "test_prediction_hashes_verified": true,
+  "completed": "2026-12-05T21:42:32.802425+09:00",
+  "report_code_sha256": "f4d0770500c1159d51be2f41f94fc34f36a0beb7831e44066c53f324ab9847b3"
+}

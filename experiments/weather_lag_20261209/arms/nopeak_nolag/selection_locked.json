@@ -1,0 +1,25 @@
+{
+ "evaluation_jobs": [
+  "PP-Former_F2_c5_s0",
+  "PP-Former_F2_c5_s1",
+  "PP-Former_F2_c5_s2",
+  "PP-Former_F2_c5_s3",
+  "PP-Former_F2_c5_s4",
+  "PP-Former_F3_c6_s0",
+  "PP-Former_F3_c6_s1",
+  "PP-Former_F3_c6_s2",
+  "PP-Former_F3_c6_s3",
+  "PP-Former_F3_c6_s4",
+  "PP-Former_F4_c7_s0",
+  "PP-Former_F4_c7_s1",
+  "PP-Former_F4_c7_s2",
+  "PP-Former_F4_c7_s3",
+  "PP-Former_F4_c7_s4",
+  "PP-Former_F5_c7_s0",
+  "PP-Former_F5_c7_s1",
+  "PP-Former_F5_c7_s2",
+  "PP-Former_F5_c7_s3",
+  "PP-Former_F5_c7_s4"
+ ],
+ "source": "locked selections of the paper run"
+}

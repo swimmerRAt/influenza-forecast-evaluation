@@ -1,0 +1,421 @@
+subset,horizon,model,model_code,smae,rank12,n_points,weather
+all,all,PP-Former,PP-Former,0.54644478296681,1,4690,completed-week
+all,all,PatchTST,PatchTST,0.6155960154733606,5,4690,completed-week
+all,all,TimeMixer,TimeMixer,0.6042963203229041,3,4690,completed-week
+all,all,TimeBridge,TimeBridge,0.6693520424681019,9,4690,completed-week
+all,all,iTransformer,iTransformer,0.6513598193959679,7,4690,completed-week
+all,all,ModernTCN,ModernTCN,0.6795392061128822,10,4690,completed-week
+all,all,Persistence,Persistence,0.6416498610199136,6,4690,n/a (ILI only)
+all,all,Seasonal naive,Seasonal naive,0.9064209262242968,12,4690,n/a (ILI only)
+all,all,Historical seasonal mean,Climatology,0.6615577478092681,8,4690,n/a (ILI only)
+all,all,Log-scale AR,AR (log),0.5843747617290946,2,4690,n/a (ILI only)
+all,all,Seasonal AR,Seasonal AR,0.7332857135906832,11,4690,n/a (ILI only)
+all,all,Analog,Analog,0.6052014514631419,4,4690,n/a (ILI only)
+all,1,PP-Former,PP-Former,0.4110517635019464,1,1183,completed-week
+all,1,PatchTST,PatchTST,0.4459702703090944,4,1183,completed-week
+all,1,TimeMixer,TimeMixer,0.4196096887318865,2,1183,completed-week
+all,1,TimeBridge,TimeBridge,0.5119150681618438,9,1183,completed-week
+all,1,iTransformer,iTransformer,0.4961754103916133,8,1183,completed-week
+all,1,ModernTCN,ModernTCN,0.47585923383470463,7,1183,completed-week
+all,1,Persistence,Persistence,0.45215474905184727,6,1183,n/a (ILI only)
+all,1,Seasonal naive,Seasonal naive,0.9049166377628624,12,1183,n/a (ILI only)
+all,1,Historical seasonal mean,Climatology,0.660108755235942,11,1183,n/a (ILI only)
+all,1,Log-scale AR,AR (log),0.44408099545153745,3,1183,n/a (ILI only)
+all,1,Seasonal AR,Seasonal AR,0.5786650234541538,10,1183,n/a (ILI only)
+all,1,Analog,Analog,0.45015339059180903,5,1183,n/a (ILI only)
+all,2,PP-Former,PP-Former,0.5115628672059311,1,1176,completed-week
+all,2,PatchTST,PatchTST,0.5746921561146551,4,1176,completed-week
+all,2,TimeMixer,TimeMixer,0.5595715275776507,3,1176,completed-week
+all,2,TimeBridge,TimeBridge,0.6398106430808481,8,1176,completed-week
+all,2,iTransformer,iTransformer,0.6110779634223604,7,1176,completed-week
+all,2,ModernTCN,ModernTCN,0.6456518410041931,9,1176,completed-week
+all,2,Persistence,Persistence,0.58867579811795,6,1176,n/a (ILI only)
+all,2,Seasonal naive,Seasonal naive,0.906037181363661,12,1176,n/a (ILI only)
+all,2,Historical seasonal mean,Climatology,0.6611935627931108,10,1176,n/a (ILI only)
+all,2,Log-scale AR,AR (log),0.5507198951267716,2,1176,n/a (ILI only)
+all,2,Seasonal AR,Seasonal AR,0.7144330962671458,11,1176,n/a (ILI only)
+all,2,Analog,Analog,0.5756827135790162,5,1176,n/a (ILI only)
+all,3,PP-Former,PP-Former,0.5966860001184102,1,1169,completed-week
+all,3,PatchTST,PatchTST,0.6752624579362204,6,1169,completed-week
+all,3,TimeMixer,TimeMixer,0.6750890583636621,5,1169,completed-week
+all,3,TimeBridge,TimeBridge,0.7278858568112087,9,1169,completed-week
+all,3,iTransformer,iTransformer,0.7128665464030659,8,1169,completed-week
+all,3,ModernTCN,ModernTCN,0.7633535761575366,10,1169,completed-week
+all,3,Persistence,Persistence,0.7114728119018242,7,1169,n/a (ILI only)
+all,3,Seasonal naive,Seasonal naive,0.9070793744554764,12,1169,n/a (ILI only)
+all,3,Historical seasonal mean,Climatology,0.6621983576997321,3,1169,n/a (ILI only)
+all,3,Log-scale AR,AR (log),0.6378633815746383,2,1169,n/a (ILI only)
+all,3,Seasonal AR,Seasonal AR,0.7975813398866349,11,1169,n/a (ILI only)
+all,3,Analog,Analog,0.668293654004855,4,1169,n/a (ILI only)
+all,4,PP-Former,PP-Former,0.6664785010409522,2,1162,completed-week
+all,4,PatchTST,PatchTST,0.7664591775334728,6,1162,completed-week
+all,4,TimeMixer,TimeMixer,0.7629150066184174,5,1162,completed-week
+all,4,TimeBridge,TimeBridge,0.7977966018185065,8,1162,completed-week
+all,4,iTransformer,iTransformer,0.785319357366832,7,1162,completed-week
+all,4,ModernTCN,ModernTCN,0.8332921734550948,10,1162,completed-week
+all,4,Persistence,Persistence,0.814296085008033,9,1162,n/a (ILI only)
+all,4,Seasonal naive,Seasonal naive,0.9076505113151876,12,1162,n/a (ILI only)
+all,4,Historical seasonal mean,Climatology,0.6627303155082876,1,1162,n/a (ILI only)
+all,4,Log-scale AR,AR (log),0.7048347747634316,3,1162,n/a (ILI only)
+all,4,Seasonal AR,Seasonal AR,0.8424633947547979,11,1162,n/a (ILI only)
+all,4,Analog,Analog,0.7266760476768872,4,1162,n/a (ILI only)
+high_activity_testq90_ge,all,PP-Former,PP-Former,1.614758227677131,1,536,completed-week
+high_activity_testq90_ge,all,PatchTST,PatchTST,1.9282642007508175,10,536,completed-week
+high_activity_testq90_ge,all,TimeMixer,TimeMixer,1.636459908838218,3,536,completed-week
+high_activity_testq90_ge,all,TimeBridge,TimeBridge,1.7264597717563328,5,536,completed-week
+high_activity_testq90_ge,all,iTransformer,iTransformer,2.0081391823847903,11,536,completed-week
+high_activity_testq90_ge,all,ModernTCN,ModernTCN,1.7861075105609103,6,536,completed-week
+high_activity_testq90_ge,all,Persistence,Persistence,1.8560068123207976,9,536,n/a (ILI only)
+high_activity_testq90_ge,all,Seasonal naive,Seasonal naive,1.846533389412289,7,536,n/a (ILI only)
+high_activity_testq90_ge,all,Historical seasonal mean,Climatology,1.6275386765800808,2,536,n/a (ILI only)
+high_activity_testq90_ge,all,Log-scale AR,AR (log),2.1017355331942253,12,536,n/a (ILI only)
+high_activity_testq90_ge,all,Seasonal AR,Seasonal AR,1.6789756500140527,4,536,n/a (ILI only)
+high_activity_testq90_ge,all,Analog,Analog,1.8487292199893146,8,536,n/a (ILI only)
+high_activity_testq90_ge,1,PP-Former,PP-Former,1.0451426615510242,2,134,completed-week
+high_activity_testq90_ge,1,PatchTST,PatchTST,1.2426219382990134,6,134,completed-week
+high_activity_testq90_ge,1,TimeMixer,TimeMixer,1.0391509371865673,1,134,completed-week
+high_activity_testq90_ge,1,TimeBridge,TimeBridge,1.1772793768068806,3,134,completed-week
+high_activity_testq90_ge,1,iTransformer,iTransformer,1.3308538047801663,9,134,completed-week
+high_activity_testq90_ge,1,ModernTCN,ModernTCN,1.223141977307208,5,134,completed-week
+high_activity_testq90_ge,1,Persistence,Persistence,1.2511005101746027,7,134,n/a (ILI only)
+high_activity_testq90_ge,1,Seasonal naive,Seasonal naive,1.846533389412289,12,134,n/a (ILI only)
+high_activity_testq90_ge,1,Historical seasonal mean,Climatology,1.6275386765800808,11,134,n/a (ILI only)
+high_activity_testq90_ge,1,Log-scale AR,AR (log),1.4916930385814737,10,134,n/a (ILI only)
+high_activity_testq90_ge,1,Seasonal AR,Seasonal AR,1.2195823300660924,4,134,n/a (ILI only)
+high_activity_testq90_ge,1,Analog,Analog,1.286251199788258,8,134,n/a (ILI only)
+high_activity_testq90_ge,2,PP-Former,PP-Former,1.4447521937460719,1,134,completed-week
+high_activity_testq90_ge,2,PatchTST,PatchTST,1.749389060892347,7,134,completed-week
+high_activity_testq90_ge,2,TimeMixer,TimeMixer,1.511115115139388,2,134,completed-week
+high_activity_testq90_ge,2,TimeBridge,TimeBridge,1.536473939078059,3,134,completed-week
+high_activity_testq90_ge,2,iTransformer,iTransformer,1.9036637039875786,11,134,completed-week
+high_activity_testq90_ge,2,ModernTCN,ModernTCN,1.6791552832241425,6,134,completed-week
+high_activity_testq90_ge,2,Persistence,Persistence,1.7636972990708548,8,134,n/a (ILI only)
+high_activity_testq90_ge,2,Seasonal naive,Seasonal naive,1.846533389412289,10,134,n/a (ILI only)
+high_activity_testq90_ge,2,Historical seasonal mean,Climatology,1.6275386765800808,4,134,n/a (ILI only)
+high_activity_testq90_ge,2,Log-scale AR,AR (log),2.0167550535230285,12,134,n/a (ILI only)
+high_activity_testq90_ge,2,Seasonal AR,Seasonal AR,1.6305362729097648,5,134,n/a (ILI only)
+high_activity_testq90_ge,2,Analog,Analog,1.768623982975674,9,134,n/a (ILI only)
+high_activity_testq90_ge,3,PP-Former,PP-Former,1.863180218198767,3,134,completed-week
+high_activity_testq90_ge,3,PatchTST,PatchTST,2.2625745254252303,10,134,completed-week
+high_activity_testq90_ge,3,TimeMixer,TimeMixer,1.8683256735338492,4,134,completed-week
+high_activity_testq90_ge,3,TimeBridge,TimeBridge,1.964997924636222,6,134,completed-week
+high_activity_testq90_ge,3,iTransformer,iTransformer,2.3118428012233867,11,134,completed-week
+high_activity_testq90_ge,3,ModernTCN,ModernTCN,2.0037714590634486,7,134,completed-week
+high_activity_testq90_ge,3,Persistence,Persistence,2.11193372725013,9,134,n/a (ILI only)
+high_activity_testq90_ge,3,Seasonal naive,Seasonal naive,1.846533389412289,2,134,n/a (ILI only)
+high_activity_testq90_ge,3,Historical seasonal mean,Climatology,1.6275386765800808,1,134,n/a (ILI only)
+high_activity_testq90_ge,3,Log-scale AR,AR (log),2.3639464909545667,12,134,n/a (ILI only)
+high_activity_testq90_ge,3,Seasonal AR,Seasonal AR,1.8780249640997178,5,134,n/a (ILI only)
+high_activity_testq90_ge,3,Analog,Analog,2.1058844796373912,8,134,n/a (ILI only)
+high_activity_testq90_ge,4,PP-Former,PP-Former,2.1059578372126606,4,134,completed-week
+high_activity_testq90_ge,4,PatchTST,PatchTST,2.45847127838668,10,134,completed-week
+high_activity_testq90_ge,4,TimeMixer,TimeMixer,2.1272479094930663,5,134,completed-week
+high_activity_testq90_ge,4,TimeBridge,TimeBridge,2.22708784650417,6,134,completed-week
+high_activity_testq90_ge,4,iTransformer,iTransformer,2.4861964195480297,11,134,completed-week
+high_activity_testq90_ge,4,ModernTCN,ModernTCN,2.238361322648843,8,134,completed-week
+high_activity_testq90_ge,4,Persistence,Persistence,2.2972957127876046,9,134,n/a (ILI only)
+high_activity_testq90_ge,4,Seasonal naive,Seasonal naive,1.846533389412289,2,134,n/a (ILI only)
+high_activity_testq90_ge,4,Historical seasonal mean,Climatology,1.6275386765800808,1,134,n/a (ILI only)
+high_activity_testq90_ge,4,Log-scale AR,AR (log),2.534547549717834,12,134,n/a (ILI only)
+high_activity_testq90_ge,4,Seasonal AR,Seasonal AR,1.9877590329806356,3,134,n/a (ILI only)
+high_activity_testq90_ge,4,Analog,Analog,2.2341572175559357,7,134,n/a (ILI only)
+high_activity_testq90_strict_gt,all,PP-Former,PP-Former,1.7417977179413464,2,444,completed-week
+high_activity_testq90_strict_gt,all,PatchTST,PatchTST,2.0535342365509157,10,444,completed-week
+high_activity_testq90_strict_gt,all,TimeMixer,TimeMixer,1.7596371745587525,3,444,completed-week
+high_activity_testq90_strict_gt,all,TimeBridge,TimeBridge,1.8602630511012657,5,444,completed-week
+high_activity_testq90_strict_gt,all,iTransformer,iTransformer,2.1336466510487937,11,444,completed-week
+high_activity_testq90_strict_gt,all,ModernTCN,ModernTCN,1.926964125841614,7,444,completed-week
+high_activity_testq90_strict_gt,all,Persistence,Persistence,1.939923807002772,8,444,n/a (ILI only)
+high_activity_testq90_strict_gt,all,Seasonal naive,Seasonal naive,1.896829517184007,6,444,n/a (ILI only)
+high_activity_testq90_strict_gt,all,Historical seasonal mean,Climatology,1.659252783021394,1,444,n/a (ILI only)
+high_activity_testq90_strict_gt,all,Log-scale AR,AR (log),2.2323480855851683,12,444,n/a (ILI only)
+high_activity_testq90_strict_gt,all,Seasonal AR,Seasonal AR,1.78044435230346,4,444,n/a (ILI only)
+high_activity_testq90_strict_gt,all,Analog,Analog,1.948521757088958,9,444,n/a (ILI only)
+high_activity_testq90_strict_gt,1,PP-Former,PP-Former,1.1338788814700909,1,111,completed-week
+high_activity_testq90_strict_gt,1,PatchTST,PatchTST,1.3492317427720968,7,111,completed-week
+high_activity_testq90_strict_gt,1,TimeMixer,TimeMixer,1.1402792613035353,2,111,completed-week
+high_activity_testq90_strict_gt,1,TimeBridge,TimeBridge,1.2957163583398947,3,111,completed-week
+high_activity_testq90_strict_gt,1,iTransformer,iTransformer,1.4555223327586309,9,111,completed-week
+high_activity_testq90_strict_gt,1,ModernTCN,ModernTCN,1.346070899640234,6,111,completed-week
+high_activity_testq90_strict_gt,1,Persistence,Persistence,1.3007576843252735,4,111,n/a (ILI only)
+high_activity_testq90_strict_gt,1,Seasonal naive,Seasonal naive,1.896829517184007,12,111,n/a (ILI only)
+high_activity_testq90_strict_gt,1,Historical seasonal mean,Climatology,1.659252783021394,11,111,n/a (ILI only)
+high_activity_testq90_strict_gt,1,Log-scale AR,AR (log),1.6014062491690302,10,111,n/a (ILI only)
+high_activity_testq90_strict_gt,1,Seasonal AR,Seasonal AR,1.308206048165857,5,111,n/a (ILI only)
+high_activity_testq90_strict_gt,1,Analog,Analog,1.3793268742030391,8,111,n/a (ILI only)
+high_activity_testq90_strict_gt,2,PP-Former,PP-Former,1.5648781998703347,1,111,completed-week
+high_activity_testq90_strict_gt,2,PatchTST,PatchTST,1.8757369842354197,9,111,completed-week
+high_activity_testq90_strict_gt,2,TimeMixer,TimeMixer,1.6336285397846981,2,111,completed-week
+high_activity_testq90_strict_gt,2,TimeBridge,TimeBridge,1.6581452872021905,3,111,completed-week
+high_activity_testq90_strict_gt,2,iTransformer,iTransformer,2.005180310204932,11,111,completed-week
+high_activity_testq90_strict_gt,2,ModernTCN,ModernTCN,1.8188227334867069,7,111,completed-week
+high_activity_testq90_strict_gt,2,Persistence,Persistence,1.8069377754892506,6,111,n/a (ILI only)
+high_activity_testq90_strict_gt,2,Seasonal naive,Seasonal naive,1.896829517184007,10,111,n/a (ILI only)
+high_activity_testq90_strict_gt,2,Historical seasonal mean,Climatology,1.659252783021394,4,111,n/a (ILI only)
+high_activity_testq90_strict_gt,2,Log-scale AR,AR (log),2.131595579304025,12,111,n/a (ILI only)
+high_activity_testq90_strict_gt,2,Seasonal AR,Seasonal AR,1.7417435578739204,5,111,n/a (ILI only)
+high_activity_testq90_strict_gt,2,Analog,Analog,1.8598002970959613,8,111,n/a (ILI only)
+high_activity_testq90_strict_gt,3,PP-Former,PP-Former,2.0014570936683542,5,111,completed-week
+high_activity_testq90_strict_gt,3,PatchTST,PatchTST,2.3884557470319536,10,111,completed-week
+high_activity_testq90_strict_gt,3,TimeMixer,TimeMixer,1.9947654151741925,4,111,completed-week
+high_activity_testq90_strict_gt,3,TimeBridge,TimeBridge,2.108038678637107,6,111,completed-week
+high_activity_testq90_strict_gt,3,iTransformer,iTransformer,2.4213457644203507,11,111,completed-week
+high_activity_testq90_strict_gt,3,ModernTCN,ModernTCN,2.1445793901986008,7,111,completed-week
+high_activity_testq90_strict_gt,3,Persistence,Persistence,2.202345979373851,9,111,n/a (ILI only)
+high_activity_testq90_strict_gt,3,Seasonal naive,Seasonal naive,1.896829517184007,2,111,n/a (ILI only)
+high_activity_testq90_strict_gt,3,Historical seasonal mean,Climatology,1.659252783021394,1,111,n/a (ILI only)
+high_activity_testq90_strict_gt,3,Log-scale AR,AR (log),2.495305924007995,12,111,n/a (ILI only)
+high_activity_testq90_strict_gt,3,Seasonal AR,Seasonal AR,1.9870734211872239,3,111,n/a (ILI only)
+high_activity_testq90_strict_gt,3,Analog,Analog,2.19749984408016,8,111,n/a (ILI only)
+high_activity_testq90_strict_gt,4,PP-Former,PP-Former,2.2669766967566063,4,111,completed-week
+high_activity_testq90_strict_gt,4,PatchTST,PatchTST,2.6007124721641937,10,111,completed-week
+high_activity_testq90_strict_gt,4,TimeMixer,TimeMixer,2.2698754819725835,5,111,completed-week
+high_activity_testq90_strict_gt,4,TimeBridge,TimeBridge,2.37915188022587,7,111,completed-week
+high_activity_testq90_strict_gt,4,iTransformer,iTransformer,2.6525381968112614,11,111,completed-week
+high_activity_testq90_strict_gt,4,ModernTCN,ModernTCN,2.3983834800409145,8,111,completed-week
+high_activity_testq90_strict_gt,4,Persistence,Persistence,2.449653788822714,9,111,n/a (ILI only)
+high_activity_testq90_strict_gt,4,Seasonal naive,Seasonal naive,1.896829517184007,2,111,n/a (ILI only)
+high_activity_testq90_strict_gt,4,Historical seasonal mean,Climatology,1.659252783021394,1,111,n/a (ILI only)
+high_activity_testq90_strict_gt,4,Log-scale AR,AR (log),2.7010845898596236,12,111,n/a (ILI only)
+high_activity_testq90_strict_gt,4,Seasonal AR,Seasonal AR,2.084754381986839,3,111,n/a (ILI only)
+high_activity_testq90_strict_gt,4,Analog,Analog,2.3574600129766723,6,111,n/a (ILI only)
+high_activity_testq90_ties,all,PP-Former,PP-Former,0.6533265919312743,1,92,completed-week
+high_activity_testq90_ties,all,PatchTST,PatchTST,1.0270897408313866,8,92,completed-week
+high_activity_testq90_ties,all,TimeMixer,TimeMixer,0.7536460760376217,3,92,completed-week
+high_activity_testq90_ties,all,TimeBridge,TimeBridge,0.7608401843977856,4,92,completed-week
+high_activity_testq90_ties,all,iTransformer,iTransformer,1.0938037242876957,10,92,completed-week
+high_activity_testq90_ties,all,ModernTCN,ModernTCN,0.76632868519088,5,92,completed-week
+high_activity_testq90_ties,all,Persistence,Persistence,1.175092690374531,12,92,n/a (ILI only)
+high_activity_testq90_ties,all,Seasonal naive,Seasonal naive,0.838306964990268,6,92,n/a (ILI only)
+high_activity_testq90_ties,all,Historical seasonal mean,Climatology,0.8890496617555623,7,92,n/a (ILI only)
+high_activity_testq90_ties,all,Log-scale AR,AR (log),1.1412210720637408,11,92,n/a (ILI only)
+high_activity_testq90_ties,all,Seasonal AR,Seasonal AR,0.6952311194319862,2,92,n/a (ILI only)
+high_activity_testq90_ties,all,Analog,Analog,1.0841536318848841,9,92,n/a (ILI only)
+high_activity_testq90_ties,1,PP-Former,PP-Former,0.4967482680126487,2,23,completed-week
+high_activity_testq90_ties,1,PatchTST,PatchTST,0.6510385506294264,6,23,completed-week
+high_activity_testq90_ties,1,TimeMixer,TimeMixer,0.5390042055632481,5,23,completed-week
+high_activity_testq90_ties,1,TimeBridge,TimeBridge,0.5048748235985159,4,23,completed-week
+high_activity_testq90_ties,1,iTransformer,iTransformer,0.7310413679946969,7,23,completed-week
+high_activity_testq90_ties,1,ModernTCN,ModernTCN,0.49982345624250674,3,23,completed-week
+high_activity_testq90_ties,1,Persistence,Persistence,0.9959256104297246,12,23,n/a (ILI only)
+high_activity_testq90_ties,1,Seasonal naive,Seasonal naive,0.838306964990268,8,23,n/a (ILI only)
+high_activity_testq90_ties,1,Historical seasonal mean,Climatology,0.8890496617555623,11,23,n/a (ILI only)
+high_activity_testq90_ties,1,Log-scale AR,AR (log),0.8751878106772836,10,23,n/a (ILI only)
+high_activity_testq90_ties,1,Seasonal AR,Seasonal AR,0.4722931199137588,1,23,n/a (ILI only)
+high_activity_testq90_ties,1,Analog,Analog,0.8419403440574782,9,23,n/a (ILI only)
+high_activity_testq90_ties,2,PP-Former,PP-Former,0.6082082226262502,1,23,completed-week
+high_activity_testq90_ties,2,PatchTST,PatchTST,0.9472819732680319,8,23,completed-week
+high_activity_testq90_ties,2,TimeMixer,TimeMixer,0.7293720660459294,3,23,completed-week
+high_activity_testq90_ties,2,TimeBridge,TimeBridge,0.7733049305956011,4,23,completed-week
+high_activity_testq90_ties,2,iTransformer,iTransformer,1.1978307075176584,10,23,completed-week
+high_activity_testq90_ties,2,ModernTCN,ModernTCN,0.8077032234969604,5,23,completed-week
+high_activity_testq90_ties,2,Persistence,Persistence,1.3952634788340894,12,23,n/a (ILI only)
+high_activity_testq90_ties,2,Seasonal naive,Seasonal naive,0.838306964990268,6,23,n/a (ILI only)
+high_activity_testq90_ties,2,Historical seasonal mean,Climatology,0.8890496617555623,7,23,n/a (ILI only)
+high_activity_testq90_ties,2,Log-scale AR,AR (log),1.2035735918575254,11,23,n/a (ILI only)
+high_activity_testq90_ties,2,Seasonal AR,Seasonal AR,0.6141876369704715,2,23,n/a (ILI only)
+high_activity_testq90_ties,2,Analog,Analog,1.1546448413950243,9,23,n/a (ILI only)
+high_activity_testq90_ties,3,PP-Former,PP-Former,0.7444164706073796,1,23,completed-week
+high_activity_testq90_ties,3,PatchTST,PatchTST,1.280509172322596,9,23,completed-week
+high_activity_testq90_ties,3,TimeMixer,TimeMixer,0.862310600249616,5,23,completed-week
+high_activity_testq90_ties,3,TimeBridge,TimeBridge,0.8511167107865351,4,23,completed-week
+high_activity_testq90_ties,3,iTransformer,iTransformer,1.3702873273514753,12,23,completed-week
+high_activity_testq90_ties,3,ModernTCN,ModernTCN,0.8703062298797085,6,23,completed-week
+high_activity_testq90_ties,3,Persistence,Persistence,1.3054540752082289,11,23,n/a (ILI only)
+high_activity_testq90_ties,3,Seasonal naive,Seasonal naive,0.838306964990268,3,23,n/a (ILI only)
+high_activity_testq90_ties,3,Historical seasonal mean,Climatology,0.8890496617555623,7,23,n/a (ILI only)
+high_activity_testq90_ties,3,Log-scale AR,AR (log),1.302462607866798,10,23,n/a (ILI only)
+high_activity_testq90_ties,3,Seasonal AR,Seasonal AR,0.7651830160740151,2,23,n/a (ILI only)
+high_activity_testq90_ties,3,Analog,Analog,1.2621478700927045,8,23,n/a (ILI only)
+high_activity_testq90_ties,4,PP-Former,PP-Former,0.7639334064788189,1,23,completed-week
+high_activity_testq90_ties,4,PatchTST,PatchTST,1.229529267105492,12,23,completed-week
+high_activity_testq90_ties,4,TimeMixer,TimeMixer,0.8838974322916932,3,23,completed-week
+high_activity_testq90_ties,4,TimeBridge,TimeBridge,0.9140642726104903,6,23,completed-week
+high_activity_testq90_ties,4,iTransformer,iTransformer,1.0760554942869511,9,23,completed-week
+high_activity_testq90_ties,4,ModernTCN,ModernTCN,0.8874818311443446,4,23,completed-week
+high_activity_testq90_ties,4,Persistence,Persistence,1.0037275970260804,8,23,n/a (ILI only)
+high_activity_testq90_ties,4,Seasonal naive,Seasonal naive,0.838306964990268,2,23,n/a (ILI only)
+high_activity_testq90_ties,4,Historical seasonal mean,Climatology,0.8890496617555623,5,23,n/a (ILI only)
+high_activity_testq90_ties,4,Log-scale AR,AR (log),1.1836602778533563,11,23,n/a (ILI only)
+high_activity_testq90_ties,4,Seasonal AR,Seasonal AR,0.9292607047696996,7,23,n/a (ILI only)
+high_activity_testq90_ties,4,Analog,Analog,1.0778814719943297,10,23,n/a (ILI only)
+high_activity_trainq90_ge,all,PP-Former,PP-Former,1.6472825206228348,3,676,completed-week
+high_activity_trainq90_ge,all,PatchTST,PatchTST,1.9617869589865047,9,676,completed-week
+high_activity_trainq90_ge,all,TimeMixer,TimeMixer,1.8387373777707867,6,676,completed-week
+high_activity_trainq90_ge,all,TimeBridge,TimeBridge,1.956070985483747,8,676,completed-week
+high_activity_trainq90_ge,all,iTransformer,iTransformer,2.0381207300931248,11,676,completed-week
+high_activity_trainq90_ge,all,ModernTCN,ModernTCN,2.0548108324905963,12,676,completed-week
+high_activity_trainq90_ge,all,Persistence,Persistence,1.8580030634717144,7,676,n/a (ILI only)
+high_activity_trainq90_ge,all,Seasonal naive,Seasonal naive,1.607774346394413,2,676,n/a (ILI only)
+high_activity_trainq90_ge,all,Historical seasonal mean,Climatology,1.3285371650295525,1,676,n/a (ILI only)
+high_activity_trainq90_ge,all,Log-scale AR,AR (log),2.036614728816526,10,676,n/a (ILI only)
+high_activity_trainq90_ge,all,Seasonal AR,Seasonal AR,1.7323091263562882,4,676,n/a (ILI only)
+high_activity_trainq90_ge,all,Analog,Analog,1.7705835622690826,5,676,n/a (ILI only)
+high_activity_trainq90_ge,1,PP-Former,PP-Former,1.1611316969006231,1,169,completed-week
+high_activity_trainq90_ge,1,PatchTST,PatchTST,1.4013487517851124,7,169,completed-week
+high_activity_trainq90_ge,1,TimeMixer,TimeMixer,1.3041434147869437,2,169,completed-week
+high_activity_trainq90_ge,1,TimeBridge,TimeBridge,1.4965901727972646,9,169,completed-week
+high_activity_trainq90_ge,1,iTransformer,iTransformer,1.5736884092377383,11,169,completed-week
+high_activity_trainq90_ge,1,ModernTCN,ModernTCN,1.4745383235924348,8,169,completed-week
+high_activity_trainq90_ge,1,Persistence,Persistence,1.384981063258674,5,169,n/a (ILI only)
+high_activity_trainq90_ge,1,Seasonal naive,Seasonal naive,1.607774346394413,12,169,n/a (ILI only)
+high_activity_trainq90_ge,1,Historical seasonal mean,Climatology,1.3285371650295525,3,169,n/a (ILI only)
+high_activity_trainq90_ge,1,Log-scale AR,AR (log),1.5546270737346375,10,169,n/a (ILI only)
+high_activity_trainq90_ge,1,Seasonal AR,Seasonal AR,1.389916185967358,6,169,n/a (ILI only)
+high_activity_trainq90_ge,1,Analog,Analog,1.362408278664761,4,169,n/a (ILI only)
+high_activity_trainq90_ge,2,PP-Former,PP-Former,1.5644313895693727,2,169,completed-week
+high_activity_trainq90_ge,2,PatchTST,PatchTST,1.8695660733684396,8,169,completed-week
+high_activity_trainq90_ge,2,TimeMixer,TimeMixer,1.7668980434200896,6,169,completed-week
+high_activity_trainq90_ge,2,TimeBridge,TimeBridge,1.8966381072958625,9,169,completed-week
+high_activity_trainq90_ge,2,iTransformer,iTransformer,1.9579817388812975,10,169,completed-week
+high_activity_trainq90_ge,2,ModernTCN,ModernTCN,2.050047563463294,12,169,completed-week
+high_activity_trainq90_ge,2,Persistence,Persistence,1.783536328418336,7,169,n/a (ILI only)
+high_activity_trainq90_ge,2,Seasonal naive,Seasonal naive,1.607774346394413,3,169,n/a (ILI only)
+high_activity_trainq90_ge,2,Historical seasonal mean,Climatology,1.3285371650295525,1,169,n/a (ILI only)
+high_activity_trainq90_ge,2,Log-scale AR,AR (log),1.9584073004547118,11,169,n/a (ILI only)
+high_activity_trainq90_ge,2,Seasonal AR,Seasonal AR,1.7237998584034337,5,169,n/a (ILI only)
+high_activity_trainq90_ge,2,Analog,Analog,1.7180248656466948,4,169,n/a (ILI only)
+high_activity_trainq90_ge,3,PP-Former,PP-Former,1.8309153704306222,3,169,completed-week
+high_activity_trainq90_ge,3,PatchTST,PatchTST,2.1875420269439494,9,169,completed-week
+high_activity_trainq90_ge,3,TimeMixer,TimeMixer,2.0432217004855193,7,169,completed-week
+high_activity_trainq90_ge,3,TimeBridge,TimeBridge,2.137985261186905,8,169,completed-week
+high_activity_trainq90_ge,3,iTransformer,iTransformer,2.2237427009506368,11,169,completed-week
+high_activity_trainq90_ge,3,ModernTCN,ModernTCN,2.2893441638783307,12,169,completed-week
+high_activity_trainq90_ge,3,Persistence,Persistence,2.034712872741005,6,169,n/a (ILI only)
+high_activity_trainq90_ge,3,Seasonal naive,Seasonal naive,1.607774346394413,2,169,n/a (ILI only)
+high_activity_trainq90_ge,3,Historical seasonal mean,Climatology,1.3285371650295525,1,169,n/a (ILI only)
+high_activity_trainq90_ge,3,Log-scale AR,AR (log),2.222391325362756,10,169,n/a (ILI only)
+high_activity_trainq90_ge,3,Seasonal AR,Seasonal AR,1.8713714808317317,4,169,n/a (ILI only)
+high_activity_trainq90_ge,3,Analog,Analog,1.9890428275161758,5,169,n/a (ILI only)
+high_activity_trainq90_ge,4,PP-Former,PP-Former,2.032651625590721,5,169,completed-week
+high_activity_trainq90_ge,4,PatchTST,PatchTST,2.3886909838485164,9,169,completed-week
+high_activity_trainq90_ge,4,TimeMixer,TimeMixer,2.2406863523905947,7,169,completed-week
+high_activity_trainq90_ge,4,TimeBridge,TimeBridge,2.293070400654956,8,169,completed-week
+high_activity_trainq90_ge,4,iTransformer,iTransformer,2.397070071302827,10,169,completed-week
+high_activity_trainq90_ge,4,ModernTCN,ModernTCN,2.4053132790283263,11,169,completed-week
+high_activity_trainq90_ge,4,Persistence,Persistence,2.2287819894688425,6,169,n/a (ILI only)
+high_activity_trainq90_ge,4,Seasonal naive,Seasonal naive,1.607774346394413,2,169,n/a (ILI only)
+high_activity_trainq90_ge,4,Historical seasonal mean,Climatology,1.3285371650295525,1,169,n/a (ILI only)
+high_activity_trainq90_ge,4,Log-scale AR,AR (log),2.4110332157139984,12,169,n/a (ILI only)
+high_activity_trainq90_ge,4,Seasonal AR,Seasonal AR,1.94414898022263,3,169,n/a (ILI only)
+high_activity_trainq90_ge,4,Analog,Analog,2.012858277248699,4,169,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,all,PP-Former,PP-Former,0.7280431408902525,1,612,completed-week
+origin_time_high_lastobs_ge_trainq90,all,PatchTST,PatchTST,1.0804200540148137,5,612,completed-week
+origin_time_high_lastobs_ge_trainq90,all,TimeMixer,TimeMixer,1.0944417005157066,6,612,completed-week
+origin_time_high_lastobs_ge_trainq90,all,TimeBridge,TimeBridge,1.151012402787483,9,612,completed-week
+origin_time_high_lastobs_ge_trainq90,all,iTransformer,iTransformer,1.1259641290968392,8,612,completed-week
+origin_time_high_lastobs_ge_trainq90,all,ModernTCN,ModernTCN,1.3654927950288536,11,612,completed-week
+origin_time_high_lastobs_ge_trainq90,all,Persistence,Persistence,1.4750473034972418,12,612,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,all,Seasonal naive,Seasonal naive,1.1237414486550723,7,612,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,all,Historical seasonal mean,Climatology,0.7879832192250167,2,612,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,all,Log-scale AR,AR (log),0.9332547601542017,3,612,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,all,Seasonal AR,Seasonal AR,1.3485795701943792,10,612,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,all,Analog,Analog,0.9967053857743985,4,612,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,1,PP-Former,PP-Former,0.6863492905640048,1,158,completed-week
+origin_time_high_lastobs_ge_trainq90,1,PatchTST,PatchTST,0.8758087366427281,3,158,completed-week
+origin_time_high_lastobs_ge_trainq90,1,TimeMixer,TimeMixer,0.8605103171389173,2,158,completed-week
+origin_time_high_lastobs_ge_trainq90,1,TimeBridge,TimeBridge,1.0520984213368454,9,158,completed-week
+origin_time_high_lastobs_ge_trainq90,1,iTransformer,iTransformer,1.020718468602473,6,158,completed-week
+origin_time_high_lastobs_ge_trainq90,1,ModernTCN,ModernTCN,1.021486929280739,7,158,completed-week
+origin_time_high_lastobs_ge_trainq90,1,Persistence,Persistence,1.078634032313588,10,158,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,1,Seasonal naive,Seasonal naive,1.334245833521891,12,158,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,1,Historical seasonal mean,Climatology,1.0392464924930378,8,158,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,1,Log-scale AR,AR (log),0.913205727824727,4,158,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,1,Seasonal AR,Seasonal AR,1.1444790064690311,11,158,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,1,Analog,Analog,0.9552654885293479,5,158,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,2,PP-Former,PP-Former,0.688500647771055,1,155,completed-week
+origin_time_high_lastobs_ge_trainq90,2,PatchTST,PatchTST,1.088386896226789,6,155,completed-week
+origin_time_high_lastobs_ge_trainq90,2,TimeMixer,TimeMixer,1.0250129236796248,5,155,completed-week
+origin_time_high_lastobs_ge_trainq90,2,TimeBridge,TimeBridge,1.1474260113317198,8,155,completed-week
+origin_time_high_lastobs_ge_trainq90,2,iTransformer,iTransformer,1.1220553392888766,7,155,completed-week
+origin_time_high_lastobs_ge_trainq90,2,ModernTCN,ModernTCN,1.3110651514867455,10,155,completed-week
+origin_time_high_lastobs_ge_trainq90,2,Persistence,Persistence,1.3721462368851938,12,155,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,2,Seasonal naive,Seasonal naive,1.1934564868691204,9,155,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,2,Historical seasonal mean,Climatology,0.8393008786565666,2,155,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,2,Log-scale AR,AR (log),0.9537239841323337,3,155,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,2,Seasonal AR,Seasonal AR,1.3572464870992622,11,155,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,2,Analog,Analog,1.0183680074374264,4,155,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,3,PP-Former,PP-Former,0.7324842484979317,2,152,completed-week
+origin_time_high_lastobs_ge_trainq90,3,PatchTST,PatchTST,1.1688015031933947,6,152,completed-week
+origin_time_high_lastobs_ge_trainq90,3,TimeMixer,TimeMixer,1.187187371041685,8,152,completed-week
+origin_time_high_lastobs_ge_trainq90,3,TimeBridge,TimeBridge,1.1989434589308146,9,152,completed-week
+origin_time_high_lastobs_ge_trainq90,3,iTransformer,iTransformer,1.1839789846699722,7,152,completed-week
+origin_time_high_lastobs_ge_trainq90,3,ModernTCN,ModernTCN,1.5227652501586286,11,152,completed-week
+origin_time_high_lastobs_ge_trainq90,3,Persistence,Persistence,1.6093222041971047,12,152,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,3,Seasonal naive,Seasonal naive,1.0294544626696736,4,152,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,3,Historical seasonal mean,Climatology,0.6812475501109386,1,152,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,3,Log-scale AR,AR (log),0.9415978040320966,3,152,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,3,Seasonal AR,Seasonal AR,1.4341570738260394,10,152,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,3,Analog,Analog,1.0401792615293244,5,152,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,4,PP-Former,PP-Former,0.8048383767280181,2,147,completed-week
+origin_time_high_lastobs_ge_trainq90,4,PatchTST,PatchTST,1.1886830799963424,7,147,completed-week
+origin_time_high_lastobs_ge_trainq90,4,TimeMixer,TimeMixer,1.305056190202599,9,147,completed-week
+origin_time_high_lastobs_ge_trainq90,4,TimeBridge,TimeBridge,1.205581719550552,8,147,completed-week
+origin_time_high_lastobs_ge_trainq90,4,iTransformer,iTransformer,1.1771037238260353,6,147,completed-week
+origin_time_high_lastobs_ge_trainq90,4,ModernTCN,ModernTCN,1.6066538491893017,11,147,completed-week
+origin_time_high_lastobs_ge_trainq90,4,Persistence,Persistence,1.8400867405930807,12,147,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,4,Seasonal naive,Seasonal naive,0.9378090115596043,4,147,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,4,Historical seasonal mean,Climatology,0.5921379556395241,1,147,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,4,Log-scale AR,AR (log),0.9244915246276498,3,147,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,4,Seasonal AR,Seasonal AR,1.4584357133831847,10,147,n/a (ILI only)
+origin_time_high_lastobs_ge_trainq90,4,Analog,Analog,0.9730087856014953,5,147,n/a (ILI only)
+growth_phase_rising,all,PP-Former,PP-Former,0.8389540412402914,1,1435,completed-week
+growth_phase_rising,all,PatchTST,PatchTST,1.0173630952777022,6,1435,completed-week
+growth_phase_rising,all,TimeMixer,TimeMixer,0.9931543157702039,3,1435,completed-week
+growth_phase_rising,all,TimeBridge,TimeBridge,1.1058060568720665,9,1435,completed-week
+growth_phase_rising,all,iTransformer,iTransformer,1.0706341767539127,7,1435,completed-week
+growth_phase_rising,all,ModernTCN,ModernTCN,1.20563716215766,11,1435,completed-week
+growth_phase_rising,all,Persistence,Persistence,1.0984544197136459,8,1435,n/a (ILI only)
+growth_phase_rising,all,Seasonal naive,Seasonal naive,1.1846807428880775,10,1435,n/a (ILI only)
+growth_phase_rising,all,Historical seasonal mean,Climatology,0.9797899645058696,2,1435,n/a (ILI only)
+growth_phase_rising,all,Log-scale AR,AR (log),0.9975970862338873,4,1435,n/a (ILI only)
+growth_phase_rising,all,Seasonal AR,Seasonal AR,1.2185627844620734,12,1435,n/a (ILI only)
+growth_phase_rising,all,Analog,Analog,1.0041967312999729,5,1435,n/a (ILI only)
+growth_phase_rising,1,PP-Former,PP-Former,0.7315019948968083,1,359,completed-week
+growth_phase_rising,1,PatchTST,PatchTST,0.8187907263906766,3,359,completed-week
+growth_phase_rising,1,TimeMixer,TimeMixer,0.784257332921424,2,359,completed-week
+growth_phase_rising,1,TimeBridge,TimeBridge,0.957244196718821,9,359,completed-week
+growth_phase_rising,1,iTransformer,iTransformer,0.9089645715041582,7,359,completed-week
+growth_phase_rising,1,ModernTCN,ModernTCN,0.941725574036389,8,359,completed-week
+growth_phase_rising,1,Persistence,Persistence,0.8642813534589662,6,359,n/a (ILI only)
+growth_phase_rising,1,Seasonal naive,Seasonal naive,1.2601883065759198,12,359,n/a (ILI only)
+growth_phase_rising,1,Historical seasonal mean,Climatology,1.0820798209510278,11,359,n/a (ILI only)
+growth_phase_rising,1,Log-scale AR,AR (log),0.8623289435769188,5,359,n/a (ILI only)
+growth_phase_rising,1,Seasonal AR,Seasonal AR,0.9736590392949867,10,359,n/a (ILI only)
+growth_phase_rising,1,Analog,Analog,0.8538500971535927,4,359,n/a (ILI only)
+growth_phase_rising,2,PP-Former,PP-Former,0.8375015804949981,1,359,completed-week
+growth_phase_rising,2,PatchTST,PatchTST,1.0102366085221772,5,359,completed-week
+growth_phase_rising,2,TimeMixer,TimeMixer,0.9749507882614179,2,359,completed-week
+growth_phase_rising,2,TimeBridge,TimeBridge,1.1309396379444823,9,359,completed-week
+growth_phase_rising,2,iTransformer,iTransformer,1.0621125970601901,7,359,completed-week
+growth_phase_rising,2,ModernTCN,ModernTCN,1.2171584713515875,12,359,completed-week
+growth_phase_rising,2,Persistence,Persistence,1.0684769547848632,8,359,n/a (ILI only)
+growth_phase_rising,2,Seasonal naive,Seasonal naive,1.1765809542546233,10,359,n/a (ILI only)
+growth_phase_rising,2,Historical seasonal mean,Climatology,0.9880705584027311,3,359,n/a (ILI only)
+growth_phase_rising,2,Log-scale AR,AR (log),1.0080743718876564,4,359,n/a (ILI only)
+growth_phase_rising,2,Seasonal AR,Seasonal AR,1.1776014928219203,11,359,n/a (ILI only)
+growth_phase_rising,2,Analog,Analog,1.0210822887494069,6,359,n/a (ILI only)
+growth_phase_rising,3,PP-Former,PP-Former,0.8768125331811977,1,359,completed-week
+growth_phase_rising,3,PatchTST,PatchTST,1.0847773467298159,6,359,completed-week
+growth_phase_rising,3,TimeMixer,TimeMixer,1.079805382567801,4,359,completed-week
+growth_phase_rising,3,TimeBridge,TimeBridge,1.1510728863672555,9,359,completed-week
+growth_phase_rising,3,iTransformer,iTransformer,1.135099783721609,7,359,completed-week
+growth_phase_rising,3,ModernTCN,ModernTCN,1.3340065420210072,12,359,completed-week
+growth_phase_rising,3,Persistence,Persistence,1.1803345948593535,10,359,n/a (ILI only)
+growth_phase_rising,3,Seasonal naive,Seasonal naive,1.1457050882482895,8,359,n/a (ILI only)
+growth_phase_rising,3,Historical seasonal mean,Climatology,0.9442914429341034,2,359,n/a (ILI only)
+growth_phase_rising,3,Log-scale AR,AR (log),1.0482095328869991,3,359,n/a (ILI only)
+growth_phase_rising,3,Seasonal AR,Seasonal AR,1.3311387009932192,11,359,n/a (ILI only)
+growth_phase_rising,3,Analog,Analog,1.0821679562235142,5,359,n/a (ILI only)
+growth_phase_rising,4,PP-Former,PP-Former,0.9100000563881614,2,358,completed-week
+growth_phase_rising,4,PatchTST,PatchTST,1.1556476994681388,6,358,completed-week
+growth_phase_rising,4,TimeMixer,TimeMixer,1.1336037593301729,5,358,completed-week
+growth_phase_rising,4,TimeBridge,TimeBridge,1.1839675064577075,9,358,completed-week
+growth_phase_rising,4,iTransformer,iTransformer,1.1763597547296933,8,358,completed-week
+growth_phase_rising,4,ModernTCN,ModernTCN,1.3296580612216555,11,358,completed-week
+growth_phase_rising,4,Persistence,Persistence,1.2807247757514,10,358,n/a (ILI only)
+growth_phase_rising,4,Seasonal naive,Seasonal naive,1.1562486224734774,7,358,n/a (ILI only)
+growth_phase_rising,4,Historical seasonal mean,Climatology,0.9047180357356163,1,358,n/a (ILI only)
+growth_phase_rising,4,Log-scale AR,AR (log),1.071775496583975,4,358,n/a (ILI only)
+growth_phase_rising,4,Seasonal AR,Seasonal AR,1.3918519047381674,12,358,n/a (ILI only)
+growth_phase_rising,4,Analog,Analog,1.0596865830733773,3,358,n/a (ILI only)

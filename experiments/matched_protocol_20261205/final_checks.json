@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "baseline_values_matched": true,
+  "independent_score_recalculation": true,
+  "fixed_4690_keys": true,
+  "original_code_hashes_verified": true,
+  "l4_and_tokens_verified": true,
+  "exact_retraining_reproduction": false,
+  "limitation_recorded": true,
+  "completed": "2026-12-05T21:42:41.701309+09:00"
+}

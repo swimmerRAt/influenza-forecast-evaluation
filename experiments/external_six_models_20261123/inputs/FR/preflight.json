@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "at": "2026-11-22T13:46:58.126763+00:00",
+  "variants": [
+    {
+      "variant": 1,
+      "train": 500,
+      "tune": 31,
+      "pretrain": 12672,
+      "preval": 319,
+      "groups": 1
+    },
+    {
+      "variant": 2,
+      "train": 500,
+      "tune": 31,
+      "pretrain": 9097,
+      "preval": 309,
+      "groups": 1
+    },
+    {
+      "variant": 3,
+      "train": 1000,
+      "tune": 31,
+      "pretrain": 12672,
+      "preval": 319,
+      "groups": 2
+    },
+    {
+      "variant": 4,
+      "train": 1000,
+      "tune": 31,
+      "pretrain": 9097,
+      "preval": 309,
+      "groups": 2
+    }
+  ],
+  "age_windows": [
+    {
+      "age_group": "total",
+      "train_valid": 541,
+      "tune_valid": 52,
+      "train_windows": 500,
+      "tune_windows": 31,
+      "sd": 138.13712297160487
+    }
+  ],
+  "test_keys": 416,
+  "cal_keys": 208,
+  "checks": [
+    "country exclusions",
+    "common source cutoff",
+    "chronological raw-dependency purge",
+    "cal/test perturbation leaves fitting tensors and scalers invariant",
+    "delayed inputs invariant to contemporaneous/future targets",
+    "complete cal/test key grid"
+  ]
+}

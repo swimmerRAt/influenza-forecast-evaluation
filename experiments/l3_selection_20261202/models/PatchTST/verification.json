@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "model": "PatchTST",
+  "points_per_mode": 4690,
+  "checks": [
+    {
+      "fold": "F2",
+      "candidate": "c4",
+      "device": "cuda",
+      "replay_max_abs": 7.105427357601002e-15,
+      "replay_smae_diff": 0.0
+    },
+    {
+      "fold": "F3",
+      "candidate": "c4",
+      "device": "cuda",
+      "replay_max_abs": 1.4210854715202004e-14,
+      "replay_smae_diff": 5.551115123125783e-17
+    },
+    {
+      "fold": "F4",
+      "candidate": "c4",
+      "device": "cuda",
+      "replay_max_abs": 1.4210854715202004e-14,
+      "replay_smae_diff": 0.0
+    },
+    {
+      "fold": "F5",
+      "candidate": "c4",
+      "device": "cuda",
+      "replay_max_abs": 1.4210854715202004e-14,
+      "replay_smae_diff": 1.1102230246251565e-16
+    }
+  ],
+  "selection_sha256": "7dc3d7c5872e2a8ec3627ff0ac6706664ed0424dd1ef5e0952cb8d3b8c7d460c",
+  "predictions_sha256": "c7f9e5743cc446e1b1bb2ebd414363d89a706c6e9e51bed6a2bf5b870edcb85b"
+}

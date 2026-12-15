@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checked": "2026-12-05T17:59:57.023466+09:00",
+  "l3_primary_single_configuration": true,
+  "l3_independent_scores_verified": true,
+  "supervisor_pid": 2642250,
+  "training_live": true,
+  "reporter_live": true,
+  "training_hashes_unchanged": true,
+  "report_code_hashes": {
+    "report.py": "f4d0770500c1159d51be2f41f94fc34f36a0beb7831e44066c53f324ab9847b3",
+    "finalize.py": "e14fad1caffafd7a2a47204efa9d038112fd7495aad6588231650dbb376324e4",
+    "overnight.py": "cb4e13aa9fc248c5a0672ab1c96a264bad1ee19e21bdeb3d659c42b1a5050ef6",
+    "OVERNIGHT_KO.md": "0bb49dff2de3ca63184a812f07f34b4804dc4016c99b59605f19104d70b5a87a"
+  }
+}

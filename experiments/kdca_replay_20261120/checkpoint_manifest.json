@@ -1,0 +1,202 @@
+[
+  {
+    "job": "A1_blocked_A1_F4_s0",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A1_F4_s0/model.pt",
+    "sha256": "96038db0b6d54df4ef7456039a32285584bba87e19c9081801b46a8013c9e6e0"
+  },
+  {
+    "job": "A1_dlinear_A1_F4_s0",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A1_F4_s0/model.pt",
+    "sha256": "18503f1478a3c97fb870d13e7fe60382107ec0d61f548ed71c86ad7b98d11cb6"
+  },
+  {
+    "job": "A1_blocked_A2_F4_s0",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A2_F4_s0/model.pt",
+    "sha256": "a9ac089d5b2c83d11c16d010965347d286aed2a1f38d6df38937b5a95d0c3f51"
+  },
+  {
+    "job": "A1_dlinear_A2_F4_s0",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A2_F4_s0/model.pt",
+    "sha256": "3d95dc5c7d0d05d4ab1fbc36523cc73fcdd3991c49b6eab9004d53302f5c2c63"
+  },
+  {
+    "job": "A1_blocked_A3_F4_s0",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A3_F4_s0/model.pt",
+    "sha256": "8e2907196f891271fbc0b0056d9a070734b74cfd7c2426e115a9bbbf7bf8f7a1"
+  },
+  {
+    "job": "A1_dlinear_A3_F4_s0",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A3_F4_s0/model.pt",
+    "sha256": "e757b8c3457e6073a5527b93d79bf9678bd056546487ad959bc8d912f8318aad"
+  },
+  {
+    "job": "A1_blocked_A4_F4_s0",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A4_F4_s0/model.pt",
+    "sha256": "335a9432a8de9f180dc842016f739cbd9ee3721415fdf075e89a825807eb566c"
+  },
+  {
+    "job": "A1_dlinear_A4_F4_s0",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A4_F4_s0/model.pt",
+    "sha256": "78169a511dc3fff85c6f595ae0686377458fb1e4fc796ee3343c1f02670defa7"
+  },
+  {
+    "job": "A1_blocked_A1_F4_s1",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A1_F4_s1/model.pt",
+    "sha256": "e75f06c83348c0d2fa27a6b2e15cc9bd72ce132311e099dae51ad34dbcb628b4"
+  },
+  {
+    "job": "A1_dlinear_A1_F4_s1",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A1_F4_s1/model.pt",
+    "sha256": "9cf579c409d950e46bc8ef35910f3aee991fea3529ad73090b8ae0600352d683"
+  },
+  {
+    "job": "A1_blocked_A2_F4_s1",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A2_F4_s1/model.pt",
+    "sha256": "374df29ee56945f09371c7625b0d1cb41bd1e577c4a1fa1134715254b523cc60"
+  },
+  {
+    "job": "A1_dlinear_A2_F4_s1",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A2_F4_s1/model.pt",
+    "sha256": "b60a017b60c6090654aef0c060f47e7d2e69d5060c81ba6135d9415c7d3d6a7d"
+  },
+  {
+    "job": "A1_blocked_A3_F4_s1",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A3_F4_s1/model.pt",
+    "sha256": "e226c5277817e7e6612488b5575bcceb13ac74c4f1460d0bddefad777353bcc6"
+  },
+  {
+    "job": "A1_dlinear_A3_F4_s1",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A3_F4_s1/model.pt",
+    "sha256": "83e656b9db6d860cd7d9902c2f037c7f0499c64436541a365b01df20b0116170"
+  },
+  {
+    "job": "A1_blocked_A4_F4_s1",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A4_F4_s1/model.pt",
+    "sha256": "9357e6bd98ca5942f6c7643e6cbaf3ec500cdd16d81e5d021881b88ea4ab8e5b"
+  },
+  {
+    "job": "A1_dlinear_A4_F4_s1",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A4_F4_s1/model.pt",
+    "sha256": "b154e3529c352f0e3dac5c2e24dee84b7e0e24728a002d05489522139ed8d0ce"
+  },
+  {
+    "job": "A1_blocked_A1_F4_s2",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A1_F4_s2/model.pt",
+    "sha256": "84cbeb35ce11781ffaa86da63ac3d19b4e995d80b48a403478f76c8edf3c90d4"
+  },
+  {
+    "job": "A1_dlinear_A1_F4_s2",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A1_F4_s2/model.pt",
+    "sha256": "7a9210aecc160ce520ee53e108d29c4747004f20a0cfd172cea02a090b7b81b3"
+  },
+  {
+    "job": "A1_blocked_A2_F4_s2",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A2_F4_s2/model.pt",
+    "sha256": "f5dd875ac26a6afac3b8b7a480d706f2c002255405f0b265b658760506255528"
+  },
+  {
+    "job": "A1_dlinear_A2_F4_s2",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A2_F4_s2/model.pt",
+    "sha256": "a7e989304ec9c48e89976c357a102f68bde5a38fb19e2f521f8098bbea294ceb"
+  },
+  {
+    "job": "A1_blocked_A3_F4_s2",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A3_F4_s2/model.pt",
+    "sha256": "8c254e78dbd8c48ad363ca85ee94ffa9c1dc319b016f20a3da0f5bd82984f404"
+  },
+  {
+    "job": "A1_dlinear_A3_F4_s2",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A3_F4_s2/model.pt",
+    "sha256": "4ac9ed664150af311ec7ddc4f928310a5eb576e9414c16e0aaa51f081a0d2566"
+  },
+  {
+    "job": "A1_blocked_A4_F4_s2",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A4_F4_s2/model.pt",
+    "sha256": "9cd2fd78fc2d2f333d579aa8552f9e05ad0fa6c03c883dc6730a24a649515b0e"
+  },
+  {
+    "job": "A1_dlinear_A4_F4_s2",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A4_F4_s2/model.pt",
+    "sha256": "543887c554280888a0d88ac5e891292573ba11e31d59b35bafba43bec9282985"
+  },
+  {
+    "job": "A1_blocked_A1_F4_s3",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A1_F4_s3/model.pt",
+    "sha256": "7d3a97829ddc020e6e4310de347e25166b2c4a99cdc23e94413f576031fcf245"
+  },
+  {
+    "job": "A1_dlinear_A1_F4_s3",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A1_F4_s3/model.pt",
+    "sha256": "346998dcebae8239a79803f2ded7dcdff91d8f9109d07e6d3bd9e6a308a260f1"
+  },
+  {
+    "job": "A1_blocked_A2_F4_s3",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A2_F4_s3/model.pt",
+    "sha256": "58ee8cbc541124430c516c553a05c21a2fa9823269fa71e0d99d0e8736664a81"
+  },
+  {
+    "job": "A1_dlinear_A2_F4_s3",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A2_F4_s3/model.pt",
+    "sha256": "6e85003e4f5fec44c7642b1cf1b1639de8ab1c6d562856a16d60918859d25a86"
+  },
+  {
+    "job": "A1_blocked_A3_F4_s3",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A3_F4_s3/model.pt",
+    "sha256": "5a90075e0a25aad92f9cb7bd255fe2136ae3d3982fd006046daed8c48afe2c94"
+  },
+  {
+    "job": "A1_dlinear_A3_F4_s3",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A3_F4_s3/model.pt",
+    "sha256": "fa0b02aa196cd099f941477e3c81468bd4c754d886032bae5155a57e7afe6478"
+  },
+  {
+    "job": "A1_blocked_A4_F4_s3",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A4_F4_s3/model.pt",
+    "sha256": "266793f73c3992306993dbdb3ecbdc51a86af0d510ff1e3526f5f0cfa49a96d8"
+  },
+  {
+    "job": "A1_dlinear_A4_F4_s3",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A4_F4_s3/model.pt",
+    "sha256": "b1eee78e7bcf08ed671253e7c9d15981dbf23e9834e5e2ac4f3d3fd2b7dff4d4"
+  },
+  {
+    "job": "A1_blocked_A1_F4_s4",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A1_F4_s4/model.pt",
+    "sha256": "2428e9aaad1611f8cad1e7f63c6278767c2530a182cce2d6696dc6e6b3bce8f6"
+  },
+  {
+    "job": "A1_dlinear_A1_F4_s4",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A1_F4_s4/model.pt",
+    "sha256": "8d979e0ce1902a268c749af4211aa31962457768b7a4e6986dfa5e999be465a6"
+  },
+  {
+    "job": "A1_blocked_A2_F4_s4",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A2_F4_s4/model.pt",
+    "sha256": "499fb702a6584faad643c9d234c04e356e88a6794fdfd9d6dbfbb2cc2e1f5c40"
+  },
+  {
+    "job": "A1_dlinear_A2_F4_s4",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A2_F4_s4/model.pt",
+    "sha256": "26d2aba1228cbdf696116c538a438c83a065b37ad9f8a1acb77f66d1c8b31f49"
+  },
+  {
+    "job": "A1_blocked_A3_F4_s4",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A3_F4_s4/model.pt",
+    "sha256": "4aaee00cca03bb6e50fba82d9ef3d86f4e50ebf575ab06d4401cffebe5ecbd6e"
+  },
+  {
+    "job": "A1_dlinear_A3_F4_s4",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A3_F4_s4/model.pt",
+    "sha256": "f191533d48378eb7821a8f6dd293262db453874578a3d030705082df63231992"
+  },
+  {
+    "job": "A1_blocked_A4_F4_s4",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_blocked_A4_F4_s4/model.pt",
+    "sha256": "288d52e38c14a021f4afb37664332cee7e2e985f23169208ede42e2d38ff08d0"
+  },
+  {
+    "job": "A1_dlinear_A4_F4_s4",
+    "checkpoint": "<project_root>/availability_1111/run_20261111/jobs/A1_dlinear_A4_F4_s4/model.pt",
+    "sha256": "1c3760eb321f90222ecda26f332ded210dd55e4c88eb638428f4008884591e13"
+  }
+]

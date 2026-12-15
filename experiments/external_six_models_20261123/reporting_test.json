@@ -1,0 +1,1 @@
+{"passed": true, "checks": ["equal age/season metric weights", "known constant paired difference confidence intervals", "test-label perturbation cannot affect calibration", "full synthetic ensemble/calibration/strata/sensitivity/bootstrap/figures/report path"]}

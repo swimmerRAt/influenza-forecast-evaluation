@@ -1,0 +1,11 @@
+archived_file,recomputed_file,reproduced,max_abs_diff,detail
+results/figures/figure1b_peak_paired.csv,results/verification/rerun_korea_latest12/latest_12model_peak_paired.csv,True,0.0,equal
+results/figures/figure1b_peak_results.csv,results/verification/rerun_korea_latest12/latest_12model_peak_results.csv,True,0.0,equal
+results/figures/figure1b_peak_definition_28.csv,results/verification/rerun_korea_latest12/peak_definition_28.csv,True,0.0,equal
+results/figures/figure1a_high_activity_results.csv,results/verification/rerun_korea_latest12/latest_high_activity_results.csv,True,0.0,equal
+results/tables/table3_korea_smae_by_subset.csv,results/verification/rerun_korea_latest12/latest_12model_smae_by_subset.csv,True,0.0,equal
+results/tables/table3_korea_paired_comparisons.csv,results/verification/rerun_korea_latest12/latest_12model_paired_comparisons.csv,True,0.0,equal
+results/tables/table3_korea_paired_comparisons_all_subsets.csv,results/verification/rerun_korea_latest12/latest_12model_paired_comparisons_all_subsets.csv,True,0.0,equal
+experiments/eid_v30_audit_20261211/csv/latest_12model_peak_by_cell.csv,results/verification/rerun_korea_latest12/latest_12model_peak_by_cell.csv,True,0.0,equal
+experiments/eid_v30_audit_20261211/csv/latest_12model_peak_by_season.csv,results/verification/rerun_korea_latest12/latest_12model_peak_by_season.csv,True,0.0,equal
+experiments/eid_v30_audit_20261211/csv/latest_12model_peak_by_agegroup.csv,results/verification/rerun_korea_latest12/latest_12model_peak_by_agegroup.csv,True,0.0,equal

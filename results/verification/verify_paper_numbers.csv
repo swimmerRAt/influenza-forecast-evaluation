@@ -1,0 +1,248 @@
+section,item,kind,recomputed_or_archived,reported,decimals,match,source
+Table 3,South Korea | PP-Former,recomputed,0.54644478296681,0.546,3,True,
+Table 3,South Korea | PatchTST,recomputed,0.6155960154733606,0.616,3,True,
+Table 3,South Korea | TimeMixer,recomputed,0.6042963203229041,0.604,3,True,
+Table 3,South Korea | TimeBridge,recomputed,0.6693520424681019,0.669,3,True,
+Table 3,South Korea | iTransformer,recomputed,0.6513598193959679,0.651,3,True,
+Table 3,South Korea | ModernTCN,recomputed,0.6795392061128822,0.68,3,True,
+Table 3,South Korea | Persistence,recomputed,0.6416498610199136,0.642,3,True,
+Table 3,South Korea | Seasonal AR,recomputed,0.7332857135906832,0.733,3,True,
+Table 3,South Korea | Seasonal naive,recomputed,0.9064209262242968,0.906,3,True,
+Table 3,South Korea | Historical seasonal mean,recomputed,0.6615577478092681,0.662,3,True,
+Table 3,South Korea | Log-scale AR,recomputed,0.5843747617290946,0.584,3,True,
+Table 3,South Korea | Analog,recomputed,0.6052014514631419,0.605,3,True,
+Table 3,Taiwan | PP-Former,recomputed,0.5043475436438033,0.504,3,True,
+Table 3,Switzerland | PP-Former,recomputed,0.2886912754731251,0.289,3,True,
+Table 3,England | PP-Former,recomputed,0.17048905172192974,0.17,3,True,
+Table 3,France | PP-Former,recomputed,0.2718180352400559,0.272,3,True,
+Table 3,Portugal | PP-Former,recomputed,0.21631142153584562,0.216,3,True,
+Table 3,Mean of 5 locations | PP-Former,recomputed,0.29033146552295197,0.29,3,True,
+Table 3,Taiwan | PatchTST,recomputed,0.6289696174546876,0.629,3,True,
+Table 3,Switzerland | PatchTST,recomputed,0.3652015075771319,0.365,3,True,
+Table 3,England | PatchTST,recomputed,0.2453122672141678,0.245,3,True,
+Table 3,France | PatchTST,recomputed,0.31881631381821074,0.319,3,True,
+Table 3,Portugal | PatchTST,recomputed,0.28510554382099973,0.285,3,True,
+Table 3,Mean of 5 locations | PatchTST,recomputed,0.36868104997703954,0.369,3,True,
+Table 3,Taiwan | TimeMixer,recomputed,0.7220949823611869,0.722,3,True,
+Table 3,Switzerland | TimeMixer,recomputed,0.340572142936351,0.341,3,True,
+Table 3,England | TimeMixer,recomputed,0.22544268389850103,0.225,3,True,
+Table 3,France | TimeMixer,recomputed,0.34605529335528873,0.346,3,True,
+Table 3,Portugal | TimeMixer,recomputed,0.2317323386629679,0.232,3,True,
+Table 3,Mean of 5 locations | TimeMixer,recomputed,0.3731794882428591,0.373,3,True,
+Table 3,Taiwan | TimeBridge,recomputed,0.5932239697320957,0.593,3,True,
+Table 3,Switzerland | TimeBridge,recomputed,0.3225577458220079,0.323,3,True,
+Table 3,England | TimeBridge,recomputed,0.21309636245975366,0.213,3,True,
+Table 3,France | TimeBridge,recomputed,0.33435058096301185,0.334,3,True,
+Table 3,Portugal | TimeBridge,recomputed,0.2576641132557874,0.258,3,True,
+Table 3,Mean of 5 locations | TimeBridge,recomputed,0.34417855444653134,0.344,3,True,
+Table 3,Taiwan | iTransformer,recomputed,0.6505329519779688,0.651,3,True,
+Table 3,Switzerland | iTransformer,recomputed,0.3378533709611241,0.338,3,True,
+Table 3,England | iTransformer,recomputed,0.23045638024575454,0.23,3,True,
+Table 3,France | iTransformer,recomputed,0.33885943700113413,0.339,3,True,
+Table 3,Portugal | iTransformer,recomputed,0.2895194436587234,0.29,3,True,
+Table 3,Mean of 5 locations | iTransformer,recomputed,0.369444316768941,0.369,3,True,
+Table 3,Taiwan | ModernTCN,recomputed,0.6606227727460986,0.661,3,True,
+Table 3,Switzerland | ModernTCN,recomputed,0.32303830741486084,0.323,3,True,
+Table 3,England | ModernTCN,recomputed,0.22561544160179542,0.226,3,True,
+Table 3,France | ModernTCN,recomputed,0.3274907314041098,0.327,3,True,
+Table 3,Portugal | ModernTCN,recomputed,0.27944887543991614,0.279,3,True,
+Table 3,Mean of 5 locations | ModernTCN,recomputed,0.36324322572135614,0.363,3,True,
+Table 3,Taiwan | Persistence,recomputed,0.5338851127092371,0.534,3,True,
+Table 3,Switzerland | Persistence,recomputed,0.4065391974949974,0.407,3,True,
+Table 3,England | Persistence,recomputed,0.29586050462389735,0.296,3,True,
+Table 3,France | Persistence,recomputed,0.40214013130018345,0.402,3,True,
+Table 3,Portugal | Persistence,recomputed,0.3465099773643467,0.347,3,True,
+Table 3,Mean of 5 locations | Persistence,recomputed,0.39698698469853244,0.397,3,True,
+Table 3,Taiwan | Seasonal AR,recomputed,0.48828388544723544,0.488,3,True,
+Table 3,Switzerland | Seasonal AR,recomputed,0.30150488006467707,0.302,3,True,
+Table 3,England | Seasonal AR,recomputed,0.14581417853797357,0.146,3,True,
+Table 3,France | Seasonal AR,recomputed,0.246230934396618,0.246,3,True,
+Table 3,Portugal | Seasonal AR,recomputed,0.1746129526775441,0.175,3,True,
+Table 3,Mean of 5 locations | Seasonal AR,recomputed,0.27128936622480965,0.271,3,True,
+Table 3,Taiwan | Seasonal naive,recomputed,0.7119175702048344,0.712,3,True,
+Table 3,Switzerland | Seasonal naive,recomputed,0.34554110868674026,0.346,3,True,
+Table 3,England | Seasonal naive,recomputed,0.28751483802082334,0.288,3,True,
+Table 3,France | Seasonal naive,recomputed,0.3087094175111539,0.309,3,True,
+Table 3,Portugal | Seasonal naive,recomputed,0.34247398265048556,0.342,3,True,
+Table 3,Mean of 5 locations | Seasonal naive,recomputed,0.39923138341480746,0.399,3,True,
+Table 3,Taiwan | Historical seasonal mean,recomputed,0.8327457696327143,0.833,3,True,
+Table 3,Switzerland | Historical seasonal mean,recomputed,0.3076204021259774,0.308,3,True,
+Table 3,England | Historical seasonal mean,recomputed,0.1922792754010097,0.192,3,True,
+Table 3,France | Historical seasonal mean,recomputed,0.3916940928337977,0.392,3,True,
+Table 3,Portugal | Historical seasonal mean,recomputed,0.2502630389511674,0.25,3,True,
+Table 3,Mean of 5 locations | Historical seasonal mean,recomputed,0.3949205157889333,0.395,3,True,
+Table 3,Taiwan | Log-scale AR,recomputed,0.5136493290628453,0.514,3,True,
+Table 3,Switzerland | Log-scale AR,recomputed,0.33962638512727833,0.34,3,True,
+Table 3,England | Log-scale AR,recomputed,0.22517112404145948,0.225,3,True,
+Table 3,France | Log-scale AR,recomputed,0.3360457597111307,0.336,3,True,
+Table 3,Portugal | Log-scale AR,recomputed,0.25711498116861425,0.257,3,True,
+Table 3,Mean of 5 locations | Log-scale AR,recomputed,0.33432151582226566,0.334,3,True,
+Table 3,Taiwan | Analog,recomputed,0.4923464864235242,0.492,3,True,
+Table 3,Switzerland | Analog,recomputed,0.3450254836833381,0.345,3,True,
+Table 3,England | Analog,recomputed,0.18806022653142396,0.188,3,True,
+Table 3,France | Analog,recomputed,0.3514740838740318,0.351,3,True,
+Table 3,Portugal | Analog,recomputed,0.21597059826753384,0.216,3,True,
+Table 3,Mean of 5 locations | Analog,recomputed,0.3185753757559704,0.319,3,True,
+Table 4,"Original, common points | PP-Former",recomputed,0.5818981058174262,0.5819,4,True,
+Table 4,Chronological evaluation | PP-Former,recomputed,0.5239881459428816,0.524,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | PP-Former",recomputed,0.8299906923077592,0.83,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | PP-Former",recomputed,1.007744216506327,1.0077,4,True,
+Table 4,"Original, common points | PatchTST",recomputed,0.6572591327187796,0.6573,4,True,
+Table 4,Chronological evaluation | PatchTST,recomputed,0.6051578214724647,0.6052,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | PatchTST",recomputed,1.114302676667496,1.1143,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | PatchTST",recomputed,1.1996892253728766,1.1997,4,True,
+Table 4,"Original, common points | Log-scale AR",recomputed,0.6219517790840526,0.622,4,True,
+Table 4,Chronological evaluation | Log-scale AR,recomputed,0.6219517790840526,0.622,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | Log-scale AR",recomputed,1.0672140479467653,1.0672,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | Log-scale AR",recomputed,1.1792760677838943,1.1793,4,True,
+Table 4,"Original, common points | Analog",recomputed,0.6374750281890276,0.6375,4,True,
+Table 4,Chronological evaluation | Analog,recomputed,0.6374750281890276,0.6375,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | Analog",recomputed,0.9388117620048186,0.9388,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | Analog",recomputed,1.0390656713925404,1.0391,4,True,
+Table 4,"Original, common points | TimeBridge",recomputed,0.7183752160696034,0.7184,4,True,
+Table 4,Chronological evaluation | TimeBridge,recomputed,0.6479479975347815,0.6479,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | TimeBridge",recomputed,1.0836791612771164,1.0837,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | TimeBridge",recomputed,1.196473406628272,1.1965,4,True,
+Table 4,"Original, common points | iTransformer",recomputed,0.6936695166186129,0.6937,4,True,
+Table 4,Chronological evaluation | iTransformer,recomputed,0.6779864120333916,0.678,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | iTransformer",recomputed,1.228881559605531,1.2289,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | iTransformer",recomputed,1.3629248326654129,1.3629,4,True,
+Table 4,"Original, common points | Persistence",recomputed,0.6824264952218595,0.6824,4,True,
+Table 4,Chronological evaluation | Persistence,recomputed,0.6824264952218595,0.6824,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | Persistence",recomputed,1.332836538948888,1.3328,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | Persistence",recomputed,1.5451934259666944,1.5452,4,True,
+Table 4,"Original, common points | ModernTCN",recomputed,0.7338083577631531,0.7338,4,True,
+Table 4,Chronological evaluation | ModernTCN,recomputed,0.6942029376744797,0.6942,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | ModernTCN",recomputed,0.9516177256200776,0.9516,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | ModernTCN",recomputed,1.144308810836028,1.1443,4,True,
+Table 4,"Original, common points | TimeMixer",recomputed,0.6477278549542675,0.6477,4,True,
+Table 4,Chronological evaluation | TimeMixer,recomputed,0.6994852904179953,0.6995,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | TimeMixer",recomputed,0.998737820634161,0.9987,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | TimeMixer",recomputed,1.1820511906038347,1.1821,4,True,
+Table 4,"Original, common points | Historical Seasonal Mean",recomputed,0.7031528951605568,0.7032,4,True,
+Table 4,Chronological evaluation | Historical Seasonal Mean,recomputed,0.7031528951605568,0.7032,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | Historical Seasonal Mean",recomputed,0.7193768148753256,0.7194,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | Historical Seasonal Mean",recomputed,0.7193768148753256,0.7194,4,True,
+Table 4,"Original, common points | Seasonal AR",recomputed,0.7946636862999097,0.7947,4,True,
+Table 4,Chronological evaluation | Seasonal AR,recomputed,0.7946636862999097,0.7947,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | Seasonal AR",recomputed,0.7603311437273975,0.7603,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | Seasonal AR",recomputed,0.8279724114951222,0.828,4,True,
+Table 4,"Original, common points | Seasonal Naive",recomputed,0.9686511565082603,0.9687,4,True,
+Table 4,Chronological evaluation | Seasonal Naive,recomputed,0.9686511565082603,0.9687,4,True,
+Table 4,"Replay, fixed delay (B_wlag) | Seasonal Naive",recomputed,1.0676375882115774,1.0676,4,True,
+Table 4,"Replay, archived releases (D_dr_wlag) | Seasonal Naive",recomputed,1.0676375882115774,1.0676,4,True,
+Results: replay,PP-Former rank among 12 under D_dr_wlag,recomputed,3,3,,True,
+Abstract,Replay: PP-Former sMAE increase B_wlag -> D_dr_wlag (%),recomputed,21.41632741739916,21.4,1,True,
+Results: case study,PP-Former minus log-scale AR,recomputed,-0.0379299787622847,-0.038,3,True,
+Results: case study,"PP-Former minus log-scale AR, 4-week moving CI lower",archived_csv,-0.1098974994136038,-0.11,3,True,results/tables/table3_korea_paired_comparisons.csv
+Results: case study,"PP-Former minus log-scale AR, 4-week moving CI upper",archived_csv,0.0262495945980491,0.026,3,True,results/tables/table3_korea_paired_comparisons.csv
+Results: case study,PP-Former error lower than persistence (%),recomputed,14.837543625704763,14.8,1,True,
+Results: case study,Moving-block CIs (4w and 8w) exclude 0 for persistence and 5 neural comparators,archived_csv,True,True,,True,results/tables/table3_korea_paired_comparisons.csv
+Results: case study,8-week circular CI includes 0 | TimeMixer,archived_csv,True,True,,True,results/tables/table3_korea_paired_comparisons.csv
+Results: case study,8-week circular CI includes 0 | Persistence,archived_csv,True,True,,True,results/tables/table3_korea_paired_comparisons.csv
+Results: case study,8-week circular CI includes 0 | Seasonal AR,archived_csv,True,True,,True,results/tables/table3_korea_paired_comparisons.csv
+Results: strict chronological,"PP-Former new - old, estimate",archived_csv,-0.0579099598745446,-0.0579,4,True,results/tables/table4_strict_chronological_paired_contrasts.csv
+Results: strict chronological,"PP-Former new - old, lower95",archived_csv,-0.0931477942313939,-0.0931,4,True,results/tables/table4_strict_chronological_paired_contrasts.csv
+Results: strict chronological,"PP-Former new - old, upper95",archived_csv,-0.0273877941162329,-0.0274,4,True,results/tables/table4_strict_chronological_paired_contrasts.csv
+Results: strict chronological,"new: PP-Former - Log-scale AR, estimate",archived_csv,-0.097963633141171,-0.098,4,True,results/tables/table4_strict_chronological_paired_contrasts.csv
+Results: strict chronological,"new: PP-Former - Log-scale AR, lower95",archived_csv,-0.1766630867399861,-0.1767,4,True,results/tables/table4_strict_chronological_paired_contrasts.csv
+Results: strict chronological,"new: PP-Former - Log-scale AR, upper95",archived_csv,-0.0390565390225016,-0.0391,4,True,results/tables/table4_strict_chronological_paired_contrasts.csv
+Results: strict chronological,All 11 new: PP-Former - comparator CIs exclude 0 (4w and 8w moving),archived_csv,True,True,,True,results/tables/table4_strict_chronological_paired_contrasts.csv
+Results: strict chronological,PP-Former sMAE with refit SDs,archived_csv,0.5149443398786727,0.5149,4,True,results/tables/table4_strict_chronological_smae.csv
+Results: strict chronological,PP-Former sMAE after calibration,archived_csv,0.5454232654348156,0.5454,4,True,results/tables/table4_strict_chronological_smae.csv
+Results: other locations,Mean difference seasonal AR vs PP-Former (PP - SAR),recomputed,0.019042099298142323,0.019,3,True,
+Results: other locations,Locations where seasonal AR ranks first (from Table 3 values),recomputed,4,4,,True,
+Figure 1A / Results,High-activity points (>= test q90),recomputed,536,536,,True,
+Figure 1A / Results,Threshold ties,recomputed,92,92,,True,
+Figure 1A / Results,Four lowest sMAE at high activity (order),recomputed,"PP-Former, Historical seasonal mean, TimeMixer, Seasonal AR","PP-Former, Historical seasonal mean, TimeMixer, Seasonal AR",,True,
+Figure 1A / Results,High-activity sMAE | PP-Former,recomputed,1.614758227677131,1.615,3,True,
+Figure 1A / Results,High-activity sMAE | Historical seasonal mean,recomputed,1.6275386765800808,1.628,3,True,
+Figure 1A / Results,High-activity sMAE | TimeMixer,recomputed,1.636459908838218,1.636,3,True,
+Figure 1A / Results,High-activity sMAE | Seasonal AR,recomputed,1.6789756500140527,1.679,3,True,
+Figure 1A / Results,"PP-Former rank at high activity, horizon 1",recomputed,2,2,,True,
+Figure 1A / Results,"PP-Former rank at high activity, horizon 2",recomputed,1,1,,True,
+Figure 1A / Results,"PP-Former rank at high activity, horizon 3",recomputed,3,3,,True,
+Figure 1A / Results,"PP-Former rank at high activity, horizon 4",recomputed,4,4,,True,
+Results: high activity,Ties excluded: PP-Former,recomputed,1.7417977179413464,1.742,3,True,
+Results: high activity,Ties excluded: historical seasonal mean,recomputed,1.659252783021394,1.659,3,True,
+Results: high activity,Points with target >= training q90 (signed-error subset),recomputed,676,676,,True,
+Results: high activity,"Mean signed error, target >= training q90 | PP-Former",recomputed,-1.50839015210014,-1.51,2,True,
+Results: high activity,"Mean signed error, target >= training q90 | Seasonal AR",recomputed,-0.5084319550353612,-0.51,2,True,
+Results: high activity,"Mean signed error, target < training q50 | PP-Former",recomputed,0.10035201909296428,0.1,2,True,
+Results: high activity,HSM minus PP-Former,archived_csv,0.0127804489029499,0.013,3,True,results/figures/figure1a_high_activity_results.csv
+Results: high activity,"HSM minus PP-Former, 4-week moving CI lower",archived_csv,-0.350696242001138,-0.35,2,True,results/figures/figure1a_high_activity_results.csv
+Results: high activity,"HSM minus PP-Former, 4-week moving CI upper",archived_csv,0.3868810792167876,0.39,2,True,results/figures/figure1a_high_activity_results.csv
+Results: high activity,Persistence minus PP-Former,archived_csv,0.2412485846436668,0.241,3,True,results/figures/figure1a_high_activity_results.csv
+Results: high activity,Persistence: all 4 block specifications exclude 0,archived_csv,True,True,,True,results/figures/figure1a_high_activity_results.csv
+Results: high activity,Log-scale AR minus PP-Former,archived_csv,0.4869773055170945,0.487,3,True,results/figures/figure1a_high_activity_results.csv
+Results: high activity,Log-scale AR: all 4 block specifications exclude 0,archived_csv,True,True,,True,results/figures/figure1a_high_activity_results.csv
+Results: high activity,origin_time_high_lastobs_ge_trainq90: points,archived_csv,612,612,,True,results/tables/table3_korea_smae_by_subset.csv
+Results: high activity,origin_time_high_lastobs_ge_trainq90: PP-Former sMAE,archived_csv,0.7280431408902525,0.728,3,True,results/tables/table3_korea_smae_by_subset.csv
+Results: high activity,origin_time_high_lastobs_ge_trainq90: PP-Former lowest,archived_csv,1,1,,True,results/tables/table3_korea_smae_by_subset.csv
+Results: high activity,growth_phase_rising: points,archived_csv,1435,1435,,True,results/tables/table3_korea_smae_by_subset.csv
+Results: high activity,growth_phase_rising: PP-Former sMAE,archived_csv,0.8389540412402914,0.839,3,True,results/tables/table3_korea_smae_by_subset.csv
+Results: high activity,growth_phase_rising: PP-Former lowest,archived_csv,1,1,,True,results/tables/table3_korea_smae_by_subset.csv
+Figure 1B / Results,Number of peaks,recomputed,28,28,,True,
+Figure 1B / Results,"PP-Former peak error, horizon 1",recomputed,1.4841589366427146,1.48,2,True,
+Figure 1B / Results,"PP-Former peak rank, horizon 1",recomputed,2,2,,True,
+Figure 1B / Results,"PP-Former peak error, horizon 2",recomputed,2.0959791584024043,2.1,2,True,
+Figure 1B / Results,"PP-Former peak rank, horizon 2",recomputed,3,3,,True,
+Figure 1B / Results,"PP-Former peak error, horizon 3",recomputed,2.632323246295831,2.63,2,True,
+Figure 1B / Results,"PP-Former peak rank, horizon 3",recomputed,5,5,,True,
+Figure 1B / Results,"PP-Former peak error, horizon 4",recomputed,2.9055718004869138,2.91,2,True,
+Figure 1B / Results,"PP-Former peak rank, horizon 4",recomputed,6,6,,True,
+Figure 1B / Results,"Lowest peak error, horizon 1",recomputed,PatchTST,PatchTST,,True,
+Figure 1B / Results,"Lowest peak error, horizon 2",recomputed,Seasonal AR,Seasonal AR,,True,
+Figure 1B / Results,"Lowest peak error, horizon 3",recomputed,Historical seasonal mean,Historical seasonal mean,,True,
+Figure 1B / Results,"Lowest peak error, horizon 4",recomputed,Historical seasonal mean,Historical seasonal mean,,True,
+Figure 1B / Results,"PP-Former forecast-to-observed ratio, horizon 1",recomputed,0.7408478779509772,0.74,2,True,
+Figure 1B / Results,"PP-Former forecast-to-observed ratio, horizon 4",recomputed,0.35510148274195974,0.36,2,True,
+Figure 1B / Results,"PP-Former minus Historical seasonal mean, horizon 3",recomputed,0.5806471965431723,0.581,3,True,
+Figure 1B / Results,"PP-Former minus Historical seasonal mean, horizon 3: season-stratified CI excludes 0",archived_csv,True,True,,True,results/figures/figure1b_peak_paired.csv
+Figure 1B / Results,"PP-Former minus Historical seasonal mean, horizon 4",recomputed,0.8538957507342553,0.854,3,True,
+Figure 1B / Results,"PP-Former minus Historical seasonal mean, horizon 4: season-stratified CI excludes 0",archived_csv,True,True,,True,results/figures/figure1b_peak_paired.csv
+Figure 1B / Results,"PP-Former minus Seasonal AR, horizon 3",recomputed,0.36985478062271593,0.37,3,True,
+Figure 1B / Results,"PP-Former minus Seasonal AR, horizon 3: season-stratified CI excludes 0",archived_csv,True,True,,True,results/figures/figure1b_peak_paired.csv
+Figure 1B / Results,"PP-Former minus Seasonal AR, horizon 4",recomputed,0.5344202244345588,0.534,3,True,
+Figure 1B / Results,"PP-Former minus Seasonal AR, horizon 4: season-stratified CI excludes 0",archived_csv,True,True,,True,results/figures/figure1b_peak_paired.csv
+"Results: replay (matched weather, round4/exp5)","PP-Former: D_dr_wlag - B_wlag, 4-week, estimate",archived_csv,0.1777535241985677,0.1778,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","PP-Former: D_dr_wlag - B_wlag, 4-week, lower95",archived_csv,0.0486245311037801,0.0486,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","PP-Former: D_dr_wlag - B_wlag, 4-week, upper95",archived_csv,0.3644397168837124,0.3644,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","PP-Former: D_dr_wlag - B_wlag, 8-week, lower95",archived_csv,0.097592943491742,0.0976,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","PP-Former: D_dr_wlag - B_wlag, 8-week, upper95",archived_csv,0.3867989968503359,0.3868,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","PP-Former: D_dr_wlag - D_wlag, 4-week, estimate",archived_csv,-0.0012323247454075,-0.0012,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","PP-Former: D_dr_wlag - D_wlag, 4-week, lower95",archived_csv,-0.0039138862647646,-0.0039,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","PP-Former: D_dr_wlag - D_wlag, 4-week, upper95",archived_csv,0.0010043641929879,0.001,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Seasonal AR, 4-week, estimate",archived_csv,0.1797718050112048,0.1798,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Seasonal AR, 4-week, lower95",archived_csv,0.0364739860778472,0.0365,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Seasonal AR, 4-week, upper95",archived_csv,0.3731724314018441,0.3732,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Seasonal AR, 8-week, lower95",archived_csv,0.1465700249405457,0.1466,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Seasonal AR, 8-week, upper95",archived_csv,0.3131362447152058,0.3131,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Historical Seasonal Mean, 4-week, estimate",archived_csv,0.2883674016310014,0.2884,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Historical Seasonal Mean, 4-week, lower95",archived_csv,-0.0708535926781177,-0.0709,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Historical Seasonal Mean, 4-week, upper95",archived_csv,0.7497510696891344,0.7498,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Historical Seasonal Mean, 8-week, lower95",archived_csv,0.2351099652378185,0.2351,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (matched weather, round4/exp5)","D_dr_wlag: PP-Former - Historical Seasonal Mean, 8-week, upper95",archived_csv,0.7449975664028213,0.745,4,True,results/tables/table4_archived_replay_korea_contrasts.csv
+"Results: replay (origin-week weather, exp3)","PP-Former D - B, 4-week, estimate",archived_csv,0.1779650966919974,0.178,3,True,experiments/prof_feedback_20261210/exp3/results/korea_contrasts.csv
+"Results: replay (origin-week weather, exp3)","PP-Former D - B, 4-week, lower95",archived_csv,0.049891033394898,0.05,3,True,experiments/prof_feedback_20261210/exp3/results/korea_contrasts.csv
+"Results: replay (origin-week weather, exp3)","PP-Former D - B, 4-week, upper95",archived_csv,0.3592334788973607,0.359,3,True,experiments/prof_feedback_20261210/exp3/results/korea_contrasts.csv
+"Results: replay (origin-week weather, exp3)",PP-Former B,archived_csv,0.8338765968081551,0.834,3,True,experiments/prof_feedback_20261210/exp3/results/korea_arm_scores.csv
+"Results: replay (origin-week weather, exp3)",PP-Former D,archived_csv,1.0118416935001524,1.012,3,True,experiments/prof_feedback_20261210/exp3/results/korea_arm_scores.csv
+"Results: replay (origin-week weather, exp3)",PP-Former D vs B (%),archived_csv,21.34189847433032,21.3,1,True,experiments/prof_feedback_20261210/exp3/results/korea_arm_scores.csv
+"Results: replay (origin-week weather, exp3)",PP-Former D_same,archived_csv,0.9251250766311364,0.925,3,True,experiments/prof_feedback_20261210/exp3/results/korea_arm_scores.csv
+"Results: replay (origin-week weather, exp3)",PP-Former D_same vs B (%),archived_csv,10.942683866204517,10.9,1,True,experiments/prof_feedback_20261210/exp3/results/korea_arm_scores.csv
+Results: replay England (exp3),"PP-Former D - B, 4-week, estimate",archived_csv,0.043115483053631,0.043,3,True,experiments/prof_feedback_20261210/exp3/results/uk_contrasts.csv
+Results: replay England (exp3),"PP-Former D - B, 4-week, lower95",archived_csv,0.0182856647648862,0.018,3,True,experiments/prof_feedback_20261210/exp3/results/uk_contrasts.csv
+Results: replay England (exp3),"PP-Former D - B, 4-week, upper95",archived_csv,0.0686007848602829,0.069,3,True,experiments/prof_feedback_20261210/exp3/results/uk_contrasts.csv
+Results: replay England (exp3),"Oct-May PP-Former D_same - B, 4-week, estimate",archived_csv,0.0017757455751002,0.002,3,True,experiments/prof_feedback_20261210/exp3/results/uk_contrasts.csv
+Results: replay England (exp3),"Oct-May PP-Former D_same - B, 4-week, lower95",archived_csv,-0.0090410920988813,-0.009,3,True,experiments/prof_feedback_20261210/exp3/results/uk_contrasts.csv
+Results: replay England (exp3),"Oct-May PP-Former D_same - B, 4-week, upper95",archived_csv,0.0112281594441462,0.011,3,True,experiments/prof_feedback_20261210/exp3/results/uk_contrasts.csv
+Results: replay England,England points,archived_csv,416,416,,True,results/tables/table4_archived_replay_england_scores.csv
+Results: replay England,D sMAE | Seasonal AR,archived_csv,0.1804918542973501,0.1805,4,True,results/tables/table4_archived_replay_england_scores.csv
+Results: replay England,D sMAE | PP-Former,archived_csv,0.2136045336559067,0.2136,4,True,results/tables/table4_archived_replay_england_scores.csv
+Results: replay England,D sMAE | Historical Seasonal Mean,archived_csv,0.1922792754010097,0.1923,4,True,results/tables/table4_archived_replay_england_scores.csv
+Results: replay England,Lowest D sMAE,archived_csv,Seasonal AR,Seasonal AR,,True,results/tables/table4_archived_replay_england_scores.csv
+Results: replay England,"D: PP-Former - Seasonal AR, 4-week, estimate",archived_csv,0.0331126793585565,0.0331,4,True,results/tables/table4_archived_replay_england_contrasts.csv
+Results: replay England,"D: PP-Former - Seasonal AR, 4-week, lower95",archived_csv,-0.026089782454846,-0.0261,4,True,results/tables/table4_archived_replay_england_contrasts.csv
+Results: replay England,"D: PP-Former - Seasonal AR, 4-week, upper95",archived_csv,0.0795478432649733,0.0795,4,True,results/tables/table4_archived_replay_england_contrasts.csv
+Results: replay England,D: PP-Former - HSM 4-week CI includes 0,archived_csv,True,True,,True,results/tables/table4_archived_replay_england_contrasts.csv

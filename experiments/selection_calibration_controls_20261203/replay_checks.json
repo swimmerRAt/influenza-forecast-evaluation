@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "new_training": false,
+  "device": "cuda",
+  "checks": [
+    {
+      "fold": "F2",
+      "candidate": "c4",
+      "validation_max_abs": 1.4210854715202004e-14,
+      "test_max_abs": 1.4210854715202004e-14
+    },
+    {
+      "fold": "F3",
+      "candidate": "c2",
+      "validation_max_abs": 1.4210854715202004e-14,
+      "test_max_abs": 1.4210854715202004e-14
+    },
+    {
+      "fold": "F4",
+      "candidate": "c0",
+      "validation_max_abs": 1.4210854715202004e-14,
+      "test_max_abs": 1.4210854715202004e-14
+    },
+    {
+      "fold": "F5",
+      "candidate": "c4",
+      "validation_max_abs": 1.4210854715202004e-14,
+      "test_max_abs": 1.4210854715202004e-14
+    }
+  ],
+  "inputs": {
+    "l3_selection_20261202/models/PP-Former/selection_locked.json": "0db244536e0159f6df92b5d97a199633da985bf12ac6e07dad4abe5d831e82a3",
+    "korea_six_models_20261123/jobs/PP-Former_F2_c4_s0/model.pt": "f670e1881841227a2ce811214882a3639d0a367ef320f9715b9157cf98c80fb5",
+    "korea_six_models_20261123/jobs/PP-Former_F2_c4_s0/validation.csv": "2c86ccbc2107ca05b5063452d51f232e0245421dcf9f1183e7be965d82c028c0",
+    "korea_six_models_20261123/jobs/PP-Former_F3_c2_s0/model.pt": "0b158698d8f32f58d4a9e5a1710d819d641c894cabb1a1ee552e2a17c83135d9",
+    "korea_six_models_20261123/jobs/PP-Former_F3_c2_s0/validation.csv": "08e340d99080bb6dcbeba6966cbcc96d636f029158866ea3a8eeba5a5d8d15b1",
+    "korea_six_models_20261123/jobs/PP-Former_F4_c0_s0/model.pt": "37e75ab2b9bccb704c8fb4c2eb0227697851b4a81fd22cd90bcd491278573afe",
+    "korea_six_models_20261123/jobs/PP-Former_F4_c0_s0/validation.csv": "15a3b56447c8dfd494bd91ec1e28669e37bc86e3523022b1322e75d7a9463199",
+    "korea_six_models_20261123/jobs/PP-Former_F5_c4_s0/model.pt": "7fec4de80efb936e5c63069bc649969372b85ed39f6aecdd7b5035f4fae0ed05",
+    "korea_six_models_20261123/jobs/PP-Former_F5_c4_s0/validation.csv": "9797ecb79694d30a3dae0b2c0ee9eea7c462e1315318464d06d94930b729e438"
+  },
+  "code_sha256": "0edf0127b24579f05b4426ea05c1903841ab576c1c02394ee6e81fe71564eaed"
+}

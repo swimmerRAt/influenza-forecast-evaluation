@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "verification_passed": true,
+  "documents_checked": true,
+  "latex_bibliography_compiled": true,
+  "korean_pdf_pages": 1,
+  "english_pdf_pages": 1,
+  "files": {
+    "source/verify.py": "84e23d36d5ddb85ee0686c4438ab27b862d9918a62e7e5704694b3a5c844a73e",
+    "source/replay.py": "e8bd36c560ae99b1388f3808c299bb14a8e251668d8ae0dddf7c80cf938e71b8",
+    "source/collect.py": "310ff7d700d47e955232b358c42627010740daa17e75584b9e9ef06eac788865",
+    "source/parse_releases.py": "9069f79a788a605cc9aa389fd8ef12b66c8b2b170bc5f183d4f0f1edb18ad752",
+    "source/present.py": "ccc2c2490e8a73f356d6bc14dfb8000e42232de7fb54913401d2468e105d4ae0",
+    "source/summarize.py": "6d9c49e246da80a99c208f6a5e0f7e5fd80ef29b93550c93fa2745af1e6afa52",
+    "deliverables/KDCA_회고적재평가_소절과표.pdf": "76795b25fb0286d9c778249172d06f9149c8d4e97a03f386ea415a2fdefaef5d",
+    "deliverables/KDCA_회고적재평가_소절과표.docx": "8e6a371ccc1f708ab341f73874e4f71994697636e02da640ad63684de962660c",
+    "deliverables/table_kdca_replay.csv": "27816c69045245543c36bd7c878bab7dd7a2b30b1ca44c4a885c2504451b3c4d",
+    "deliverables/subsection_kdca_replay.tex": "c49c0a975ce31850073885c88699d191ef6618d73ab2910b27e6231da05f0ee7",
+    "deliverables/KDCA_replay_subsection_table_EN.docx": "aadaf3c63cf7ee74c6d277b7dd930dfbfe537c1d08acee47cc959ddb1da148fc",
+    "deliverables/table_kdca_replay.tex": "343881157355db08aa95f2026821c95ab157c95343017645d88e4bf02e1e5440",
+    "deliverables/KDCA_replay_subsection_table_EN.pdf": "3598470b3b8909ea91d59909df2a029ad27204abee6d3ef03ba86b472b423686",
+    "deliverables/KDCA_replay_subsection_EN.md": "05c8c029e6a2623309fc9518c8674c39b2fc3bf29cdda4c45fc98538d7a0268b",
+    "deliverables/references_kdca_replay.bib": "f53460e555e874408322c7acc43a6eef9f242e70f1dd89c730ee7f7bb8b231b1",
+    "deliverables/KDCA_회고적재평가_소절과표.md": "537ab474b9783a67aa2f95c2f2f09255555961bba12cef4820cf054f2686b369"
+  }
+}

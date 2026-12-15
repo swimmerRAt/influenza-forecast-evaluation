@@ -1,0 +1,16 @@
+{
+  "effective_date": "2026-12-02",
+  "scope": "L3 controlled model-selection analysis; all PP-Former pretraining members",
+  "pretraining_source": "pretrain_big.csv",
+  "source_systems": 69,
+  "allow_pretrain_multi_26": false,
+  "allow_pretrain_bignh_40": false,
+  "candidate_ids": ["c0", "c2", "c4", "c6"],
+  "source_suite": "korea_six_models_20261123",
+  "selection_primary": "per_fold_validation_smae",
+  "selection_sensitivity": "pooled_equal_fold_validation_smae",
+  "calibration": false,
+  "common_seed": 0,
+  "evaluation_points": 4690,
+  "status": "completed single-seed diagnostic; not a five-seed ensemble result"
+}

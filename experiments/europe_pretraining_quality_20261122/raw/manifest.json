@@ -1,0 +1,191 @@
+[
+  {
+    "file": "raw/latest_ILIARIRates.csv",
+    "sha256": "0c3b8c4c3d55c73ec4e4007b0c0a8799071cccccde02dd4d751abad1922e197f",
+    "url": "https://api.github.com/repos/EU-ECDC/Respiratory_viruses_weekly_data/contents/data/ILIARIRates.csv",
+    "original_path": "docs/europe_history_audit_20261122/raw/latest_ILIARIRates.csv",
+    "bytes": 2610524
+  },
+  {
+    "file": "raw/snapshot_20231124.csv",
+    "sha256": "9ddda4e82213ff788be06c56ce1ded50e81d44a899f6236eba24ee05a458267f",
+    "url": "https://api.github.com/repos/EU-ECDC/Respiratory_viruses_weekly_data/contents/data/snapshots/2023-11-24_ILIARIRates.csv",
+    "original_path": "docs/europe_history_audit_20261122/raw/snapshot_20231124.csv",
+    "bytes": 859014
+  },
+  {
+    "file": "raw/snapshot_20260424.csv",
+    "sha256": "3073147c283763855664a43479a5aab1726d866d005e504a40d482ce48c11c76",
+    "url": "https://api.github.com/repos/EU-ECDC/Respiratory_viruses_weekly_data/contents/data/snapshots/2026-04-24_ILIARIRates.csv",
+    "original_path": "docs/europe_history_audit_20261122/raw/snapshot_20260424.csv",
+    "bytes": 2781636
+  },
+  {
+    "file": "raw/delphi_Austria.json",
+    "sha256": "31824028a7cdf5ae8fd72a79092712fd98cc1000389a4d5caa0963fb5c4f61d2",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=austria&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Austria.json",
+    "bytes": 6166
+  },
+  {
+    "file": "raw/delphi_Belgium.json",
+    "sha256": "fd6d8b5b54a5630cb8094d94d035c9fa5d31f698a3cfac0c504bbd5892fa025b",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=belgium&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Belgium.json",
+    "bytes": 6835
+  },
+  {
+    "file": "raw/delphi_Croatia.json",
+    "sha256": "aebcb67c4c15aa1f635cc22fefff874213be8f2b238e1d3058376aab7de063fd",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=croatia&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Croatia.json",
+    "bytes": 56
+  },
+  {
+    "file": "raw/delphi_Czechia.json",
+    "sha256": "cb9b99ec69e35e8b2cd91cf8f9c48f2fca28e182d0a02fb32dfdac8121321831",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=czech+republic&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Czechia.json",
+    "bytes": 7349
+  },
+  {
+    "file": "raw/delphi_Denmark.json",
+    "sha256": "674a75faf08ff3ca4e2b732ab1118831a58c9e6f85161886eaa0dd358968149e",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=denmark&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Denmark.json",
+    "bytes": 6813
+  },
+  {
+    "file": "raw/delphi_Estonia.json",
+    "sha256": "a10a8eddb58da177683ace63d22a8a8a6e4b2461eac692f014b0ec573bec717b",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=estonia&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Estonia.json",
+    "bytes": 6954
+  },
+  {
+    "file": "raw/delphi_Finland.json",
+    "sha256": "fee7f940438b0eb0cff94c21d25c65fa930f3b28694620bc5da08354fa71ab3a",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=finland&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Finland.json",
+    "bytes": 6308
+  },
+  {
+    "file": "raw/delphi_France.json",
+    "sha256": "22dbb5de40d4f2d06dcb42b35f157c062fa904138ebbe3b852b317d84d4856f1",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=france&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_France.json",
+    "bytes": 6067
+  },
+  {
+    "file": "raw/delphi_Greece.json",
+    "sha256": "aebcb67c4c15aa1f635cc22fefff874213be8f2b238e1d3058376aab7de063fd",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=greece&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Greece.json",
+    "bytes": 56
+  },
+  {
+    "file": "raw/delphi_Hungary.json",
+    "sha256": "aebcb67c4c15aa1f635cc22fefff874213be8f2b238e1d3058376aab7de063fd",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=hungary&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Hungary.json",
+    "bytes": 56
+  },
+  {
+    "file": "raw/delphi_Iceland.json",
+    "sha256": "f1c1d9578f191c446d3e4590c5782de00311bcfc4511b684cff45da0400f8544",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=iceland&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Iceland.json",
+    "bytes": 5139
+  },
+  {
+    "file": "raw/delphi_Ireland.json",
+    "sha256": "1f8b826452f9f0d819dfbf182cecd92fa026560b83f930bb9c8b66150b830975",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=ireland&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Ireland.json",
+    "bytes": 6916
+  },
+  {
+    "file": "raw/delphi_Latvia.json",
+    "sha256": "6aa045777f630c74c23492a792e30568e64e2d8bddd12d8b8e4ecf1ff897a70a",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=latvia&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Latvia.json",
+    "bytes": 6815
+  },
+  {
+    "file": "raw/delphi_Lithuania.json",
+    "sha256": "598f94fd844690a59c6863a35a5e64a557125d48028721c3f1666832b02b04ef",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=lithuania&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Lithuania.json",
+    "bytes": 7020
+  },
+  {
+    "file": "raw/delphi_Luxembourg.json",
+    "sha256": "6bebc7d61846676d74eb25a1bf3696a61bbb52340c50910b8340183e882aadaf",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=luxembourg&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Luxembourg.json",
+    "bytes": 7067
+  },
+  {
+    "file": "raw/delphi_Malta.json",
+    "sha256": "9be186a11139f979eb7e22d4ee8b6cb99026fb7b29e8001cd3a5a7f410e0a994",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=malta&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Malta.json",
+    "bytes": 6948
+  },
+  {
+    "file": "raw/delphi_Netherlands.json",
+    "sha256": "37e612a115d68cb8e7486695fbdc9ad348e6197204a8154403e54afc2c065a88",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=netherlands&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Netherlands.json",
+    "bytes": 7174
+  },
+  {
+    "file": "raw/delphi_Norway.json",
+    "sha256": "3ee5afdab869b02ccecea79f356c31970a2590b223622e09b6f19c7df50984a5",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=norway&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Norway.json",
+    "bytes": 6886
+  },
+  {
+    "file": "raw/delphi_Poland.json",
+    "sha256": "81ef3c6a3e1f31d2d8ad5594802b88db92a86955dbe3cdef38161cfc9a7a7cf4",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=poland&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Poland.json",
+    "bytes": 6941
+  },
+  {
+    "file": "raw/delphi_Romania.json",
+    "sha256": "5bc8b28bf7a573232b93ab4509355a6e1154c134caa9154f57d766bc6c11f8fc",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=romania&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Romania.json",
+    "bytes": 6758
+  },
+  {
+    "file": "raw/delphi_Slovakia.json",
+    "sha256": "d4371e110a3573b3ac68c9943bbccab309d2f3588b807bc7b39a69e629e90aa7",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=slovakia&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Slovakia.json",
+    "bytes": 7038
+  },
+  {
+    "file": "raw/delphi_Slovenia.json",
+    "sha256": "c490eb15dd59aff98c8bde41340dd068b9fd0bf650e6a567e1db2cf7b00f3ce3",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=slovenia&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Slovenia.json",
+    "bytes": 6812
+  },
+  {
+    "file": "raw/delphi_Spain.json",
+    "sha256": "ecaaeb45c0ab85ba94194b63dc5d1160812df21df26266ac4022666c3962101a",
+    "url": "https://api.delphi.cmu.edu/epidata/ecdc_ili/?regions=spain&epiweeks=200001-202152",
+    "original_path": "docs/europe_history_audit_20261122/raw/delphi_Spain.json",
+    "bytes": 6816
+  },
+  {
+    "file": "raw/sentinelles_france.csv",
+    "sha256": "d9ed64920d24168400434977554e84bab021b7ceb371f932808b90b9c65dc774",
+    "url": "https://www.sentiweb.fr/api/v1/datasets/rest/dataset?id=inc-3-PAY&span=all&$format=csv",
+    "original_path": "external_country_candidates_20261122/raw/france_ili.csv",
+    "bytes": 99363
+  }
+]

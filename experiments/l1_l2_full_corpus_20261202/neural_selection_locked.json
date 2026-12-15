@@ -1,0 +1,74 @@
+{
+  "pp_arms": [
+    "peakaware_cj_A1",
+    "peakaware_cj_A3"
+  ],
+  "pp_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "pp_loss": "C_pinball75",
+  "primary_output": "raw",
+  "validation_selections": [
+    {
+      "fold": "F2",
+      "condition": "proposed_L2",
+      "ae_z": 0.5412523764853464,
+      "model": "PatchTST",
+      "protocol": "P0_hindcast"
+    },
+    {
+      "fold": "F3",
+      "condition": "proposed_L0.4",
+      "ae_z": 0.3452556243562976,
+      "model": "PatchTST",
+      "protocol": "P0_hindcast"
+    },
+    {
+      "fold": "F4",
+      "condition": "A_mse",
+      "ae_z": 0.4907095394148989,
+      "model": "PatchTST",
+      "protocol": "P0_hindcast"
+    },
+    {
+      "fold": "F5",
+      "condition": "asym_mae_L0.4",
+      "ae_z": 0.6297297076913267,
+      "model": "PatchTST",
+      "protocol": "P0_hindcast"
+    },
+    {
+      "fold": "F2",
+      "condition": "proposed_L2",
+      "ae_z": 0.6528864821023899,
+      "model": "PatchTST",
+      "protocol": "P1b_realtime"
+    },
+    {
+      "fold": "F3",
+      "condition": "proposed_L0.4",
+      "ae_z": 0.43935342026537244,
+      "model": "PatchTST",
+      "protocol": "P1b_realtime"
+    },
+    {
+      "fold": "F4",
+      "condition": "asym_mae_L0.4",
+      "ae_z": 0.592530890901869,
+      "model": "PatchTST",
+      "protocol": "P1b_realtime"
+    },
+    {
+      "fold": "F5",
+      "condition": "asym_mae_L0.4",
+      "ae_z": 0.7722949578562107,
+      "model": "PatchTST",
+      "protocol": "P1b_realtime"
+    }
+  ],
+  "protocol_sha256": "772d2b948c0b6775669a0e5f5c3dfae6def5447324249d56db1f61b2110b1efd"
+}

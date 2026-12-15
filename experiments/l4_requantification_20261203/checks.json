@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "new_training": false,
+  "new_inference": false,
+  "versions": [
+    "historical_mixed69_40_alarm",
+    "latest69_tableV_point",
+    "legacy69_alarm"
+  ],
+  "points_per_version_mode": 4690,
+  "season_count": 4,
+  "sd_ddof": 1,
+  "original_published_results_reproduced": true,
+  "previous_control_results_reproduced": true,
+  "unchanged_test_predictions_across_modes": true,
+  "independent_confusion_counts_verified": true,
+  "exclusion_donors_verified": true,
+  "latest_checkpoint_hashes_verified": true,
+  "latest_test_predictions_max_abs": 0.0,
+  "f4_f5_excluded_and_pooled_identical": true,
+  "completed": "2026-12-03T00:48:58.817305+09:00"
+}

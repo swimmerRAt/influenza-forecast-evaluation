@@ -1,0 +1,42 @@
+{
+  "France": {
+    "rows": 2194,
+    "valid_weeks": 2193,
+    "first_week": "1984-10-29",
+    "last_week": "2026-11-09",
+    "test_2024W36_2026W35_weeks": 104,
+    "missing_test_weeks": [],
+    "duplicate_week_rows": 0
+  },
+  "Portugal": {
+    "rows": 18348,
+    "date_first": "2016-11-01",
+    "date_last": "2026-11-19",
+    "regions": [
+      "Alentejo",
+      "Algarve",
+      "Centro",
+      "Lisboa e Vale do Tejo",
+      "Norte"
+    ],
+    "duplicate_date_region_keys": 0,
+    "test_date_region_rows": 3640,
+    "expected_test_date_region_rows": 3640,
+    "test_weeks_with_any_records": 104,
+    "test_weeks_with_all_date_region_records": 104,
+    "year_rows": {
+      "2026": 1608,
+      "2025": 1825,
+      "2024": 1830,
+      "2023": 1825,
+      "2022": 1825,
+      "2021": 1825,
+      "2020": 1830,
+      "2019": 1825,
+      "2018": 1825,
+      "2017": 1825,
+      "2016": 305
+    },
+    "invalid_test_numeric_rows": 0
+  }
+}

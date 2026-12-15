@@ -1,0 +1,177 @@
+reproduce_table2.py  20261215T125351Z
+112/115 values match the manuscript
+58/58 recomputed values equal the archived result files (|diff| <= 1e-9; max 3.55e-15)
+
+OK  Appendix Table A3-1 | South Korea persistence sMAE | reference: recomputed 0.6416498610199136 vs reported 0.6416
+OK  Appendix Table A3-1 | South Korea persistence sMAE | L1: recomputed 0.5730307274718807 vs reported 0.573
+OK  Appendix Table A3-1 | South Korea persistence sMAE | L2: recomputed 0.5096909945655865 vs reported 0.5097
+OK  Appendix Table A3-1 | South Korea persistence sMAE | L1+L2: recomputed 0.4238315500817862 vs reported 0.4238
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L1 change % | estimate: recomputed -10.694171029502247 vs reported -10.7
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L1 change % | 4-week CI lower: recomputed -13.024330953695616 vs reported -13.0
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L1 change % | 4-week CI upper: recomputed -8.517490679589901 vs reported -8.5
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L2 change % | estimate: recomputed -20.565556773374233 vs reported -20.6
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L2 change % | 4-week CI lower: recomputed -26.23902575079974 vs reported -26.2
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L2 change % | 4-week CI upper: recomputed -15.154397098281347 vs reported -15.2
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L1+L2 change % | estimate: recomputed -33.94659987799288 vs reported -33.9
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L1+L2 change % | 4-week CI lower: recomputed -39.80775529924608 vs reported -39.8
+OK  Table 2 / Appendix Table A9-1 | South Korea persistence, L1+L2 change % | 4-week CI upper: recomputed -28.15450240127712 vs reported -28.2
+OK  Appendix Table A3-1 | 69 surveillance systems persistence sMAE | reference: recomputed 0.6187262774905204 vs reported 0.6187
+OK  Appendix Table A3-1 | 69 surveillance systems persistence sMAE | L1: recomputed 0.5513136042233114 vs reported 0.5513
+OK  Appendix Table A3-1 | 69 surveillance systems persistence sMAE | L2: recomputed 0.5359836906468953 vs reported 0.536
+OK  Appendix Table A3-1 | 69 surveillance systems persistence sMAE | L1+L2: recomputed 0.43974302653516956 vs reported 0.4397
+OK  Table 2 / Appendix Table A9-1 | Countries represented outside South Korea: recomputed 59 vs reported 59
+OK  Table 2 / Appendix Table A9-1 | Surveillance systems outside South Korea: recomputed 69 vs reported 69
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L1 change % | estimate: recomputed -10.895395220747181 vs reported -10.9
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L1 change % | 4-week CI lower: recomputed -12.13531423060741 vs reported -12.1
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L1 change % | 4-week CI upper: recomputed -9.770335757610168 vs reported -9.8
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L2 change % | estimate: recomputed -13.373052002772395 vs reported -13.4
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L2 change % | 4-week CI lower: recomputed -15.989553213903331 vs reported -16.0
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L2 change % | 4-week CI upper: recomputed -11.011783394240334 vs reported -11.0
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L1+L2 change % | estimate: recomputed -28.927695083726775 vs reported -28.9
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L1+L2 change % | 4-week CI lower: recomputed -31.394033092006033 vs reported -31.4
+OK  Table 2 / Appendix Table A9-1 | Outside South Korea persistence, L1+L2 change % | 4-week CI upper: recomputed -26.564340123606247 vs reported -26.6
+OK  Appendix Table A3-2 | PP-Former sMAE, no delay: recomputed 0.43579015942013666 vs reported 0.4358
+OK  Appendix Table A3-2 | PP-Former sMAE, 1-week delay: recomputed 0.537905581409025 vs reported 0.5379
+OK  Appendix Table A3-2 / Results | PP-Former increase in sMAE: recomputed 0.10211542198888829 vs reported 0.102
+OK  Appendix Table A3-2 / Results | PP-Former increase, 4-week CI lower: recomputed 0.05904226680619195 vs reported 0.059
+XX  Appendix Table A3-2 / Results | PP-Former increase, 4-week CI upper: recomputed 0.14546711623317846 vs reported 0.146
+OK  Appendix Table A9-6 | PP-Former increase, 8-week CI lower: recomputed 0.05798865394074984 vs reported 0.058
+OK  Appendix Table A9-6 | PP-Former increase, 8-week CI upper: recomputed 0.14664548290404428 vs reported 0.147
+OK  Appendix Table A9-6 | PP-Former relative increase %: recomputed 23.432245951758823 vs reported 23.4
+OK  Appendix Table A9-6 | PP-Former relative increase %, 4-week CI lower: recomputed 14.448888413297786 vs reported 14.4
+OK  Appendix Table A9-6 | PP-Former relative increase %, 4-week CI upper: recomputed 31.385395541715695 vs reported 31.4
+OK  Appendix Table A3-2 | PatchTST sMAE, no delay: recomputed 0.4919911587009812 vs reported 0.492
+OK  Appendix Table A3-2 | PatchTST sMAE, 1-week delay: recomputed 0.621287157542101 vs reported 0.6213
+OK  Appendix Table A3-2 / Results | PatchTST increase in sMAE: recomputed 0.12929599884111972 vs reported 0.129
+OK  Appendix Table A3-2 / Results | PatchTST increase, 4-week CI lower: recomputed 0.07017768041273281 vs reported 0.07
+OK  Appendix Table A3-2 / Results | PatchTST increase, 4-week CI upper: recomputed 0.19462609168452483 vs reported 0.195
+XX  Appendix Table A9-6 | PatchTST increase, 8-week CI lower: recomputed 0.07345759142554575 vs reported 0.074
+OK  Appendix Table A9-6 | PatchTST increase, 8-week CI upper: recomputed 0.2028986006592572 vs reported 0.203
+OK  Appendix Table A9-6 | PatchTST relative increase %: recomputed 26.280146818594012 vs reported 26.3
+OK  Appendix Table A9-6 | PatchTST relative increase %, 4-week CI lower: recomputed 16.248461001141695 vs reported 16.2
+OK  Appendix Table A9-6 | PatchTST relative increase %, 4-week CI upper: recomputed 36.570296135228126 vs reported 36.6
+OK  Appendix Table A9-6 / A9 text | PatchTST minus PP-Former delay increase: recomputed 0.027180576852231443 vs reported 0.027
+OK  Appendix Table A9-6 / A9 text | PatchTST minus PP-Former, 4-week CI lower: recomputed -0.0018498341041264606 vs reported -0.002
+XX  Appendix Table A9-6 / A9 text | PatchTST minus PP-Former, 4-week CI upper: recomputed 0.05949081251909883 vs reported 0.06
+OK  Appendix Table A9-6 / A9 text | PatchTST minus PP-Former, 8-week CI lower: recomputed 0.003403674732552739 vs reported 0.003
+OK  Appendix Table A9-6 / A9 text | PatchTST minus PP-Former, 8-week CI upper: recomputed 0.06564205307490198 vs reported 0.066
+OK  Table 2 / Appendix Table A3-3 | PP-Former sMAE, fold-specific selection: recomputed 0.537905581409025 vs reported 0.5379
+OK  Table 2 / Appendix Table A3-3 | PP-Former sMAE, pooled, single configuration: recomputed 0.549316480655844 vs reported 0.5493
+OK  Appendix Table A3-3 | PP-Former change, pooled, single configuration: recomputed 0.01141089924681904 vs reported 0.0114
+OK  Table 2 / Appendix A3 text | PP-Former change, pooled, single configuration, 4-week block CI lower: recomputed -0.012811434944392257 vs reported -0.0128
+OK  Table 2 / Appendix A3 text | PP-Former change, pooled, single configuration, 4-week block CI upper: recomputed 0.041239587063746155 vs reported 0.0412
+OK  Table 2 / Appendix Table A3-3 | PP-Former sMAE, pooled, ensemble allowed: recomputed 0.5587768265167944 vs reported 0.5588
+OK  Appendix Table A3-3 | PP-Former change, pooled, ensemble allowed: recomputed 0.020871245107769387 vs reported 0.0209
+OK  Table 2 / Appendix A3 text | PP-Former change, pooled, ensemble allowed, 4-week block CI lower: recomputed -0.0031673024309817324 vs reported -0.0032
+OK  Table 2 / Appendix A3 text | PP-Former change, pooled, ensemble allowed, 4-week block CI upper: recomputed 0.04755076328412013 vs reported 0.0476
+OK  Table 2 / Appendix Table A3-3 | PatchTST sMAE, fold-specific selection: recomputed 0.621287157542101 vs reported 0.6213
+OK  Table 2 / Appendix Table A3-3 | PatchTST sMAE, pooled, single configuration: recomputed 0.5984192947702529 vs reported 0.5984
+OK  Appendix Table A3-3 | PatchTST change, pooled, single configuration: recomputed -0.022867862771848046 vs reported -0.0229
+OK  Table 2 / Appendix Table A3-3 | PatchTST sMAE, pooled, ensemble allowed: recomputed 0.5984192947702529 vs reported 0.5984
+OK  Appendix Table A3-3 | PatchTST change, pooled, ensemble allowed: recomputed -0.022867862771848046 vs reported -0.0229
+OK  Appendix Table A3-3 | Ridge-AT sMAE, fold-specific selection: recomputed 0.6445615201607338 vs reported 0.6446
+OK  Appendix Table A3-3 | GBM-AT sMAE, fold-specific selection: recomputed 0.6447734581134266 vs reported 0.6448
+OK  Appendix Table A3-4 | Final PP-Former ensemble test sMAE: recomputed 0.537905581409025 vs reported 0.5379
+OK  Appendix Table A3-4 | recall | local: recomputed 0.7827460574100857 vs reported 0.783
+OK  Appendix Table A3-4 | recall | pooled_exclude_test: recomputed 0.7821006208798554 vs reported 0.782
+OK  Appendix Table A3-4 | recall | pooled: recomputed 0.7855820332956398 vs reported 0.786
+OK  Appendix Table A3-4 | fpr | local: recomputed 0.14581903029936205 vs reported 0.146
+OK  Appendix Table A3-4 | fpr | pooled_exclude_test: recomputed 0.15617756543550196 vs reported 0.156
+OK  Appendix Table A3-4 | fpr | pooled: recomputed 0.1542784647405844 vs reported 0.154
+OK  Appendix Table A3-4 | fpr_sd | local: recomputed 0.1025816369440828 vs reported 0.103
+OK  Appendix Table A3-4 | fpr_sd | pooled_exclude_test: recomputed 0.12342587099427771 vs reported 0.123
+OK  Appendix Table A3-4 | fpr_sd | pooled: recomputed 0.11260363845517016 vs reported 0.113
+OK  Table 2 / Results | Sensitivity % | pooled excluding evaluation season: recomputed 78.21006208798555 vs reported 78.2
+OK  Table 2 / Results | Sensitivity % | pooled: recomputed 78.55820332956398 vs reported 78.6
+OK  Table 2 / Results | Mean FPR % | pooled excluding evaluation season: recomputed 15.617756543550195 vs reported 15.6
+OK  Table 2 / Results | Mean FPR % | pooled: recomputed 15.427846474058441 vs reported 15.4
+OK  Table 2 | Between-season FPR SD (pp) | pooled excluding evaluation season: recomputed 12.34258709942777 vs reported 12.3
+OK  Table 2 | Between-season FPR SD (pp) | pooled: recomputed 11.260363845517016 vs reported 11.3
+OK  Appendix Table A3-4 footnote | Earlier single-seed PP-Former test sMAE: recomputed 0.6685005159819211 vs reported 0.6685
+OK  Appendix Table A3-4 footnote | Earlier single-seed model recall | local: recomputed 0.6977667385215749 vs reported 0.698
+OK  Appendix Table A3-4 footnote | Earlier single-seed model recall | pooled_exclude_test: recomputed 0.703642145121257 vs reported 0.704
+OK  Appendix Table A3-4 footnote | Earlier single-seed model recall | pooled: recomputed 0.7018958746688989 vs reported 0.702
+OK  Appendix Table A3-4 footnote | Earlier single-seed model fpr | local: recomputed 0.17738369671316745 vs reported 0.177
+OK  Appendix Table A3-4 footnote | Earlier single-seed model fpr | pooled_exclude_test: recomputed 0.16242716118586462 vs reported 0.162
+OK  Appendix Table A3-4 footnote | Earlier single-seed model fpr | pooled: recomputed 0.16739207466181505 vs reported 0.167
+OK  Results: L5 | Evaluation points, 16-week requirement: recomputed 4690 vs reported 4690
+OK  Results: L5 | Evaluation points, 26-week requirement: recomputed 4410 vs reported 4410
+OK  Appendix Table A3-5 | PP-Former sMAE, all 4,690 points: recomputed 0.5379055814090249 vs reported 0.53791
+OK  Appendix Table A3-5 | PP-Former sMAE, 4,410 points: recomputed 0.5081206869025902 vs reported 0.50812
+OK  Appendix Table A3-5 | PP-Former change in sMAE: recomputed -0.029784894506434734 vs reported -0.02978
+OK  Appendix Table A3-5 | PP-Former rank change: recomputed 1 → 1 vs reported 1 → 1
+OK  Appendix Table A3-5 | Persistence sMAE, all 4,690 points: recomputed 0.6416498610199136 vs reported 0.64165
+OK  Appendix Table A3-5 | Persistence sMAE, 4,410 points: recomputed 0.6175507096378996 vs reported 0.61755
+OK  Appendix Table A3-5 | Persistence change in sMAE: recomputed -0.024099151382014017 vs reported -0.0241
+OK  Appendix Table A3-5 | Persistence rank change: recomputed 3 → 5 vs reported 3 → 5
+OK  Appendix Table A3-5 | Ridge-AT sMAE, all 4,690 points: recomputed 0.6445615201607338 vs reported 0.64456
+OK  Appendix Table A3-5 | Ridge-AT sMAE, 4,410 points: recomputed 0.5873790723257415 vs reported 0.58738
+OK  Appendix Table A3-5 | Ridge-AT change in sMAE: recomputed -0.05718244783499227 vs reported -0.05718
+OK  Appendix Table A3-5 | Ridge-AT rank change: recomputed 4 → 2 vs reported 4 → 2
+OK  Appendix Table A3-5 | GBM-AT sMAE, all 4,690 points: recomputed 0.6447734581134266 vs reported 0.64477
+OK  Appendix Table A3-5 | GBM-AT sMAE, 4,410 points: recomputed 0.5955948948230689 vs reported 0.59559
+OK  Appendix Table A3-5 | GBM-AT change in sMAE: recomputed -0.049178563290357635 vs reported -0.04918
+OK  Appendix Table A3-5 | GBM-AT rank change: recomputed 5 → 4 vs reported 5 → 4
+OK  Appendix Table A3-5 | PatchTST sMAE, all 4,690 points: recomputed 0.621287157542101 vs reported 0.62129
+OK  Appendix Table A3-5 | PatchTST sMAE, 4,410 points: recomputed 0.5890731967712266 vs reported 0.58907
+OK  Appendix Table A3-5 | PatchTST change in sMAE: recomputed -0.03221396077087435 vs reported -0.03221
+OK  Appendix Table A3-5 | PatchTST rank change: recomputed 2 → 3 vs reported 2 → 3
+OK  Table 2 / Results | Models (of 5) that changed rank: recomputed 4 vs reported 4
+OK  archived | Korea persistence L1 rel_pct: -10.694171029502247 vs -10.694171029502249 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Korea persistence L1 rel_lower95: -13.024330953695616 vs -13.024330953695616 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Korea persistence L1 rel_upper95: -8.517490679589901 vs -8.517490679589901 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Korea persistence L2 rel_pct: -20.565556773374233 vs -20.565556773374237 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Korea persistence L2 rel_lower95: -26.23902575079974 vs -26.23902575079974 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Korea persistence L2 rel_upper95: -15.154397098281347 vs -15.154397098281349 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Korea persistence L1+L2 rel_pct: -33.94659987799288 vs -33.94659987799288 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Korea persistence L1+L2 rel_lower95: -39.80775529924608 vs -39.80775529924608 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Korea persistence L1+L2 rel_upper95: -28.15450240127712 vs -28.15450240127712 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L1 rel_pct: -10.895395220747181 vs -10.89539522074718 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L1 rel_lower95: -12.13531423060741 vs -12.13531423060741 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L1 rel_upper95: -9.770335757610168 vs -9.770335757610168 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L2 rel_pct: -13.373052002772395 vs -13.373052002772395 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L2 rel_lower95: -15.989553213903331 vs -15.989553213903331 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L2 rel_upper95: -11.011783394240334 vs -11.011783394240334 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L1+L2 rel_pct: -28.927695083726775 vs -28.92769508372677 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L1+L2 rel_lower95: -31.394033092006033 vs -31.394033092006037 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | Outside South Korea persistence L1+L2 rel_upper95: -26.564340123606247 vs -26.564340123606247 (experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv)
+OK  archived | PP-Former matched L2 increase (4-week): 0.10211542198888829 vs 0.1021154219888882 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PP-Former matched L2 4-week lower: 0.05904226680619195 vs 0.0590422668061919 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PP-Former matched L2 4-week upper: 0.14546711623317846 vs 0.1454671162331784 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PP-Former matched L2 increase (8-week): 0.10211542198888829 vs 0.1021154219888882 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PP-Former matched L2 8-week lower: 0.05798865394074984 vs 0.0579886539407498 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PP-Former matched L2 8-week upper: 0.14664548290404428 vs 0.1466454829040442 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PatchTST matched L2 increase (4-week): 0.12929599884111972 vs 0.1292959988411197 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PatchTST matched L2 4-week lower: 0.07017768041273281 vs 0.0701776804127328 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PatchTST matched L2 4-week upper: 0.19462609168452483 vs 0.1946260916845248 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PatchTST matched L2 increase (8-week): 0.12929599884111972 vs 0.1292959988411197 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PatchTST matched L2 8-week lower: 0.07345759142554575 vs 0.0734575914255457 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | PatchTST matched L2 8-week upper: 0.2028986006592572 vs 0.2028986006592571 (experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv)
+OK  archived | L4 final ensemble recall local: 0.7827460574100857 vs 0.7827460574100857 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 final ensemble fpr local: 0.14581903029936205 vs 0.145819030299362 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 final ensemble fpr_sd local: 0.1025816369440828 vs 0.1025816369440828 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 final ensemble recall pooled_exclude_test: 0.7821006208798554 vs 0.7821006208798554 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 final ensemble fpr pooled_exclude_test: 0.15617756543550196 vs 0.1561775654355019 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 final ensemble fpr_sd pooled_exclude_test: 0.12342587099427771 vs 0.1234258709942777 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 final ensemble recall pooled: 0.7855820332956398 vs 0.7855820332956398 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 final ensemble fpr pooled: 0.1542784647405844 vs 0.1542784647405843 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 final ensemble fpr_sd pooled: 0.11260363845517016 vs 0.1126036384551701 (experiments/matched_protocol_20261205/l4/summary.csv)
+OK  archived | L4 earlier single-seed recall local: 0.6977667385215749 vs 0.6977667385215749 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L4 earlier single-seed fpr local: 0.17738369671316745 vs 0.1773836967131674 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L4 earlier single-seed fpr_sd local: 0.19844557680450642 vs 0.1984455768045064 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L4 earlier single-seed recall pooled_exclude_test: 0.703642145121257 vs 0.703642145121257 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L4 earlier single-seed fpr pooled_exclude_test: 0.16242716118586462 vs 0.1624271611858646 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L4 earlier single-seed fpr_sd pooled_exclude_test: 0.11959871615557374 vs 0.1195987161555737 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L4 earlier single-seed recall pooled: 0.7018958746688989 vs 0.7018958746688989 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L4 earlier single-seed fpr pooled: 0.16739207466181505 vs 0.167392074661815 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L4 earlier single-seed fpr_sd pooled: 0.1354287564359215 vs 0.1354287564359215 (experiments/l4_requantification_20261203/l4_summary.csv)
+OK  archived | L5 PP-Former full: 0.5379055814090249 vs 0.5379055814090249 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 PP-Former restricted: 0.5081206869025902 vs 0.5081206869025902 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 Persistence full: 0.6416498610199136 vs 0.6416498610199136 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 Persistence restricted: 0.6175507096378996 vs 0.6175507096378996 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 Ridge-AT full: 0.6445615201607338 vs 0.6445615201607338 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 Ridge-AT restricted: 0.5873790723257415 vs 0.5873790723257415 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 GBM-AT full: 0.6447734581134266 vs 0.6447734581134266 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 GBM-AT restricted: 0.5955948948230689 vs 0.5955948948230689 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 PatchTST full: 0.621287157542101 vs 0.621287157542101 (experiments/l5_final_models_20261205/table_vii_main.csv)
+OK  archived | L5 PatchTST restricted: 0.5890731967712266 vs 0.5890731967712266 (experiments/l5_final_models_20261205/table_vii_main.csv)

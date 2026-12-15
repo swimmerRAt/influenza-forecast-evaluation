@@ -1,0 +1,340 @@
+[
+  {
+    "model": "PP-Former",
+    "fold": "F2",
+    "choice": "equal_top2",
+    "members": [
+      "PP-Former_F2_c1_s0",
+      "PP-Former_F2_c1_s1",
+      "PP-Former_F2_c1_s2",
+      "PP-Former_F2_c1_s3",
+      "PP-Former_F2_c1_s4",
+      "PP-Former_F2_c3_s0",
+      "PP-Former_F2_c3_s1",
+      "PP-Former_F2_c3_s2",
+      "PP-Former_F2_c3_s3",
+      "PP-Former_F2_c3_s4"
+    ]
+  },
+  {
+    "model": "PP-Former",
+    "fold": "F3",
+    "choice": "c4",
+    "members": [
+      "PP-Former_F3_c4_s0",
+      "PP-Former_F3_c4_s1",
+      "PP-Former_F3_c4_s2",
+      "PP-Former_F3_c4_s3",
+      "PP-Former_F3_c4_s4"
+    ]
+  },
+  {
+    "model": "PP-Former",
+    "fold": "F4",
+    "choice": "c5",
+    "members": [
+      "PP-Former_F4_c5_s0",
+      "PP-Former_F4_c5_s1",
+      "PP-Former_F4_c5_s2",
+      "PP-Former_F4_c5_s3",
+      "PP-Former_F4_c5_s4"
+    ]
+  },
+  {
+    "model": "PP-Former",
+    "fold": "F5",
+    "choice": "c5",
+    "members": [
+      "PP-Former_F5_c5_s0",
+      "PP-Former_F5_c5_s1",
+      "PP-Former_F5_c5_s2",
+      "PP-Former_F5_c5_s3",
+      "PP-Former_F5_c5_s4"
+    ]
+  },
+  {
+    "model": "PatchTST",
+    "fold": "F2",
+    "choice": "c6",
+    "members": [
+      "PatchTST_F2_c6_s0",
+      "PatchTST_F2_c6_s1",
+      "PatchTST_F2_c6_s2",
+      "PatchTST_F2_c6_s3",
+      "PatchTST_F2_c6_s4"
+    ]
+  },
+  {
+    "model": "PatchTST",
+    "fold": "F3",
+    "choice": "c4",
+    "members": [
+      "PatchTST_F3_c4_s0",
+      "PatchTST_F3_c4_s1",
+      "PatchTST_F3_c4_s2",
+      "PatchTST_F3_c4_s3",
+      "PatchTST_F3_c4_s4"
+    ]
+  },
+  {
+    "model": "PatchTST",
+    "fold": "F4",
+    "choice": "equal_top2",
+    "members": [
+      "PatchTST_F4_c4_s0",
+      "PatchTST_F4_c4_s1",
+      "PatchTST_F4_c4_s2",
+      "PatchTST_F4_c4_s3",
+      "PatchTST_F4_c4_s4",
+      "PatchTST_F4_c0_s0",
+      "PatchTST_F4_c0_s1",
+      "PatchTST_F4_c0_s2",
+      "PatchTST_F4_c0_s3",
+      "PatchTST_F4_c0_s4"
+    ]
+  },
+  {
+    "model": "PatchTST",
+    "fold": "F5",
+    "choice": "c6",
+    "members": [
+      "PatchTST_F5_c6_s0",
+      "PatchTST_F5_c6_s1",
+      "PatchTST_F5_c6_s2",
+      "PatchTST_F5_c6_s3",
+      "PatchTST_F5_c6_s4"
+    ]
+  },
+  {
+    "model": "TimeMixer",
+    "fold": "F2",
+    "choice": "c5",
+    "members": [
+      "TimeMixer_F2_c5_s0",
+      "TimeMixer_F2_c5_s1",
+      "TimeMixer_F2_c5_s2",
+      "TimeMixer_F2_c5_s3",
+      "TimeMixer_F2_c5_s4"
+    ]
+  },
+  {
+    "model": "TimeMixer",
+    "fold": "F3",
+    "choice": "c6",
+    "members": [
+      "TimeMixer_F3_c6_s0",
+      "TimeMixer_F3_c6_s1",
+      "TimeMixer_F3_c6_s2",
+      "TimeMixer_F3_c6_s3",
+      "TimeMixer_F3_c6_s4"
+    ]
+  },
+  {
+    "model": "TimeMixer",
+    "fold": "F4",
+    "choice": "equal_top2",
+    "members": [
+      "TimeMixer_F4_c5_s0",
+      "TimeMixer_F4_c5_s1",
+      "TimeMixer_F4_c5_s2",
+      "TimeMixer_F4_c5_s3",
+      "TimeMixer_F4_c5_s4",
+      "TimeMixer_F4_c6_s0",
+      "TimeMixer_F4_c6_s1",
+      "TimeMixer_F4_c6_s2",
+      "TimeMixer_F4_c6_s3",
+      "TimeMixer_F4_c6_s4"
+    ]
+  },
+  {
+    "model": "TimeMixer",
+    "fold": "F5",
+    "choice": "equal_top2",
+    "members": [
+      "TimeMixer_F5_c6_s0",
+      "TimeMixer_F5_c6_s1",
+      "TimeMixer_F5_c6_s2",
+      "TimeMixer_F5_c6_s3",
+      "TimeMixer_F5_c6_s4",
+      "TimeMixer_F5_c4_s0",
+      "TimeMixer_F5_c4_s1",
+      "TimeMixer_F5_c4_s2",
+      "TimeMixer_F5_c4_s3",
+      "TimeMixer_F5_c4_s4"
+    ]
+  },
+  {
+    "model": "TimeBridge",
+    "fold": "F2",
+    "choice": "c4",
+    "members": [
+      "TimeBridge_F2_c4_s0",
+      "TimeBridge_F2_c4_s1",
+      "TimeBridge_F2_c4_s2",
+      "TimeBridge_F2_c4_s3",
+      "TimeBridge_F2_c4_s4"
+    ]
+  },
+  {
+    "model": "TimeBridge",
+    "fold": "F3",
+    "choice": "equal_top2",
+    "members": [
+      "TimeBridge_F3_c7_s0",
+      "TimeBridge_F3_c7_s1",
+      "TimeBridge_F3_c7_s2",
+      "TimeBridge_F3_c7_s3",
+      "TimeBridge_F3_c7_s4",
+      "TimeBridge_F3_c2_s0",
+      "TimeBridge_F3_c2_s1",
+      "TimeBridge_F3_c2_s2",
+      "TimeBridge_F3_c2_s3",
+      "TimeBridge_F3_c2_s4"
+    ]
+  },
+  {
+    "model": "TimeBridge",
+    "fold": "F4",
+    "choice": "equal_top2",
+    "members": [
+      "TimeBridge_F4_c4_s0",
+      "TimeBridge_F4_c4_s1",
+      "TimeBridge_F4_c4_s2",
+      "TimeBridge_F4_c4_s3",
+      "TimeBridge_F4_c4_s4",
+      "TimeBridge_F4_c5_s0",
+      "TimeBridge_F4_c5_s1",
+      "TimeBridge_F4_c5_s2",
+      "TimeBridge_F4_c5_s3",
+      "TimeBridge_F4_c5_s4"
+    ]
+  },
+  {
+    "model": "TimeBridge",
+    "fold": "F5",
+    "choice": "equal_top2",
+    "members": [
+      "TimeBridge_F5_c4_s0",
+      "TimeBridge_F5_c4_s1",
+      "TimeBridge_F5_c4_s2",
+      "TimeBridge_F5_c4_s3",
+      "TimeBridge_F5_c4_s4",
+      "TimeBridge_F5_c5_s0",
+      "TimeBridge_F5_c5_s1",
+      "TimeBridge_F5_c5_s2",
+      "TimeBridge_F5_c5_s3",
+      "TimeBridge_F5_c5_s4"
+    ]
+  },
+  {
+    "model": "iTransformer",
+    "fold": "F2",
+    "choice": "c5",
+    "members": [
+      "iTransformer_F2_c5_s0",
+      "iTransformer_F2_c5_s1",
+      "iTransformer_F2_c5_s2",
+      "iTransformer_F2_c5_s3",
+      "iTransformer_F2_c5_s4"
+    ]
+  },
+  {
+    "model": "iTransformer",
+    "fold": "F3",
+    "choice": "equal_top2",
+    "members": [
+      "iTransformer_F3_c6_s0",
+      "iTransformer_F3_c6_s1",
+      "iTransformer_F3_c6_s2",
+      "iTransformer_F3_c6_s3",
+      "iTransformer_F3_c6_s4",
+      "iTransformer_F3_c7_s0",
+      "iTransformer_F3_c7_s1",
+      "iTransformer_F3_c7_s2",
+      "iTransformer_F3_c7_s3",
+      "iTransformer_F3_c7_s4"
+    ]
+  },
+  {
+    "model": "iTransformer",
+    "fold": "F4",
+    "choice": "c5",
+    "members": [
+      "iTransformer_F4_c5_s0",
+      "iTransformer_F4_c5_s1",
+      "iTransformer_F4_c5_s2",
+      "iTransformer_F4_c5_s3",
+      "iTransformer_F4_c5_s4"
+    ]
+  },
+  {
+    "model": "iTransformer",
+    "fold": "F5",
+    "choice": "c6",
+    "members": [
+      "iTransformer_F5_c6_s0",
+      "iTransformer_F5_c6_s1",
+      "iTransformer_F5_c6_s2",
+      "iTransformer_F5_c6_s3",
+      "iTransformer_F5_c6_s4"
+    ]
+  },
+  {
+    "model": "ModernTCN",
+    "fold": "F2",
+    "choice": "equal_top2",
+    "members": [
+      "ModernTCN_F2_c6_s0",
+      "ModernTCN_F2_c6_s1",
+      "ModernTCN_F2_c6_s2",
+      "ModernTCN_F2_c6_s3",
+      "ModernTCN_F2_c6_s4",
+      "ModernTCN_F2_c7_s0",
+      "ModernTCN_F2_c7_s1",
+      "ModernTCN_F2_c7_s2",
+      "ModernTCN_F2_c7_s3",
+      "ModernTCN_F2_c7_s4"
+    ]
+  },
+  {
+    "model": "ModernTCN",
+    "fold": "F3",
+    "choice": "c6",
+    "members": [
+      "ModernTCN_F3_c6_s0",
+      "ModernTCN_F3_c6_s1",
+      "ModernTCN_F3_c6_s2",
+      "ModernTCN_F3_c6_s3",
+      "ModernTCN_F3_c6_s4"
+    ]
+  },
+  {
+    "model": "ModernTCN",
+    "fold": "F4",
+    "choice": "equal_top2",
+    "members": [
+      "ModernTCN_F4_c6_s0",
+      "ModernTCN_F4_c6_s1",
+      "ModernTCN_F4_c6_s2",
+      "ModernTCN_F4_c6_s3",
+      "ModernTCN_F4_c6_s4",
+      "ModernTCN_F4_c4_s0",
+      "ModernTCN_F4_c4_s1",
+      "ModernTCN_F4_c4_s2",
+      "ModernTCN_F4_c4_s3",
+      "ModernTCN_F4_c4_s4"
+    ]
+  },
+  {
+    "model": "ModernTCN",
+    "fold": "F5",
+    "choice": "c6",
+    "members": [
+      "ModernTCN_F5_c6_s0",
+      "ModernTCN_F5_c6_s1",
+      "ModernTCN_F5_c6_s2",
+      "ModernTCN_F5_c6_s3",
+      "ModernTCN_F5_c6_s4"
+    ]
+  }
+]

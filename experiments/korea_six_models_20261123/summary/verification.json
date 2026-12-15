@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "at": "2026-11-24T01:32:12.971384+09:00",
+  "reporting_mode": "raw_only",
+  "training_jobs": 384,
+  "test_predictions_per_model": 4690,
+  "models": [
+    "PP-Former",
+    "PatchTST",
+    "TimeMixer",
+    "iTransformer",
+    "TimeBridge",
+    "ModernTCN"
+  ],
+  "checks": [
+    "original frozen code/input hashes",
+    "full common test cohort",
+    "raw errors and scores recomputed",
+    "all summary CSV columns restricted to raw results"
+  ],
+  "artifacts": {
+    "horizon_smae.csv": "f0eef665fd1100751d2ff6d786d7f51182c86f2759aba2cab3e3d91588c0bee8",
+    "fixed_test_keys.csv": "d4e994b498d78e24123db158fdcb32c9a75e5f38f40e501affd4f3d59f13277a",
+    "selected_configurations.csv": "d3ca37ecedc066c3eed13cd1eb0fafe07d7f3f680c6a606402b99af0f3203da5",
+    "comparison.png": "3f4d46fe51a72a9b8cc50c0e009c7a2e8db7a8f1a27229296f2d42b99a8bf37b",
+    "season_smae.csv": "9d01bdc364fbd68a69443f2d6f7f199551fb8b0fb4a424c2030a23f287de437f",
+    "test_predictions.csv": "f9cfeeb30259f85a406ae31ab0c269e3473fc0595999da30b12e41e548c25349",
+    "paired_block_bootstrap.csv": "6b229f64ffb8e280bb5ef8b32f1bfb6ac2461b7627b6fb04e0f0e55c29755ab0",
+    "comparison.csv": "278a8091dabb80c6f40a5f3128315d8479e60221bf90d284f4cf1e4bf4edf1a9",
+    "stratified_smae.csv": "5c993b446ad45baf9f2b85bc016f5642317d3549095623106888e10cf2bec4d6",
+    "REPORT_KO.md": "f05689da196a0641a04edbe515888017595e8f5df42bc4facdbe61f78d4a215a"
+  }
+}

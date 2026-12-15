@@ -1,0 +1,1 @@
+{"id": "iTransformer_CH_c4_s2", "model": "iTransformer", "fold": "CH", "spec": {"candidate": "c4", "width": 64, "depth": 2, "dropout": 0.1, "lr": 0.001, "loss": "mae", "source": "big", "joint": false, "anchor": false}, "seed": 2}

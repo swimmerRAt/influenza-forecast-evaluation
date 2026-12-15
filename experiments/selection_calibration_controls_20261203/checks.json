@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "new_training": false,
+  "n_fixed": 4690,
+  "n_restricted": 4410,
+  "same_keys_targets_sd": true,
+  "exact_legacy69_2arms_5seeds": true,
+  "original_l3_reproduced": true,
+  "original_mixed_alarm_reproduced": true,
+  "latest_replay_verified": true,
+  "sd_ddof": 1,
+  "season_count": 4,
+  "no_claim_of_pure_leakage_or_leak_free_control": true
+}

@@ -1,0 +1,57 @@
+{
+  "created": "2026-12-02T17:13:40.142601+09:00",
+  "model": "Ridge-AT",
+  "specs": {
+    "c0": {
+      "alpha": 0.1
+    },
+    "c1": {
+      "alpha": 1
+    },
+    "c2": {
+      "alpha": 10
+    },
+    "c3": {
+      "alpha": 100
+    }
+  },
+  "local": {
+    "F2": "c3",
+    "F3": "c3",
+    "F4": "c3",
+    "F5": "c3"
+  },
+  "pooled": {
+    "F2": "c3",
+    "F3": "c3",
+    "F4": "c3",
+    "F5": "c3"
+  },
+  "pooled_scores": {
+    "c0": 0.8733915550342133,
+    "c1": 0.7855593837800546,
+    "c2": 0.6696071728631761,
+    "c3": 0.5511095516293892
+  },
+  "provenance": {
+    "F5_c3.pkl": "bef81c418b9d599294d47c96dbd86c2ce3ddf2cc2497af9c5d0d9fca52b55fbb",
+    "F5_c1.pkl": "faf92e9eb99cb7371277a3760fe08564cfff887aa60a910411b4c24a8ed64a83",
+    "F4_c2.pkl": "82fef3151eff2b8da4cc86f88a3e709f1a399860e74026e7322e8e10967c8d0d",
+    "F4_c1.pkl": "75b069b06f530c64be8b6b4e1852ee8d6be47408cdeaa14a7fa08ae47fb4b060",
+    "F5_c2.pkl": "bc16f67962f467296ccbdf72f721a47bf475d5c8241778c7ee18e4b562b76b80",
+    "F4_c3.pkl": "90684f9dba162aa94d7a8eddbd57b31054df7c24b19f74fa4f130d422987aee0",
+    "F2_c3.pkl": "57d0465d37a22b75d7f3587175d3ddcc8981444d680380f150bf19be89f4bd95",
+    "F3_c0.pkl": "591ca0734a9f9fe3a32d0b36884abfbde83ca2c8a2a0cbce1e855e5aff317b80",
+    "F2_c0.pkl": "ccd28c810cd05f77c9b398e5e1ff6a931f692a6319b61478c97b3fc73a36a898",
+    "F5_c0.pkl": "78b271e697b7bfe632238a37d94aa867a700d3e25ca05b5c9e8be4ec8b3b9dd4",
+    "F3_c3.pkl": "603db06fd958ec5ea311fc472c3a006fa7c0804f9f5f346829433d2f5a720267",
+    "F4_c0.pkl": "ca82f8cc90d9daf58cfb612aee2d1fa850de59e9ff5bcaedcd361fb29b45caa1",
+    "F2_c1.pkl": "f80f7221b55d947c50e7559834cb2d01a1c5823ec2f11370cb3a933fd66c68b1",
+    "F2_c2.pkl": "ae5ba50b7f1916b19ddde99b088f2804027fd43c043d02863b18c4b32385fda4",
+    "F3_c2.pkl": "a646ae6c578601c5e7fd3d965c3a0c017a29f70e78921a2e95fbc2a8ab76b420",
+    "F3_c1.pkl": "5dc1857aa9ddace37bc9a16b4f2c94e01b77e314e853903810bcd7e81fb2599c"
+  },
+  "seed": 0,
+  "protocol_sha256": "709354c40ad6e150f92717ee4fa23bfd43edd91fbe19eb55cd89d6c873c4c674",
+  "code_sha256": "3f7409be5c3240b44e598225b3a85308bcfa2bb173766e2390594237ce546489"
+}

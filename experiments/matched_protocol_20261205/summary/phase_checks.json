@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "n_keys": 4690,
+  "phase_uses_preorigin_observations": true,
+  "thresholds_train_only": true,
+  "baseline_raw": true,
+  "bootstrap_replicates": 2000,
+  "completed": "2026-12-05T21:42:40.478629+09:00",
+  "code_sha256": "8e86f958530b59a232b02b31f9b60d586ca968af28e53c186422080a79aa8398"
+}

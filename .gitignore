@@ -1,0 +1,22 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# secrets
+.env
+*.env
+*.key
+# weights and per-job outputs (distributed separately, see checkpoints/README.md)
+*.pt
+*.pth
+*.ckpt
+*.pkl
+experiments/**/jobs/
+experiments/**/logs/
+*.log
+*.lock
+# local outputs
+results/verification/

@@ -1,0 +1,1 @@
+{"id": "TimeBridge_F5_c5_s2", "model": "TimeBridge", "fold": "F5", "spec": {"candidate": "c5", "width": 64, "depth": 2, "dropout": 0.3, "lr": 0.0003, "loss": "mse", "source": "big", "joint": false, "anchor": false}, "seed": 2}

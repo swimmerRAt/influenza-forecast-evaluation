@@ -1,0 +1,2552 @@
+{
+  "created": "2026-12-03T00:43:24.234876+09:00",
+  "choices": [
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c4",
+      "donor_folds": "F2",
+      "donor_seasons": "2019",
+      "n_tuning": 840,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "donor_folds": "F2|F4|F5",
+      "donor_seasons": "2019|2023|2024",
+      "n_tuning": 3752,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c2",
+      "donor_folds": "F3",
+      "donor_seasons": "2022",
+      "n_tuning": 1218,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F5",
+      "donor_seasons": "2019|2022|2024",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c0",
+      "donor_folds": "F4",
+      "donor_seasons": "2023",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4",
+      "donor_seasons": "2019|2022|2023",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c4",
+      "donor_folds": "F5",
+      "donor_seasons": "2024",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c3",
+      "donor_folds": "F2",
+      "donor_seasons": "2019",
+      "n_tuning": 840,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "donor_folds": "F2|F4|F5",
+      "donor_seasons": "2019|2023|2024",
+      "n_tuning": 3752,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c3",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c3",
+      "donor_folds": "F3",
+      "donor_seasons": "2022",
+      "n_tuning": 1218,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "donor_folds": "F2|F3|F5",
+      "donor_seasons": "2019|2022|2024",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c3",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c3",
+      "donor_folds": "F4",
+      "donor_seasons": "2023",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "donor_folds": "F2|F3|F4",
+      "donor_seasons": "2019|2022|2023",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c3",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c3",
+      "donor_folds": "F5",
+      "donor_seasons": "2024",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c3",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c2",
+      "donor_folds": "F2",
+      "donor_seasons": "2019",
+      "n_tuning": 840,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "donor_folds": "F2|F4|F5",
+      "donor_seasons": "2019|2023|2024",
+      "n_tuning": 3752,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c2",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c2",
+      "donor_folds": "F3",
+      "donor_seasons": "2022",
+      "n_tuning": 1218,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "donor_folds": "F2|F3|F5",
+      "donor_seasons": "2019|2022|2024",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c2",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c2",
+      "donor_folds": "F4",
+      "donor_seasons": "2023",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "donor_folds": "F2|F3|F4",
+      "donor_seasons": "2019|2022|2023",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c2",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c2",
+      "donor_folds": "F5",
+      "donor_seasons": "2024",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c2",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c4",
+      "donor_folds": "F2",
+      "donor_seasons": "2019",
+      "n_tuning": 840,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "donor_folds": "F2|F4|F5",
+      "donor_seasons": "2019|2023|2024",
+      "n_tuning": 3752,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c4",
+      "donor_folds": "F3",
+      "donor_seasons": "2022",
+      "n_tuning": 1218,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F5",
+      "donor_seasons": "2019|2022|2024",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c4",
+      "donor_folds": "F4",
+      "donor_seasons": "2023",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4",
+      "donor_seasons": "2019|2022|2023",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c4",
+      "donor_folds": "F5",
+      "donor_seasons": "2024",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c4",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Persistence",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c0",
+      "donor_folds": "F2",
+      "donor_seasons": "2019",
+      "n_tuning": 840,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Persistence",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "donor_folds": "F2|F4|F5",
+      "donor_seasons": "2019|2023|2024",
+      "n_tuning": 3752,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Persistence",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c0",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Persistence",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c0",
+      "donor_folds": "F3",
+      "donor_seasons": "2022",
+      "n_tuning": 1218,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Persistence",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "donor_folds": "F2|F3|F5",
+      "donor_seasons": "2019|2022|2024",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Persistence",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c0",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Persistence",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c0",
+      "donor_folds": "F4",
+      "donor_seasons": "2023",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Persistence",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "donor_folds": "F2|F3|F4",
+      "donor_seasons": "2019|2022|2023",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Persistence",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c0",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "Persistence",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c0",
+      "donor_folds": "F5",
+      "donor_seasons": "2024",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Persistence",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "Persistence",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c0",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "weight_hi_L0.4",
+      "donor_folds": "F2",
+      "donor_seasons": "2019",
+      "n_tuning": 840,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "weight_hi_L0.4",
+      "donor_folds": "F2|F4|F5",
+      "donor_seasons": "2019|2023|2024",
+      "n_tuning": 3752,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "A_mse",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "A_mse",
+      "donor_folds": "F3",
+      "donor_seasons": "2022",
+      "n_tuning": 1218,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "A_mse",
+      "donor_folds": "F2|F3|F5",
+      "donor_seasons": "2019|2022|2024",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "A_mse",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": true,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "weight_hi_L0.4",
+      "donor_folds": "F4",
+      "donor_seasons": "2023",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "weight_hi_L0.4",
+      "donor_folds": "F2|F3|F4",
+      "donor_seasons": "2019|2022|2023",
+      "n_tuning": 3514,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "A_mse",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": true,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": true
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "A_mse",
+      "donor_folds": "F5",
+      "donor_seasons": "2024",
+      "n_tuning": 1456,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "A_mse",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "A_mse",
+      "donor_folds": "F2|F3|F4|F5",
+      "donor_seasons": "2019|2022|2023|2024",
+      "n_tuning": 4970,
+      "target_season_present": false,
+      "later_tuning_season_present": false,
+      "later_donor_model_present": false
+    }
+  ],
+  "candidate_scores": [
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.3987586250507991
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.4173030376180084
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c4",
+      "selection_score": 0.3773883842906844
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c6",
+      "selection_score": 0.4693286323699855
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.37770186957869517
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.4028243718195099
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "selection_score": 0.3611156469096173
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c6",
+      "selection_score": 0.4023132206578739
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.3930394921677526
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.3828124106705886
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c4",
+      "selection_score": 0.35837813300451604
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c6",
+      "selection_score": 0.3953550721213109
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.4390523599349248
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.3227765272238245
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c4",
+      "selection_score": 0.3501655912892124
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c6",
+      "selection_score": 0.3744806265116219
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.422539991932348
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.4074456545123894
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "selection_score": 0.37187442762885686
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c6",
+      "selection_score": 0.42006429935924944
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.3930394921677526
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.3828124106705886
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c4",
+      "selection_score": 0.35837813300451604
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c6",
+      "selection_score": 0.3953550721213109
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.3045379928739663
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.308912679145186
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c4",
+      "selection_score": 0.3178892491314936
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c6",
+      "selection_score": 0.3212273904074951
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.38078299261989673
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.34966408132900634
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "selection_score": 0.34848107490379676
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c6",
+      "selection_score": 0.38834554976303415
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.3930394921677526
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.3828124106705886
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c4",
+      "selection_score": 0.35837813300451604
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c6",
+      "selection_score": 0.3953550721213109
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.42980899081132
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.4822573986953353
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c4",
+      "selection_score": 0.3880693073066738
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c6",
+      "selection_score": 0.416383639196141
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.3930394921677526
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.3828124106705886
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "selection_score": 0.35837813300451604
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c6",
+      "selection_score": 0.3953550721213109
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.3930394921677526
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.3828124106705886
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c4",
+      "selection_score": 0.35837813300451604
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c6",
+      "selection_score": 0.3953550721213109
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.684022313869643
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.6828173169355054
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.6759103456213758
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c3",
+      "selection_score": 0.6531395423812079
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.8195629828731771
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.7721874188376967
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.6924287653151732
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "selection_score": 0.5828696809968913
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.8733915550342133
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.7855593837800546
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.6696071728631761
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c3",
+      "selection_score": 0.5511095516293892
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 1.0348772715173218
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.8256752786071283
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.6011423955071844
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c3",
+      "selection_score": 0.4558291635268833
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.8221772712513621
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.7438297839499398
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.6493602557481788
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "selection_score": 0.5741525214612618
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.8733915550342133
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.7855593837800546
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.6696071728631761
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c3",
+      "selection_score": 0.5511095516293892
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 1.0270344063827672
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.910748183270399
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.7303479242081679
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c3",
+      "selection_score": 0.4819806421337715
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.9153113305899107
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.8064135929376776
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.6691335551122427
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "selection_score": 0.5303164493472875
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.8733915550342133
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.7855593837800546
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.6696071728631761
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c3",
+      "selection_score": 0.5511095516293892
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.7476322283671214
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.7229967563071859
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.6710280261159761
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c3",
+      "selection_score": 0.6134888584756943
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.8733915550342133
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.7855593837800546
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.6696071728631761
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "selection_score": 0.5511095516293892
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.8733915550342133
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.7855593837800546
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.6696071728631761
+    },
+    {
+      "model": "Ridge-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c3",
+      "selection_score": 0.5511095516293892
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.6325050684941577
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.611476199832917
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.6023122998909994
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c3",
+      "selection_score": 0.6325050684941577
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.5425727341589166
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.5229517914362806
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.5188235005108232
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "selection_score": 0.5468041995985716
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.5294604908636324
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.5097235196178047
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.5057861406336441
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c3",
+      "selection_score": 0.5369890855390842
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.4901237609777799
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.4700387041623774
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.4666740610021073
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c3",
+      "selection_score": 0.5075437433606217
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.5515308254705839
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.5273553222557122
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.5228762266209831
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "selection_score": 0.5582574085941175
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.5294604908636324
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.5097235196178047
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.5057861406336441
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c3",
+      "selection_score": 0.5369890855390842
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.4632494870427779
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.4568281117040822
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.4545158826716275
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c3",
+      "selection_score": 0.4731841163739839
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.5286261055049052
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.5127810052331255
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.5078340811882448
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "selection_score": 0.5377443094095877
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.5294604908636324
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.5097235196178047
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.5057861406336441
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c3",
+      "selection_score": 0.5369890855390842
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.5319636469398141
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.5005510627718425
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c2",
+      "selection_score": 0.4996423189698424
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c3",
+      "selection_score": 0.5347234139275735
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.5294604908636324
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.5097235196178047
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c2",
+      "selection_score": 0.5057861406336441
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c3",
+      "selection_score": 0.5369890855390842
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.5294604908636324
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.5097235196178047
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c2",
+      "selection_score": 0.5057861406336441
+    },
+    {
+      "model": "GBM-AT",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c3",
+      "selection_score": 0.5369890855390842
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.4998562726523881
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.4888005096418065
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c4",
+      "selection_score": 0.4259355694845754
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c5",
+      "selection_score": 0.4829257966287698
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.49270021171590517
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.4957348496962859
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "selection_score": 0.453347646277098
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c5",
+      "selection_score": 0.4893799677098469
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.47468188612712753
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.47807929198605975
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c4",
+      "selection_score": 0.44292829995153643
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c5",
+      "selection_score": 0.4741280054258356
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.4206269093607947
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.4251126188553814
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c4",
+      "selection_score": 0.4116702609748516
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c5",
+      "selection_score": 0.4283721185738018
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.4949097187656391
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.4921908427355646
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "selection_score": 0.4568463599679557
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c5",
+      "selection_score": 0.48475631937216157
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.47468188612712753
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.47807929198605975
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c4",
+      "selection_score": 0.44292829995153643
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c5",
+      "selection_score": 0.4741280054258356
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.4139983882115928
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.4357446397375452
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c4",
+      "selection_score": 0.4011741199022786
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c5",
+      "selection_score": 0.4422430635868578
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.4448271900749252
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.449885922744911
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "selection_score": 0.41292665012056856
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c5",
+      "selection_score": 0.4511803262631431
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.47468188612712753
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.47807929198605975
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c4",
+      "selection_score": 0.44292829995153643
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c5",
+      "selection_score": 0.4741280054258356
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.5642459742837346
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c1",
+      "selection_score": 0.562659399709506
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c4",
+      "selection_score": 0.5329332494444401
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c5",
+      "selection_score": 0.5429710429139131
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.47468188612712753
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c1",
+      "selection_score": 0.47807929198605975
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c4",
+      "selection_score": 0.44292829995153643
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c5",
+      "selection_score": 0.4741280054258356
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.47468188612712753
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c1",
+      "selection_score": 0.47807929198605975
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c4",
+      "selection_score": 0.44292829995153643
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c5",
+      "selection_score": 0.4741280054258356
+    },
+    {
+      "model": "Persistence",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.5614710756045369
+    },
+    {
+      "model": "Persistence",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.5771198162073448
+    },
+    {
+      "model": "Persistence",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.5576530255553479
+    },
+    {
+      "model": "Persistence",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.4992526535993574
+    },
+    {
+      "model": "Persistence",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.6103370400112178
+    },
+    {
+      "model": "Persistence",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.5576530255553479
+    },
+    {
+      "model": "Persistence",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.3996009821877382
+    },
+    {
+      "model": "Persistence",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.48677490379721083
+    },
+    {
+      "model": "Persistence",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.5576530255553479
+    },
+    {
+      "model": "Persistence",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "c0",
+      "selection_score": 0.7702873908297592
+    },
+    {
+      "model": "Persistence",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "c0",
+      "selection_score": 0.5576530255553479
+    },
+    {
+      "model": "Persistence",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "c0",
+      "selection_score": 0.5576530255553479
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "A_mse",
+      "selection_score": 0.3589539629929901
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "C_pinball75",
+      "selection_score": 0.3664162340966135
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "local",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.3527394794153587
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "A_mse",
+      "selection_score": 0.35827849877758017
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "C_pinball75",
+      "selection_score": 0.37339038327023016
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "pooled_exclude_test",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.35223092559194713
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "A_mse",
+      "selection_score": 0.35417906977141095
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "C_pinball75",
+      "selection_score": 0.37077662606184225
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F2",
+      "mode": "pooled",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.3553758797890998
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "A_mse",
+      "selection_score": 0.3418807827529033
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "C_pinball75",
+      "selection_score": 0.3629353544366783
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "local",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.3648107423805578
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "A_mse",
+      "selection_score": 0.36944721999599744
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "C_pinball75",
+      "selection_score": 0.3967795166958646
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "pooled_exclude_test",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.37779312045031127
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "A_mse",
+      "selection_score": 0.35417906977141095
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "C_pinball75",
+      "selection_score": 0.37077662606184225
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F3",
+      "mode": "pooled",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.3553758797890998
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "A_mse",
+      "selection_score": 0.3083746190976515
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "C_pinball75",
+      "selection_score": 0.2927679541597751
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "local",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.2881241578054656
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "A_mse",
+      "selection_score": 0.33640312161451497
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "C_pinball75",
+      "selection_score": 0.34070651423102233
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "pooled_exclude_test",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.33522479320046067
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "A_mse",
+      "selection_score": 0.35417906977141095
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "C_pinball75",
+      "selection_score": 0.37077662606184225
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F4",
+      "mode": "pooled",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.3553758797890998
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "A_mse",
+      "selection_score": 0.4075069142420989
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "C_pinball75",
+      "selection_score": 0.460986961554302
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "local",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.4158291395550172
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "A_mse",
+      "selection_score": 0.35417906977141095
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "C_pinball75",
+      "selection_score": 0.37077662606184225
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "pooled_exclude_test",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.3553758797890998
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "A_mse",
+      "selection_score": 0.35417906977141095
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "C_pinball75",
+      "selection_score": 0.37077662606184225
+    },
+    {
+      "model": "legacy69_ensemble",
+      "fold": "F5",
+      "mode": "pooled",
+      "candidate": "weight_hi_L0.4",
+      "selection_score": 0.3553758797890998
+    }
+  ],
+  "protocol_sha256": "dfc8eec909dee6849b384a87d02fef1cdd6a9c23e3439fe74d1b3e506164773f"
+}

@@ -1,0 +1,1 @@
+{"id": "TimeMixer_F5_c2_s0", "model": "TimeMixer", "fold": "F5", "spec": {"candidate": "c2", "width": 64, "depth": 2, "dropout": 0.3, "lr": 0.001, "loss": "pinball", "source": null, "joint": false, "anchor": false}, "seed": 0}

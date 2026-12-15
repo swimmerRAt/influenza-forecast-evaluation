@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "baseline_predictions_reproduced": true,
+  "confusion_counts_independently_verified": true,
+  "target_season_excluded": true,
+  "f4_f5_pooled_equal": true,
+  "new_training": false,
+  "new_inference": false,
+  "completed": "2026-12-05T17:04:00.555469+09:00"
+}

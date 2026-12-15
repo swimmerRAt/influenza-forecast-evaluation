@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "jobs": [
+    "PatchTST_TW_c0_s0",
+    "PatchTST_FR_c3_s0",
+    "PP-Former_TW_c0_s0",
+    "PP-Former_FR_c3_s0",
+    "PatchTST_CH_c7_s0",
+    "TimeBridge_TW_c0_s0",
+    "TimeBridge_FR_c3_s0",
+    "TimeBridge_CH_c7_s0",
+    "TimeMixer_FR_c3_s0",
+    "TimeMixer_TW_c0_s0",
+    "ModernTCN_FR_c3_s0",
+    "TimeMixer_CH_c7_s0",
+    "ModernTCN_TW_c0_s0",
+    "ModernTCN_CH_c7_s0",
+    "iTransformer_TW_c0_s0",
+    "iTransformer_FR_c3_s0",
+    "iTransformer_CH_c7_s0"
+  ]
+}

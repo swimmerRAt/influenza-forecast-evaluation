@@ -1,0 +1,8 @@
+{
+  "url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/atendimentos-nos-csp-gripe/exports/csv?lang=en&timezone=UTC&use_labels=false&delimiter=%2C",
+  "final_url": "https://transparencia.sns.gov.pt/api/explore/v2.1/catalog/datasets/atendimentos-nos-csp-gripe/exports/csv?lang=en&timezone=UTC&use_labels=false&delimiter=%2C",
+  "content_type": "text/csv; charset=utf-8",
+  "bytes": 885261,
+  "sha256": "99b3a00eef98f7af47844ff2698ab2b3a76ad508426a2e2406776e03cbe46066",
+  "checked_date": "2026-11-22"
+}

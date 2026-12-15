@@ -1,0 +1,17 @@
+{
+  "id": "PP-Former_F4_c7_s2",
+  "model": "PP-Former",
+  "fold": "F4",
+  "spec": {
+    "candidate": "c7",
+    "width": 64,
+    "depth": 3,
+    "dropout": 0.1,
+    "lr": 0.0003,
+    "loss": "mae",
+    "source": "bignh",
+    "joint": true,
+    "anchor": false
+  },
+  "seed": 2
+}

@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "scientific_controls": {
+    "passed": true,
+    "countries": [
+      {
+        "country": "TW",
+        "ages": 8,
+        "test_keys": 3360,
+        "cal_keys": 1664,
+        "val_keys": 1040,
+        "checks_passed": true
+      },
+      {
+        "country": "CH",
+        "ages": 5,
+        "test_keys": 2080,
+        "cal_keys": 1040,
+        "val_keys": 650,
+        "checks_passed": true
+      },
+      {
+        "country": "UK",
+        "ages": 1,
+        "test_keys": 416,
+        "cal_keys": 208,
+        "val_keys": 130,
+        "checks_passed": true
+      },
+      {
+        "country": "FR",
+        "ages": 1,
+        "test_keys": 416,
+        "cal_keys": 208,
+        "val_keys": 130,
+        "checks_passed": true
+      },
+      {
+        "country": "PT",
+        "ages": 1,
+        "test_keys": 416,
+        "cal_keys": 208,
+        "val_keys": 130,
+        "checks_passed": true
+      }
+    ],
+    "checks": [
+      "all five target countries excluded from both source corpora; source precedes tuning",
+      "disjoint chronological source raw dependencies and target split outcomes",
+      "cal/test perturbations cannot alter train/validation/source tensors or scalers",
+      "contemporaneous/future outcomes cannot alter delayed origin inputs",
+      "exact archived cal/test keys; variable target age counts; eight common features"
+    ]
+  },
+  "gpu_smoke_jobs": [
+    "PatchTST_TW_c0_s0",
+    "PatchTST_FR_c3_s0",
+    "PP-Former_TW_c0_s0",
+    "PP-Former_FR_c3_s0",
+    "PatchTST_CH_c7_s0",
+    "TimeBridge_TW_c0_s0",
+    "TimeBridge_FR_c3_s0",
+    "TimeBridge_CH_c7_s0",
+    "TimeMixer_FR_c3_s0",
+    "TimeMixer_TW_c0_s0",
+    "ModernTCN_FR_c3_s0",
+    "TimeMixer_CH_c7_s0",
+    "ModernTCN_TW_c0_s0",
+    "ModernTCN_CH_c7_s0",
+    "iTransformer_TW_c0_s0",
+    "iTransformer_FR_c3_s0",
+    "iTransformer_CH_c7_s0"
+  ],
+  "reporting": {
+    "passed": true,
+    "checks": [
+      "equal age/season metric weights",
+      "known constant paired difference confidence intervals",
+      "test-label perturbation cannot affect calibration",
+      "full synthetic ensemble/calibration/strata/sensitivity/bootstrap/figures/report path"
+    ]
+  },
+  "real_test_scores_computed": false
+}

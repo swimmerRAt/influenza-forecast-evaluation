@@ -1,0 +1,46 @@
+{
+  "archived_function_sha256": "cf2bcefd79f024de927b0eed6429c4f3086f96f09b24ceacb8de97ba51812679",
+  "feature_builder_sha256": "5acdafeef6df1384f9fefbca5a86ba259b603780f45759fd7530c7d2e5a752b3",
+  "baseline_input_sha256": "d25d6f66207f2c76cb2843314571dee86b540f5b6ecac51de2a9f8bc84256a3f",
+  "baseline_counts": [
+    12672,
+    319
+  ],
+  "target_scaling": "synthetic reference used for count-only audit; no target-model fit",
+  "cases": {
+    "delphi": {
+      "combined_counts": [
+        12672,
+        319
+      ],
+      "added_counts": [
+        0,
+        0
+      ]
+    },
+    "france_pre2020W12": {
+      "combined_counts": [
+        14172,
+        565
+      ],
+      "added_counts": [
+        1500,
+        246
+      ]
+    },
+    "france_2010_pre2020W12": {
+      "combined_counts": [
+        13090,
+        368
+      ],
+      "added_counts": [
+        418,
+        49
+      ]
+    }
+  },
+  "delphi_standalone_error": "Empty clean split",
+  "delphi_all_release_dates_before_cutoff": true,
+  "baseline_counts_match_archived_real_run": true,
+  "production_inputs_unchanged": true
+}

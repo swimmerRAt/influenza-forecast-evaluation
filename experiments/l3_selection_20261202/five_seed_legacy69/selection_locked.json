@@ -1,0 +1,44 @@
+{
+  "created": "2026-12-02T17:18:43.536775+09:00",
+  "local": {
+    "F2": "weight_hi_L0.4",
+    "F3": "A_mse",
+    "F4": "weight_hi_L0.4",
+    "F5": "A_mse"
+  },
+  "pooled": {
+    "F2": "A_mse",
+    "F3": "A_mse",
+    "F4": "A_mse",
+    "F5": "A_mse"
+  },
+  "pooled_scores": {
+    "A_mse": 0.354179069771411,
+    "C_pinball75": 0.37077662606184225,
+    "weight_hi_L0.4": 0.35537587978909985
+  },
+  "members_per_candidate": 10,
+  "seeds_per_arm": 5,
+  "arms": [
+    "A1",
+    "A3"
+  ],
+  "source_systems": 69,
+  "candidate_losses": [
+    "A_mse",
+    "C_pinball75",
+    "weight_hi_L0.4"
+  ],
+  "files": {
+    "rerun_1011/results/preds_losszoo_P1b_realtime_s2_cj_A1.csv": "5a9d5d9d1c12407c29234eff00d9f9466768b1b7c354f975449e56bf79de33fd",
+    "rerun_1011/results/preds_losszoo_P1b_realtime_s2_cj_A1_s34a.csv": "a8d686e3629df93c9e351885ca3726c17f50ad51f36ec3422a24e1792bff80ac",
+    "rerun_1011/results/preds_losszoo_P1b_realtime_s2_cj_A1_hb.csv": "4147629fbb02fcc4583ff9b58f87e339dbc101a4f5c04d2bf5a1cfae19f8312b",
+    "rerun_1011/results/preds_losszoo_P1b_realtime_s2_cj_A1_hb34.csv": "65cb16f08e7546c4a9106ed829a06e9082553497fe3156924d2970b5105dcdb7",
+    "rerun_1011/results/preds_losszoo_P1b_realtime_s2_cj_A3.csv": "8e0be00e4d0f1599a52262d30eb176c85f8499fb97e0b5b3d4d32896a5b0e59c",
+    "rerun_1011/results/preds_losszoo_P1b_realtime_s2_cj_A3_s34a.csv": "4800eb77087df9f955a2a3f4755d5e6ed261d175b82e48f40e9451e36d601f1f",
+    "rerun_1011/results/preds_losszoo_P1b_realtime_s2_cj_A3_hb.csv": "c3dceaa2dc80d780bb4b7a91b18db5bcf931f3e8df9082ed6e90b09e109f7ca3",
+    "rerun_1011/results/preds_losszoo_P1b_realtime_s2_cj_A3_hb34.csv": "bf3c8b64317a7a50528dc89cd1f0a502236167e9e1ea2249a2e8af69a7e73311"
+  },
+  "protocol_sha256": "9d97d9dd5c33707676c3e77413c6a2737ef90c84d2a9a120959bdef6dd234081",
+  "code_sha256": "9c3b5f3a360edf030ffbfc7fdd8c54638bfd4c93745202004fb55a268b438c90"
+}

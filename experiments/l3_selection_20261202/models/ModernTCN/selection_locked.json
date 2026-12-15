@@ -1,0 +1,185 @@
+{
+  "created": "2026-12-02T17:14:49.096287+09:00",
+  "model": "ModernTCN",
+  "specs": {
+    "c0": {
+      "candidate": "c0",
+      "width": 64,
+      "depth": 2,
+      "dropout": 0.1,
+      "lr": 0.001,
+      "loss": "mse",
+      "source": null,
+      "joint": false,
+      "anchor": false
+    },
+    "c1": {
+      "candidate": "c1",
+      "width": 64,
+      "depth": 2,
+      "dropout": 0.1,
+      "lr": 0.0003,
+      "loss": "mae",
+      "source": null,
+      "joint": false,
+      "anchor": false
+    },
+    "c4": {
+      "candidate": "c4",
+      "width": 64,
+      "depth": 2,
+      "dropout": 0.1,
+      "lr": 0.001,
+      "loss": "mae",
+      "source": "big",
+      "joint": false,
+      "anchor": false
+    },
+    "c5": {
+      "candidate": "c5",
+      "width": 64,
+      "depth": 2,
+      "dropout": 0.3,
+      "lr": 0.0003,
+      "loss": "mse",
+      "source": "big",
+      "joint": false,
+      "anchor": false
+    }
+  },
+  "local": {
+    "F2": "c0",
+    "F3": "c1",
+    "F4": "c4",
+    "F5": "c5"
+  },
+  "pooled": {
+    "F2": "c4",
+    "F3": "c4",
+    "F4": "c4",
+    "F5": "c4"
+  },
+  "pooled_scores": {
+    "c0": 0.4656820423987362,
+    "c1": 0.4583854227881908,
+    "c4": 0.45244362678334854,
+    "c5": 0.4844195457177674
+  },
+  "provenance": {
+    "F2_c0": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F2_c0_s0",
+      "hashes": {
+        "model.pt": "b9a34ae94bd4bef5c88f1032e1727f91977d13dc9e425e69f27550d64c80f5e0",
+        "validation.csv": "f6e64670530d3f08321c171e012ec1e9bf21e7b7fe779a28b21a9ef1e9ce4720"
+      }
+    },
+    "F2_c1": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F2_c1_s0",
+      "hashes": {
+        "model.pt": "1bf76d89c2b7c5cbf5b64f2a057ddc5574d7c55152d3f9c85bbdfe9da8c375e6",
+        "validation.csv": "95d8fd0165a540b49204891919dbdf2d2b5f148614ac24b657ab740aff8f7081"
+      }
+    },
+    "F2_c4": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F2_c4_s0",
+      "hashes": {
+        "model.pt": "33f17dc77a1754162d6d0b6ec03fa2c6e2b210db1ed5872e9b187ccdfb8a9ae2",
+        "validation.csv": "f49f29a3aa2c1b2adc66a377be0f50fd803a8ace931e05e87fb3d3c4fcfcb0f4"
+      }
+    },
+    "F2_c5": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F2_c5_s0",
+      "hashes": {
+        "model.pt": "9e1517688b8ea111d7e0ecb34f6787164be0244484cff5cb5ae4bb7ebcae22b0",
+        "validation.csv": "14a273195b36169f063d018b08d881043dd5e8f4610f6ca02fd9f7a2244d7e02"
+      }
+    },
+    "F3_c0": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F3_c0_s0",
+      "hashes": {
+        "model.pt": "c489877795fd69bd655797e49499c46ae3c7ce4eda3580dee3c71efe7ea8330e",
+        "validation.csv": "d8c64a86be04e1e9e4b7ac6ba22b17f0b78122143ad2cec702f5f577d180e8a5"
+      }
+    },
+    "F3_c1": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F3_c1_s0",
+      "hashes": {
+        "model.pt": "3dabaabcfd49b513a2f5443b87ce33cb1e06696bd611a617a79b0d6271e03ae7",
+        "validation.csv": "5793733251dd613abfbf843a77856ff095862bcd7554122a1296c7d52bf83376"
+      }
+    },
+    "F3_c4": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F3_c4_s0",
+      "hashes": {
+        "model.pt": "5f392b7c2209b55dccd8eefa33e8941353ed61cdad1a7032965ba072d4bd1605",
+        "validation.csv": "cca5f36c461b35fc76cf91655976f517b01314b4ff01bc093d243da9d39cebaa"
+      }
+    },
+    "F3_c5": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F3_c5_s0",
+      "hashes": {
+        "model.pt": "453192353e72f9b06fffd34280d96ad3f301166153b1e03f2a45fd857d3adb07",
+        "validation.csv": "36f5f506ddcb548dd446137c46fa56d5c1b72d126bf732a20352809e25e2be8c"
+      }
+    },
+    "F4_c0": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F4_c0_s0",
+      "hashes": {
+        "model.pt": "c7e0001836c2147fc3a6059be755907887b3826bd7081bedde78f3212a4908af",
+        "validation.csv": "d0514e699d9ef53ccb0b4a9b80412493ed7a8ebe157978e16ec94c208dcfc033"
+      }
+    },
+    "F4_c1": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F4_c1_s0",
+      "hashes": {
+        "model.pt": "d309178a719cddd74f1bd15a5428c44301e94acf38d0ccb83aace4ba08243d2d",
+        "validation.csv": "5c09e1e42156dd63d62337fde0d6820ac4d3b7f9420ab4a2710a4df3d975076a"
+      }
+    },
+    "F4_c4": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F4_c4_s0",
+      "hashes": {
+        "model.pt": "9f0bdc7670ac8830aaf472ab6d30ab7ee80b8708295a705ac3db75bd42b20353",
+        "validation.csv": "fed41c334b88705eb18afa2624b56b4e9c19fb7a37c67f643a15298b76d5cddf"
+      }
+    },
+    "F4_c5": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F4_c5_s0",
+      "hashes": {
+        "model.pt": "5ecf6d80b8088d970592fc07b6e06cbbdb497e50acf740b63f0264981b585db4",
+        "validation.csv": "d5088ee6ee7945b2f1b6620b01661851bc7bb4581d3adb3cbfffae4379229cca"
+      }
+    },
+    "F5_c0": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F5_c0_s0",
+      "hashes": {
+        "model.pt": "0be7d843d431f29a19272770e039632f6fd6620d775b7760edcddc65b17a703a",
+        "validation.csv": "c236ba580ac36c405c1e4afd87f98b6cbc60418751ea88cdd23e60b429d3822d"
+      }
+    },
+    "F5_c1": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F5_c1_s0",
+      "hashes": {
+        "model.pt": "2b8f7c6459ce3125c234e4e5af696f89f3cc28bacb127d02403039d2d8d0b014",
+        "validation.csv": "2de8d59913e7a59213f6b836ffd8094ea4ab3514b28fa603865efc8b8a70b1f1"
+      }
+    },
+    "F5_c4": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F5_c4_s0",
+      "hashes": {
+        "model.pt": "3cb0470640f1b3364019753854432bd2ec26bf6de7a98ad5ebeb800c3ad4f57f",
+        "validation.csv": "6fa582c122fb7e0784b49806191db20c9c2a2eb3c4f48d782f6fa02a08101a40"
+      }
+    },
+    "F5_c5": {
+      "path": "korea_six_models_20261123/jobs/ModernTCN_F5_c5_s0",
+      "hashes": {
+        "model.pt": "0b2b642e7a475d5274505b25518b3e5ad49731218438c7ce10c260bc855dd9ed",
+        "validation.csv": "dce34083c1149899da8e7506a07bfae8786e99c15470d19065baad060cbc8f4e"
+      }
+    }
+  },
+  "seed": 0,
+  "protocol_sha256": "709354c40ad6e150f92717ee4fa23bfd43edd91fbe19eb55cd89d6c873c4c674",
+  "code_sha256": "3f7409be5c3240b44e598225b3a85308bcfa2bb173766e2390594237ce546489"
+}

@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "n_checkpoints": 30,
+  "horizon_deduplicated": true,
+  "ensemble_weights_respected": true,
+  "train_scalers_used": true,
+  "max_absolute_prediction_difference": 2.842170943040401e-14,
+  "completed": "2026-12-05T17:09:29.498071+09:00",
+  "code_sha256": "137d9a60ed3b0e041365637616b6f0a4db565a9bed79bd2ba640f0f2ee841d66"
+}

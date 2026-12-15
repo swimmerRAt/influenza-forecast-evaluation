@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "models": [
+    "PP-Former",
+    "PatchTST",
+    "TimeBridge",
+    "TimeMixer",
+    "ModernTCN",
+    "iTransformer",
+    "Ridge-AT",
+    "GBM-AT",
+    "GBM-tuned",
+    "Persistence"
+  ],
+  "points_per_condition": 4690,
+  "legacy69_five_seeds_per_arm_independently_verified": true,
+  "checks": [
+    "validation-only selection replay",
+    "69-system PP candidates only",
+    "fixed keys",
+    "identical targets and training standard deviations",
+    "independent 4x7x4 scoring",
+    "difference sign",
+    "persistence negative control"
+  ]
+}

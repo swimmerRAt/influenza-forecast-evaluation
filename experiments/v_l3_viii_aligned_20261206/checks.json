@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "local_equals_viii": true,
+  "fixed_4690_keys": true,
+  "targets_sd_equal": true,
+  "test_scoring_before_lock": false,
+  "created": "2026-12-06T16:58:10.391997+09:00",
+  "code_sha256": "dac18e876a6e38086ebbc5194f03af5bead61ab6034d9e0bf1cc0234744225e4"
+}

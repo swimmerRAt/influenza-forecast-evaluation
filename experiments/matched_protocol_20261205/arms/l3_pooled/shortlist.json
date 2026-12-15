@@ -1,0 +1,1605 @@
+{
+  "created": "2026-12-05T18:01:14.666812+09:00",
+  "tasks": [
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c7_s0",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c7_s1",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c7_s2",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c7_s3",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c7_s4",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c7_s0",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c7_s1",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c7_s2",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c7_s3",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c7_s4",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c7_s0",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c7_s1",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c7_s2",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c7_s3",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c7_s4",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c7_s0",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c7_s1",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c7_s2",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c7_s3",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c7_s4",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c7",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": true,
+          "anchor": true
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c4_s0",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c4_s1",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c4_s2",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c4_s3",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F2_c4_s4",
+        "model": "PP-Former",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c4_s0",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c4_s1",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c4_s2",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c4_s3",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F3_c4_s4",
+        "model": "PP-Former",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c4_s0",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c4_s1",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c4_s2",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c4_s3",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F4_c4_s4",
+        "model": "PP-Former",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c4_s0",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c4_s1",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c4_s2",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c4_s3",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PP-Former_F5_c4_s4",
+        "model": "PP-Former",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 3,
+          "dropout": 0.1,
+          "lr": 0.0003,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": true
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c4_s0",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c4_s1",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c4_s2",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c4_s3",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c4_s4",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c4_s0",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c4_s1",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c4_s2",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c4_s3",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c4_s4",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c4_s0",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c4_s1",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c4_s2",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c4_s3",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c4_s4",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c4_s0",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c4_s1",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c4_s2",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c4_s3",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c4_s4",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c4",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "big",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c6_s0",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c6_s1",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c6_s2",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c6_s3",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F2_c6_s4",
+        "model": "PatchTST",
+        "fold": "F2",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c6_s0",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c6_s1",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c6_s2",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c6_s3",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F3_c6_s4",
+        "model": "PatchTST",
+        "fold": "F3",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c6_s0",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c6_s1",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c6_s2",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c6_s3",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F4_c6_s4",
+        "model": "PatchTST",
+        "fold": "F4",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 4
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c6_s0",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 0
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c6_s1",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 1
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c6_s2",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 2
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c6_s3",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 3
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": {
+        "id": "PatchTST_F5_c6_s4",
+        "model": "PatchTST",
+        "fold": "F5",
+        "spec": {
+          "candidate": "c6",
+          "width": 64,
+          "depth": 2,
+          "dropout": 0.1,
+          "lr": 0.001,
+          "loss": "mae",
+          "source": "bignh",
+          "joint": false,
+          "anchor": false
+        },
+        "seed": 4
+      }
+    }
+  ]
+}

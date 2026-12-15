@@ -1,0 +1,102 @@
+{
+  "created": "2026-12-05T17:37:34.741598+09:00",
+  "selections": [
+    {
+      "model": "PP-Former",
+      "fold": "F2",
+      "choice": "c7",
+      "members": [
+        "PP-Former_F2_c7_s0",
+        "PP-Former_F2_c7_s1",
+        "PP-Former_F2_c7_s2",
+        "PP-Former_F2_c7_s3",
+        "PP-Former_F2_c7_s4"
+      ]
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F3",
+      "choice": "c7",
+      "members": [
+        "PP-Former_F3_c7_s0",
+        "PP-Former_F3_c7_s1",
+        "PP-Former_F3_c7_s2",
+        "PP-Former_F3_c7_s3",
+        "PP-Former_F3_c7_s4"
+      ]
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F4",
+      "choice": "c7",
+      "members": [
+        "PP-Former_F4_c7_s0",
+        "PP-Former_F4_c7_s1",
+        "PP-Former_F4_c7_s2",
+        "PP-Former_F4_c7_s3",
+        "PP-Former_F4_c7_s4"
+      ]
+    },
+    {
+      "model": "PP-Former",
+      "fold": "F5",
+      "choice": "c7",
+      "members": [
+        "PP-Former_F5_c7_s0",
+        "PP-Former_F5_c7_s1",
+        "PP-Former_F5_c7_s2",
+        "PP-Former_F5_c7_s3",
+        "PP-Former_F5_c7_s4"
+      ]
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F2",
+      "choice": "c6",
+      "members": [
+        "PatchTST_F2_c6_s0",
+        "PatchTST_F2_c6_s1",
+        "PatchTST_F2_c6_s2",
+        "PatchTST_F2_c6_s3",
+        "PatchTST_F2_c6_s4"
+      ]
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F3",
+      "choice": "c6",
+      "members": [
+        "PatchTST_F3_c6_s0",
+        "PatchTST_F3_c6_s1",
+        "PatchTST_F3_c6_s2",
+        "PatchTST_F3_c6_s3",
+        "PatchTST_F3_c6_s4"
+      ]
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F4",
+      "choice": "c6",
+      "members": [
+        "PatchTST_F4_c6_s0",
+        "PatchTST_F4_c6_s1",
+        "PatchTST_F4_c6_s2",
+        "PatchTST_F4_c6_s3",
+        "PatchTST_F4_c6_s4"
+      ]
+    },
+    {
+      "model": "PatchTST",
+      "fold": "F5",
+      "choice": "c6",
+      "members": [
+        "PatchTST_F5_c6_s0",
+        "PatchTST_F5_c6_s1",
+        "PatchTST_F5_c6_s2",
+        "PatchTST_F5_c6_s3",
+        "PatchTST_F5_c6_s4"
+      ]
+    }
+  ],
+  "selection_uses_validation_only": true
+}

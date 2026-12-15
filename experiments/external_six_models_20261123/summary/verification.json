@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "at": "2026-11-24T01:32:13.248866+09:00",
+  "reporting_mode": "raw_only",
+  "training_jobs": 480,
+  "test_predictions_per_model": 6688,
+  "models": [
+    "PP-Former",
+    "PatchTST",
+    "TimeMixer",
+    "iTransformer",
+    "TimeBridge",
+    "ModernTCN"
+  ],
+  "checks": [
+    "original frozen code/input hashes",
+    "full common test cohort",
+    "raw errors and scores recomputed",
+    "all summary CSV columns restricted to raw results"
+  ],
+  "artifacts": {
+    "leave_one_country_out.csv": "e6d641b0bbbc5448d598f1debad71fde975c650deee2fb3647fafd864e4fa41d",
+    "country_comparison.csv": "e0c2ef54c76e438b97f372885a1c97e6fc2b222ed3df20c9d555ab0b87d135a6",
+    "matched_five_seed_countries.csv": "84ceb6f05af10d58f6b622d435833c8e0db6fd0b504bd6004d0d78403d7043ed",
+    "comparison.png": "5a8ec37005a70ab1a8b221c5773744f798bc722c3d0da0def1f06efa77826c03",
+    "resources.csv": "6fc98144510e0217aaa7908b21d9f9ff60a90b354170644349ef0caf30a144cf",
+    "comparison.pdf": "ac54c6a84365b0b74c7db0d33e2cb765b23003e1cd454a2787d4ce827ec2d5b0",
+    "test_predictions.csv": "5f323c46426bcde5cbfcb13e971cd9c9ce3f5c871d57e15c6973b77ebcc51662",
+    "paired_block_bootstrap.csv": "706e84daebdf3077433493ffae353b1cd3cc7d044f19d7c89f111f51a881bdcb",
+    "stratified_errors.csv": "d40c6b526355fc0e4b3e68c5e0559328129830268f0321c98dc4726225aa3755",
+    "REPORT_KO.md": "da4b513d7cd7b59253f2ef024008c233e4287e5071e6de318f917187deb204ae",
+    "five_country_macro.csv": "4048e176fb4f2dfd31031599cd66feaa278506cac1032154f2e0b1c72610bc61",
+    "matched_five_seed_macro.csv": "02d9398ffa44b888599cf5296e30ccb5d9119ace4f4790b0734956ac0f759c1e"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "date_kst": "2026-11-22",
+  "status": "candidate_data_audit_no_training",
+  "files": {
+    "fetch_official.py": "4d0abb39119e1598d2d2ccafab8246c6c5cf838595610d245d349ebd905387d9",
+    "who_coverage.csv": "0d32cad4d78a705b68fcbf309d9081997374095142f16a47672572a46fa30783",
+    "audit_who.py": "710b588f2187db85974dbb856f5331161c09aeadbf20456a6a36f20ceab9b068",
+    "download_coverage.json": "521a22db389cdb07a4b343a3d1538c991847777ef3a0ef1e1af5f09cf9b3aab3",
+    "australia_2026_raw_evidence.csv": "ebacb145c2c3746ae002915f2e17c143170519bb47a665534a1ced0a7b5e9127",
+    "REPORT_KO.md": "70397d4b35c6323c568c0bfa47b57fe688143fcc088defcb1b3fe6aa4dfcf79f",
+    "raw/portugal_daily.csv": "99b3a00eef98f7af47844ff2698ab2b3a76ad508426a2e2406776e03cbe46066",
+    "raw/france_ili.csv": "d9ed64920d24168400434977554e84bab021b7ceb371f932808b90b9c65dc774",
+    "raw/hongkong_2026.html.metadata.json": "5a0d2cfa2831207e079ad35c48d4f6458843ad4a07010e64c6977a5aafe9587c",
+    "raw/portugal_daily.csv.metadata.json": "c5da42aaaf3266857c01252947b1f53abdec57553d90b9d6a41197857998e5f0",
+    "raw/canada_explore.html": "8320dce3b42dd67cb90487866a7e653de2cc9d077308b734f4b50b3c62097c1a",
+    "raw/france_ili.csv.metadata.json": "b2c1128004c74aa787703a3e568a6ccbd9dcef11019740b88f7f48d26baab935",
+    "raw/canada_explore.html.metadata.json": "feabc64a05414a3a174b4cd3d98053a82e80610b2456b296f890512e8cf5a0de",
+    "raw/fetch_results.json": "fd5b6c1751d3b639c901ef10d8885964dd02eb6ef229de055827568e0baaaf56",
+    "raw/hongkong_2026.html": "d87a1613ec888695a2593a3922ef7dbbe5768b72cb6a6fec45a7d7624c1d963a"
+  }
+}

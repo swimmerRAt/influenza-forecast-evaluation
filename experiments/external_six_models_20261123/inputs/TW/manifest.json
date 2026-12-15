@@ -1,0 +1,472 @@
+{
+  "code": "TW",
+  "country": "Taiwan",
+  "ages": [
+    "0-2",
+    "3-6",
+    "7-12",
+    "13-15",
+    "16-18",
+    "19-24",
+    "25-64",
+    "65+"
+  ],
+  "weeks": 105,
+  "calendar": "Taiwan epidemiological W36-W35",
+  "unit": "ILI visits per 1000 outpatient visits",
+  "train_seasons": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "tune_season": 2022,
+  "calibration_season": 2023,
+  "test_seasons": [
+    2024,
+    2025
+  ],
+  "jobs": [
+    {
+      "id": "blocked_A1_TW_s0",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "dlinear_A1_TW_s0",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "patchtst_A1_TW_s0",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "blocked_A2_TW_s0",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "dlinear_A2_TW_s0",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "patchtst_A2_TW_s0",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "blocked_A3_TW_s0",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "dlinear_A3_TW_s0",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "patchtst_A3_TW_s0",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "blocked_A4_TW_s0",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "dlinear_A4_TW_s0",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "patchtst_A4_TW_s0",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 0
+    },
+    {
+      "id": "blocked_A1_TW_s1",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "dlinear_A1_TW_s1",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "patchtst_A1_TW_s1",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "blocked_A2_TW_s1",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "dlinear_A2_TW_s1",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "patchtst_A2_TW_s1",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "blocked_A3_TW_s1",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "dlinear_A3_TW_s1",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "patchtst_A3_TW_s1",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "blocked_A4_TW_s1",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "dlinear_A4_TW_s1",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "patchtst_A4_TW_s1",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 1
+    },
+    {
+      "id": "blocked_A1_TW_s2",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "dlinear_A1_TW_s2",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "patchtst_A1_TW_s2",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "blocked_A2_TW_s2",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "dlinear_A2_TW_s2",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "patchtst_A2_TW_s2",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "blocked_A3_TW_s2",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "dlinear_A3_TW_s2",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "patchtst_A3_TW_s2",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "blocked_A4_TW_s2",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "dlinear_A4_TW_s2",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "patchtst_A4_TW_s2",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 2
+    },
+    {
+      "id": "blocked_A1_TW_s3",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "dlinear_A1_TW_s3",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "patchtst_A1_TW_s3",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "blocked_A2_TW_s3",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "dlinear_A2_TW_s3",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "patchtst_A2_TW_s3",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "blocked_A3_TW_s3",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "dlinear_A3_TW_s3",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "patchtst_A3_TW_s3",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "blocked_A4_TW_s3",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "dlinear_A4_TW_s3",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "patchtst_A4_TW_s3",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 3
+    },
+    {
+      "id": "blocked_A1_TW_s4",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "dlinear_A1_TW_s4",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "patchtst_A1_TW_s4",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "blocked_A2_TW_s4",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "dlinear_A2_TW_s4",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "patchtst_A2_TW_s4",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "blocked_A3_TW_s4",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "dlinear_A3_TW_s4",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "patchtst_A3_TW_s4",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "blocked_A4_TW_s4",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "dlinear_A4_TW_s4",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 4
+    },
+    {
+      "id": "patchtst_A4_TW_s4",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "TW",
+      "seed": 4
+    }
+  ],
+  "total": 60,
+  "features": [
+    "ili",
+    "delta_ili",
+    "week_sin",
+    "week_cos",
+    "days_since_peak",
+    "ili_lag1",
+    "ili_lag2",
+    "ili_lag3"
+  ],
+  "input_snapshot_hashes": {
+    "roles.csv": "c9f7124edbc9cf65912cb960a2fdf28dcbb7bdb48d0f46814b641823e261084e",
+    "gbm_parameters.json": "7d1d0c02e2fe06eb5d3da71eefd4c420a5fb8ca61d45b8a237da50926e1f547d",
+    "pretrain_bignh.csv": "48cf9862086ab677d5c710aff0a003fc5683e9b93cce5bc3dbaa34d1065cc7fe",
+    "pretrain_big.csv": "d25d6f66207f2c76cb2843314571dee86b540f5b6ecac51de2a9f8bc84256a3f",
+    "kr_weekly_panel.csv": "c0efd58b10587060b5ff6a87182b67d1443093b4ef91e67678a605a6548278ee"
+  }
+}

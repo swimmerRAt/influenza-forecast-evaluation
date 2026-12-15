@@ -1,0 +1,1 @@
+{"id": "iTransformer_F3_c7_s3", "model": "iTransformer", "fold": "F3", "spec": {"candidate": "c7", "width": 128, "depth": 2, "dropout": 0.3, "lr": 0.0003, "loss": "pinball", "source": "bignh", "joint": false, "anchor": false}, "seed": 3}

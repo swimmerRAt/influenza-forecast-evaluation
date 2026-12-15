@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "constant_effect_preserved": true,
+  "constant_effect_interaction_zero": true,
+  "actual_calendar_and_phase_cells_used": true,
+  "replicates": 100,
+  "created": "2026-12-05T17:23:01.979032+09:00",
+  "code_sha256": "7c9141e61cf127f09f39da90d4f394eaf706f69ce1ee69b8ffb7b087941db519"
+}

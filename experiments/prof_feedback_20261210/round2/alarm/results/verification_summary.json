@@ -1,0 +1,8 @@
+{
+ "multiplier_max_abs_diff": 1.9737544931786033e-12,
+ "alarm_decisions_compared": 23450,
+ "alarm_mismatches": 0,
+ "exp5_table_max_abs_diff": 8.326672684688674e-17,
+ "onset_rows": 28,
+ "onset_agree": 28
+}

@@ -1,0 +1,471 @@
+{
+  "code": "FR",
+  "country": "France",
+  "ages": [
+    "total"
+  ],
+  "weeks": 104,
+  "calendar": "ISO W36-W35",
+  "unit": "ILI incidence per 100000 population",
+  "train_seasons": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "tune_season": 2022,
+  "calibration_season": 2023,
+  "test_seasons": [
+    2024,
+    2025
+  ],
+  "jobs": [
+    {
+      "id": "blocked_A1_FR_s0",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "dlinear_A1_FR_s0",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "patchtst_A1_FR_s0",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "blocked_A2_FR_s0",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "dlinear_A2_FR_s0",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "patchtst_A2_FR_s0",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "blocked_A3_FR_s0",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "dlinear_A3_FR_s0",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "patchtst_A3_FR_s0",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "blocked_A4_FR_s0",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "dlinear_A4_FR_s0",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "patchtst_A4_FR_s0",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 0
+    },
+    {
+      "id": "blocked_A1_FR_s1",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "dlinear_A1_FR_s1",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "patchtst_A1_FR_s1",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "blocked_A2_FR_s1",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "dlinear_A2_FR_s1",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "patchtst_A2_FR_s1",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "blocked_A3_FR_s1",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "dlinear_A3_FR_s1",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "patchtst_A3_FR_s1",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "blocked_A4_FR_s1",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "dlinear_A4_FR_s1",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "patchtst_A4_FR_s1",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 1
+    },
+    {
+      "id": "blocked_A1_FR_s2",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "dlinear_A1_FR_s2",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "patchtst_A1_FR_s2",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "blocked_A2_FR_s2",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "dlinear_A2_FR_s2",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "patchtst_A2_FR_s2",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "blocked_A3_FR_s2",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "dlinear_A3_FR_s2",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "patchtst_A3_FR_s2",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "blocked_A4_FR_s2",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "dlinear_A4_FR_s2",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "patchtst_A4_FR_s2",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 2
+    },
+    {
+      "id": "blocked_A1_FR_s3",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "dlinear_A1_FR_s3",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "patchtst_A1_FR_s3",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "blocked_A2_FR_s3",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "dlinear_A2_FR_s3",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "patchtst_A2_FR_s3",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "blocked_A3_FR_s3",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "dlinear_A3_FR_s3",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "patchtst_A3_FR_s3",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "blocked_A4_FR_s3",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "dlinear_A4_FR_s3",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "patchtst_A4_FR_s3",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 3
+    },
+    {
+      "id": "blocked_A1_FR_s4",
+      "experiment": "blocked",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "dlinear_A1_FR_s4",
+      "experiment": "dlinear",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "patchtst_A1_FR_s4",
+      "experiment": "patchtst",
+      "variant": 1,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "blocked_A2_FR_s4",
+      "experiment": "blocked",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "dlinear_A2_FR_s4",
+      "experiment": "dlinear",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "patchtst_A2_FR_s4",
+      "experiment": "patchtst",
+      "variant": 2,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "blocked_A3_FR_s4",
+      "experiment": "blocked",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "dlinear_A3_FR_s4",
+      "experiment": "dlinear",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "patchtst_A3_FR_s4",
+      "experiment": "patchtst",
+      "variant": 3,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "blocked_A4_FR_s4",
+      "experiment": "blocked",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "dlinear_A4_FR_s4",
+      "experiment": "dlinear",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 4
+    },
+    {
+      "id": "patchtst_A4_FR_s4",
+      "experiment": "patchtst",
+      "variant": 4,
+      "fold": "FR",
+      "seed": 4
+    }
+  ],
+  "total": 60,
+  "features": [
+    "ili",
+    "delta_ili",
+    "week_sin",
+    "week_cos",
+    "days_since_peak",
+    "ili_lag1",
+    "ili_lag2",
+    "ili_lag3"
+  ],
+  "input_snapshot_hashes": {
+    "roles.csv": "e926e08278bd49490aed9536ded67607f10bc472fa20a1cc77caeb34418d5e00",
+    "gbm_parameters.json": "7d1d0c02e2fe06eb5d3da71eefd4c420a5fb8ca61d45b8a237da50926e1f547d",
+    "pretrain_bignh.csv": "48cf9862086ab677d5c710aff0a003fc5683e9b93cce5bc3dbaa34d1065cc7fe",
+    "pretrain_big.csv": "d25d6f66207f2c76cb2843314571dee86b540f5b6ecac51de2a9f8bc84256a3f",
+    "kr_weekly_panel.csv": "1a6dd1a295642adcf0e62b32d961e540d8849d7a17be01e98a20de8d9deeac7c"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "MANUSCRIPT_D_KO.md": "d72884a4f04eb4cd223821cd3a2dfad55f6ca260b0c3a19d95b7ea4b9b983cb7",
+  "PROTOCOL_KO.md": "60196d42ad0544c303208ed39a591aaf752a66ee51a172071990811afcff658f",
+  "RESULTS_KO.md": "ff535ff4e73a6d3d421979df987a73d82892e8f5fbb9bcbf8c7f5b9bdb0cae00",
+  "all_models_summary.csv": "c8aec7f3cfb005a0106c27724d1207869b353cd311f4e63c5ec5f383a348fb50",
+  "analysis_locked.json": "a8c1dc5500f484c2f5cd3f349f500cfb28d91aaba35b7a480ecce7b0b982b1d1",
+  "analyze.py": "878749c22244aff15641f7157570fad04cebdca6eab0a3b1c4a69e4d7408e06b",
+  "baseline_choices.csv": "13d67599f7de6fe08b7bb0b1fc81e6d85ec4b1ac605e1c9d4e10d3a4d9361769",
+  "cell_scores.csv": "841df696428cbed38ca04269121b51742d2ecee03cc0ea3083e96878c951e8ad",
+  "checks.json": "9fef1120b18277c3f6e7895dc5dc01707891ce963e639595ecd72a33f95ee0e3",
+  "evaluation_mask.csv": "6c0d4bdc4eeb8aba0bf303f56298a60130a68d47ba776e61a030aad9f18608f6",
+  "excluded_points.csv": "46fe840a587d3db4d9864f66ba8fd5dd604e7f791441054adcb109fe3ba3da20",
+  "input_manifest.json": "10db7a7d7a863547dc4c1bda11164043603dcc3d35ab7905c80cd0ed512e5c44",
+  "neural6_summary.csv": "a0676020ca4fb7e0a4c2cd8703e3486e081989989d1fcd7ebc64e1761d8806e1",
+  "neural_members.csv": "ba922eddfe99c8f264cc48e4c1e57eccd9fe4ec038f68c734362f0e7760bbf46",
+  "paired_predictions.csv": "b7a647ce4864b5dddc51e4e22545a0ae211e59dda9fea0e08e75c04c1b5a74bc",
+  "pairwise_comparisons.csv": "0fcfcece026726294f6eee57aeeae7a16743dea0ed8e614afa65656435da73af",
+  "scores.csv": "bd9b626bb2126dac5d33ac56feea561cea3db065a9ca8444ed2662a08cafe185",
+  "season_scores.csv": "a65c052cfa4d088bf4485ba5c2fb9d098e91cd53d2e97129cc67d826596e7a78",
+  "table_vii_main.csv": "55efaf1d0cd1b60cdc9bbd3027902c8174b36c855f4aade61c2f0a42c463fd45"
+}

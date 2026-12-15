@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "all_cells_have_exact_two_arms_five_seeds": true,
+  "candidates_share_validation_keys": true,
+  "fixed_test_points": 4690,
+  "targets_and_sd_match_latest": true,
+  "selection_sha256": "68232b8f147e62e3de58228531cc053935fb0abd5db2de87f04f79b9118f357e",
+  "predictions_sha256": "b6be8258d640a78b43127e80b629d0db7a514fe58fafa906a288ee08c8f5d754"
+}

@@ -1,0 +1,5105 @@
+{
+  "created": "2026-11-23T23:58:12.455992+09:00",
+  "jobs": [
+    {
+      "id": "PP-Former_TW_c5_s0",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_TW_c5_s1",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_TW_c5_s2",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_TW_c5_s3",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_TW_c5_s4",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_TW_c7_s0",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_TW_c7_s1",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_TW_c7_s2",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_TW_c7_s3",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_TW_c7_s4",
+      "model": "PP-Former",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_CH_c6_s0",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_CH_c6_s1",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_CH_c6_s2",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_CH_c6_s3",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_CH_c6_s4",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_CH_c4_s0",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_CH_c4_s1",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_CH_c4_s2",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_CH_c4_s3",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_CH_c4_s4",
+      "model": "PP-Former",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_UK_c6_s0",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_UK_c6_s1",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_UK_c6_s2",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_UK_c6_s3",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_UK_c6_s4",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_UK_c4_s0",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_UK_c4_s1",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_UK_c4_s2",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_UK_c4_s3",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_UK_c4_s4",
+      "model": "PP-Former",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_FR_c7_s0",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_FR_c7_s1",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_FR_c7_s2",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_FR_c7_s3",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_FR_c7_s4",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_FR_c4_s0",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_FR_c4_s1",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_FR_c4_s2",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_FR_c4_s3",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_FR_c4_s4",
+      "model": "PP-Former",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_PT_c6_s0",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_PT_c6_s1",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_PT_c6_s2",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_PT_c6_s3",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_PT_c6_s4",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "big",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PP-Former_PT_c7_s0",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 0
+    },
+    {
+      "id": "PP-Former_PT_c7_s1",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 1
+    },
+    {
+      "id": "PP-Former_PT_c7_s2",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 2
+    },
+    {
+      "id": "PP-Former_PT_c7_s3",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 3
+    },
+    {
+      "id": "PP-Former_PT_c7_s4",
+      "model": "PP-Former",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 64,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": true,
+        "anchor": true
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_TW_c2_s0",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_TW_c2_s1",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_TW_c2_s2",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_TW_c2_s3",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_TW_c2_s4",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_TW_c7_s0",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_TW_c7_s1",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_TW_c7_s2",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_TW_c7_s3",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_TW_c7_s4",
+      "model": "PatchTST",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_CH_c4_s0",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_CH_c4_s1",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_CH_c4_s2",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_CH_c4_s3",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_CH_c4_s4",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_CH_c1_s0",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_CH_c1_s1",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_CH_c1_s2",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_CH_c1_s3",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_CH_c1_s4",
+      "model": "PatchTST",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c1",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_UK_c4_s0",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_UK_c4_s1",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_UK_c4_s2",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_UK_c4_s3",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_UK_c4_s4",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_UK_c6_s0",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_UK_c6_s1",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_UK_c6_s2",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_UK_c6_s3",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_UK_c6_s4",
+      "model": "PatchTST",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_FR_c0_s0",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_FR_c0_s1",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_FR_c0_s2",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_FR_c0_s3",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_FR_c0_s4",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_FR_c3_s0",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_FR_c3_s1",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_FR_c3_s2",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_FR_c3_s3",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_FR_c3_s4",
+      "model": "PatchTST",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_PT_c0_s0",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_PT_c0_s1",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_PT_c0_s2",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_PT_c0_s3",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_PT_c0_s4",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "PatchTST_PT_c3_s0",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "PatchTST_PT_c3_s1",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "PatchTST_PT_c3_s2",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "PatchTST_PT_c3_s3",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "PatchTST_PT_c3_s4",
+      "model": "PatchTST",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c3",
+        "width": 128,
+        "depth": 3,
+        "dropout": 0.1,
+        "lr": 0.0003,
+        "loss": "mae",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_TW_c7_s0",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_TW_c7_s1",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_TW_c7_s2",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_TW_c7_s3",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_TW_c7_s4",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_TW_c0_s0",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_TW_c0_s1",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_TW_c0_s2",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_TW_c0_s3",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_TW_c0_s4",
+      "model": "TimeBridge",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_CH_c5_s0",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_CH_c5_s1",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_CH_c5_s2",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_CH_c5_s3",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_CH_c5_s4",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_CH_c4_s0",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_CH_c4_s1",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_CH_c4_s2",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_CH_c4_s3",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_CH_c4_s4",
+      "model": "TimeBridge",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_UK_c6_s0",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_UK_c6_s1",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_UK_c6_s2",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_UK_c6_s3",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_UK_c6_s4",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_UK_c4_s0",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_UK_c4_s1",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_UK_c4_s2",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_UK_c4_s3",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_UK_c4_s4",
+      "model": "TimeBridge",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_FR_c7_s0",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_FR_c7_s1",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_FR_c7_s2",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_FR_c7_s3",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_FR_c7_s4",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_FR_c4_s0",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_FR_c4_s1",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_FR_c4_s2",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_FR_c4_s3",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_FR_c4_s4",
+      "model": "TimeBridge",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_PT_c4_s0",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_PT_c4_s1",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_PT_c4_s2",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_PT_c4_s3",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_PT_c4_s4",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeBridge_PT_c6_s0",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeBridge_PT_c6_s1",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeBridge_PT_c6_s2",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeBridge_PT_c6_s3",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeBridge_PT_c6_s4",
+      "model": "TimeBridge",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_TW_c2_s0",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_TW_c2_s1",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_TW_c2_s2",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_TW_c2_s3",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_TW_c2_s4",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_TW_c7_s0",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_TW_c7_s1",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_TW_c7_s2",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_TW_c7_s3",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_TW_c7_s4",
+      "model": "TimeMixer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_CH_c4_s0",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_CH_c4_s1",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_CH_c4_s2",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_CH_c4_s3",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_CH_c4_s4",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_CH_c5_s0",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_CH_c5_s1",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_CH_c5_s2",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_CH_c5_s3",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_CH_c5_s4",
+      "model": "TimeMixer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_UK_c6_s0",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_UK_c6_s1",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_UK_c6_s2",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_UK_c6_s3",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_UK_c6_s4",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_UK_c5_s0",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_UK_c5_s1",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_UK_c5_s2",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_UK_c5_s3",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_UK_c5_s4",
+      "model": "TimeMixer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_FR_c4_s0",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_FR_c4_s1",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_FR_c4_s2",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_FR_c4_s3",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_FR_c4_s4",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_FR_c5_s0",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_FR_c5_s1",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_FR_c5_s2",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_FR_c5_s3",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_FR_c5_s4",
+      "model": "TimeMixer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_PT_c4_s0",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_PT_c4_s1",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_PT_c4_s2",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_PT_c4_s3",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_PT_c4_s4",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "TimeMixer_PT_c6_s0",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "TimeMixer_PT_c6_s1",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "TimeMixer_PT_c6_s2",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "TimeMixer_PT_c6_s3",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "TimeMixer_PT_c6_s4",
+      "model": "TimeMixer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_TW_c7_s0",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_TW_c7_s1",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_TW_c7_s2",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_TW_c7_s3",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_TW_c7_s4",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_TW_c2_s0",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_TW_c2_s1",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_TW_c2_s2",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_TW_c2_s3",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_TW_c2_s4",
+      "model": "ModernTCN",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_CH_c4_s0",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_CH_c4_s1",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_CH_c4_s2",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_CH_c4_s3",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_CH_c4_s4",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_CH_c6_s0",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_CH_c6_s1",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_CH_c6_s2",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_CH_c6_s3",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_CH_c6_s4",
+      "model": "ModernTCN",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_UK_c4_s0",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_UK_c4_s1",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_UK_c4_s2",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_UK_c4_s3",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_UK_c4_s4",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_UK_c6_s0",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_UK_c6_s1",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_UK_c6_s2",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_UK_c6_s3",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_UK_c6_s4",
+      "model": "ModernTCN",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_FR_c4_s0",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_FR_c4_s1",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_FR_c4_s2",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_FR_c4_s3",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_FR_c4_s4",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_FR_c6_s0",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_FR_c6_s1",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_FR_c6_s2",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_FR_c6_s3",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_FR_c6_s4",
+      "model": "ModernTCN",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_PT_c0_s0",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_PT_c0_s1",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_PT_c0_s2",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_PT_c0_s3",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_PT_c0_s4",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "ModernTCN_PT_c6_s0",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "ModernTCN_PT_c6_s1",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "ModernTCN_PT_c6_s2",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "ModernTCN_PT_c6_s3",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "ModernTCN_PT_c6_s4",
+      "model": "ModernTCN",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_TW_c2_s0",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_TW_c2_s1",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_TW_c2_s2",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_TW_c2_s3",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_TW_c2_s4",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c2",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.001,
+        "loss": "pinball",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_TW_c0_s0",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_TW_c0_s1",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_TW_c0_s2",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_TW_c0_s3",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_TW_c0_s4",
+      "model": "iTransformer",
+      "fold": "TW",
+      "spec": {
+        "candidate": "c0",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mse",
+        "source": null,
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_CH_c4_s0",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_CH_c4_s1",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_CH_c4_s2",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_CH_c4_s3",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_CH_c4_s4",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_CH_c5_s0",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_CH_c5_s1",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_CH_c5_s2",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_CH_c5_s3",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_CH_c5_s4",
+      "model": "iTransformer",
+      "fold": "CH",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_UK_c4_s0",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_UK_c4_s1",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_UK_c4_s2",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_UK_c4_s3",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_UK_c4_s4",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_UK_c5_s0",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_UK_c5_s1",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_UK_c5_s2",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_UK_c5_s3",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_UK_c5_s4",
+      "model": "iTransformer",
+      "fold": "UK",
+      "spec": {
+        "candidate": "c5",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "mse",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_FR_c4_s0",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_FR_c4_s1",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_FR_c4_s2",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_FR_c4_s3",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_FR_c4_s4",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c4",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "big",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_FR_c6_s0",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_FR_c6_s1",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_FR_c6_s2",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_FR_c6_s3",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_FR_c6_s4",
+      "model": "iTransformer",
+      "fold": "FR",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_PT_c6_s0",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_PT_c6_s1",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_PT_c6_s2",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_PT_c6_s3",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_PT_c6_s4",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c6",
+        "width": 64,
+        "depth": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "loss": "mae",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    },
+    {
+      "id": "iTransformer_PT_c7_s0",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 0
+    },
+    {
+      "id": "iTransformer_PT_c7_s1",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 1
+    },
+    {
+      "id": "iTransformer_PT_c7_s2",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 2
+    },
+    {
+      "id": "iTransformer_PT_c7_s3",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 3
+    },
+    {
+      "id": "iTransformer_PT_c7_s4",
+      "model": "iTransformer",
+      "fold": "PT",
+      "spec": {
+        "candidate": "c7",
+        "width": 128,
+        "depth": 2,
+        "dropout": 0.3,
+        "lr": 0.0003,
+        "loss": "pinball",
+        "source": "bignh",
+        "joint": false,
+        "anchor": false
+      },
+      "seed": 4
+    }
+  ]
+}

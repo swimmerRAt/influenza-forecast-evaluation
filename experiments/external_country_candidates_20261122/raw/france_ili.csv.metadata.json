@@ -1,0 +1,8 @@
+{
+  "url": "https://www.sentiweb.fr/api/v1/datasets/rest/dataset?id=inc-3-PAY&span=all&$format=csv",
+  "final_url": "https://www.sentiweb.fr/api/v1/datasets/rest/dataset?id=inc-3-PAY&span=all&$format=csv",
+  "content_type": "text/csv;charset=ISO-8859-1",
+  "bytes": 99363,
+  "sha256": "d9ed64920d24168400434977554e84bab021b7ceb371f932808b90b9c65dc774",
+  "checked_date": "2026-11-22"
+}

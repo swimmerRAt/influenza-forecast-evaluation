@@ -1,0 +1,59 @@
+item,recomputed,archived,abs_diff,match,archived_file
+Korea persistence L1 rel_pct,-10.694171029502247,-10.694171029502249,1.7763568394002505e-15,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Korea persistence L1 rel_lower95,-13.024330953695616,-13.024330953695616,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Korea persistence L1 rel_upper95,-8.517490679589901,-8.517490679589901,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Korea persistence L2 rel_pct,-20.565556773374233,-20.565556773374237,3.552713678800501e-15,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Korea persistence L2 rel_lower95,-26.23902575079974,-26.23902575079974,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Korea persistence L2 rel_upper95,-15.154397098281347,-15.154397098281349,1.7763568394002505e-15,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Korea persistence L1+L2 rel_pct,-33.94659987799288,-33.94659987799288,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Korea persistence L1+L2 rel_lower95,-39.80775529924608,-39.80775529924608,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Korea persistence L1+L2 rel_upper95,-28.15450240127712,-28.15450240127712,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L1 rel_pct,-10.895395220747181,-10.89539522074718,1.7763568394002505e-15,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L1 rel_lower95,-12.13531423060741,-12.13531423060741,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L1 rel_upper95,-9.770335757610168,-9.770335757610168,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L2 rel_pct,-13.373052002772395,-13.373052002772395,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L2 rel_lower95,-15.989553213903331,-15.989553213903331,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L2 rel_upper95,-11.011783394240334,-11.011783394240334,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L1+L2 rel_pct,-28.927695083726775,-28.92769508372677,3.552713678800501e-15,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L1+L2 rel_lower95,-31.394033092006033,-31.394033092006037,3.552713678800501e-15,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+Outside South Korea persistence L1+L2 rel_upper95,-26.564340123606247,-26.564340123606247,0.0,True,experiments/prof_feedback_20261210/round2/l1l2_ci/results/l1l2_intervals.csv
+PP-Former matched L2 increase (4-week),0.10211542198888829,0.1021154219888882,8.326672684688674e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PP-Former matched L2 4-week lower,0.05904226680619195,0.0590422668061919,4.85722573273506e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PP-Former matched L2 4-week upper,0.14546711623317846,0.1454671162331784,5.551115123125783e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PP-Former matched L2 increase (8-week),0.10211542198888829,0.1021154219888882,8.326672684688674e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PP-Former matched L2 8-week lower,0.05798865394074984,0.0579886539407498,4.163336342344337e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PP-Former matched L2 8-week upper,0.14664548290404428,0.1466454829040442,8.326672684688674e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PatchTST matched L2 increase (4-week),0.12929599884111972,0.1292959988411197,2.7755575615628914e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PatchTST matched L2 4-week lower,0.07017768041273281,0.0701776804127328,1.3877787807814457e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PatchTST matched L2 4-week upper,0.19462609168452483,0.1946260916845248,2.7755575615628914e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PatchTST matched L2 increase (8-week),0.12929599884111972,0.1292959988411197,2.7755575615628914e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PatchTST matched L2 8-week lower,0.07345759142554575,0.0734575914255457,5.551115123125783e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+PatchTST matched L2 8-week upper,0.2028986006592572,0.2028986006592571,8.326672684688674e-17,True,experiments/prof_feedback_20261210/round3/l2_check/matched_l2_intervals.csv
+L4 final ensemble recall local,0.7827460574100857,0.7827460574100857,0.0,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 final ensemble fpr local,0.14581903029936205,0.145819030299362,5.551115123125783e-17,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 final ensemble fpr_sd local,0.1025816369440828,0.1025816369440828,0.0,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 final ensemble recall pooled_exclude_test,0.7821006208798554,0.7821006208798554,0.0,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 final ensemble fpr pooled_exclude_test,0.15617756543550196,0.1561775654355019,5.551115123125783e-17,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 final ensemble fpr_sd pooled_exclude_test,0.12342587099427771,0.1234258709942777,1.3877787807814457e-17,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 final ensemble recall pooled,0.7855820332956398,0.7855820332956398,0.0,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 final ensemble fpr pooled,0.1542784647405844,0.1542784647405843,1.1102230246251565e-16,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 final ensemble fpr_sd pooled,0.11260363845517016,0.1126036384551701,5.551115123125783e-17,True,experiments/matched_protocol_20261205/l4/summary.csv
+L4 earlier single-seed recall local,0.6977667385215749,0.6977667385215749,0.0,True,experiments/l4_requantification_20261203/l4_summary.csv
+L4 earlier single-seed fpr local,0.17738369671316745,0.1773836967131674,5.551115123125783e-17,True,experiments/l4_requantification_20261203/l4_summary.csv
+L4 earlier single-seed fpr_sd local,0.19844557680450642,0.1984455768045064,2.7755575615628914e-17,True,experiments/l4_requantification_20261203/l4_summary.csv
+L4 earlier single-seed recall pooled_exclude_test,0.703642145121257,0.703642145121257,0.0,True,experiments/l4_requantification_20261203/l4_summary.csv
+L4 earlier single-seed fpr pooled_exclude_test,0.16242716118586462,0.1624271611858646,2.7755575615628914e-17,True,experiments/l4_requantification_20261203/l4_summary.csv
+L4 earlier single-seed fpr_sd pooled_exclude_test,0.11959871615557374,0.1195987161555737,4.163336342344337e-17,True,experiments/l4_requantification_20261203/l4_summary.csv
+L4 earlier single-seed recall pooled,0.7018958746688989,0.7018958746688989,0.0,True,experiments/l4_requantification_20261203/l4_summary.csv
+L4 earlier single-seed fpr pooled,0.16739207466181505,0.167392074661815,5.551115123125783e-17,True,experiments/l4_requantification_20261203/l4_summary.csv
+L4 earlier single-seed fpr_sd pooled,0.1354287564359215,0.1354287564359215,0.0,True,experiments/l4_requantification_20261203/l4_summary.csv
+L5 PP-Former full,0.5379055814090249,0.5379055814090249,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 PP-Former restricted,0.5081206869025902,0.5081206869025902,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 Persistence full,0.6416498610199136,0.6416498610199136,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 Persistence restricted,0.6175507096378996,0.6175507096378996,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 Ridge-AT full,0.6445615201607338,0.6445615201607338,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 Ridge-AT restricted,0.5873790723257415,0.5873790723257415,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 GBM-AT full,0.6447734581134266,0.6447734581134266,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 GBM-AT restricted,0.5955948948230689,0.5955948948230689,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 PatchTST full,0.621287157542101,0.621287157542101,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv
+L5 PatchTST restricted,0.5890731967712266,0.5890731967712266,0.0,True,experiments/l5_final_models_20261205/table_vii_main.csv

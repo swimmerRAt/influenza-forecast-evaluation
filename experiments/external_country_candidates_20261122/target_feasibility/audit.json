@@ -1,0 +1,16 @@
+{
+  "input_hashes": {
+    "external_country_candidates_20261122/raw/france_ili.csv": "d9ed64920d24168400434977554e84bab021b7ceb371f932808b90b9c65dc774",
+    "external_country_candidates_20261122/raw/portugal_daily.csv": "99b3a00eef98f7af47844ff2698ab2b3a76ad508426a2e2406776e03cbe46066",
+    "external_multicountry_20261119/run_four.py": "5acdafeef6df1384f9fefbca5a86ba259b603780f45759fd7530c7d2e5a752b3",
+    "external_multicountry_20261119/run_four_20261119/source/dataset.py": "5d75eca17f068a5f6a83de187cb08ac359ab919c4635f8ca2587a81973c8bfc4"
+  },
+  "scope": "Data and target-window feasibility only; no neural fits, no performance selection",
+  "policy": "W36-W35; train seasons <2022; tune 2022; cal 2023; test 2024/2025; COVID2020W14-2022W22 excluded",
+  "portugal_aggregation": "1000 * sum(diagnosis visits) / sum(all visits); require 35 date-region rows per week",
+  "outstanding": [
+    "Portugal R80 case-definition stability before 2023 requires confirmation",
+    "France pre/post2020 surveillance-method change remains",
+    "Pretraining country exclusion and leakage perturbation tests required before a full run"
+  ]
+}

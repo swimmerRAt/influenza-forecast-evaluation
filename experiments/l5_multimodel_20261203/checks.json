@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "models": [
+    "PP-Former",
+    "Persistence",
+    "Ridge-AT",
+    "GBM-AT",
+    "PatchTST",
+    "TimeBridge",
+    "TimeMixer",
+    "ModernTCN",
+    "iTransformer",
+    "GBM-tuned"
+  ],
+  "all_eligible_models_included": true,
+  "n_fixed": 4690,
+  "n_restricted": 4410,
+  "n_excluded": 280,
+  "same_keys_targets_sd": true,
+  "hashes_verified": true,
+  "mask_rebuilt_from_panel": true,
+  "original_scores_reproduced": true,
+  "prior_pp_ridge_reproduced": true,
+  "independent_aggregation_verified": true,
+  "new_training": false,
+  "new_inference": false,
+  "seed": 0,
+  "mode": "local",
+  "pairwise_rank_reversals_all10": 9,
+  "pairwise_rank_reversals_main5": 4,
+  "completed": "2026-12-03T01:39:05.715232+09:00"
+}

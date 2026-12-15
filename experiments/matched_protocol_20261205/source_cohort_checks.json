@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "all_folds_and_both_corpora": true,
+  "same_training_validation_targets_and_age_indices": true,
+  "same_source_split_audit": true,
+  "same_cutoff": true,
+  "completed": "2026-12-05T17:14:02.086890+09:00"
+}

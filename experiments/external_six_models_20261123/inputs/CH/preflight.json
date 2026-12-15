@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "at": "2026-11-19T09:55:03.402611+00:00",
+  "variants": [
+    {
+      "variant": 1,
+      "train": 1705,
+      "tune": 155,
+      "pretrain": 12672,
+      "preval": 319,
+      "groups": 5
+    },
+    {
+      "variant": 2,
+      "train": 1705,
+      "tune": 155,
+      "pretrain": 9097,
+      "preval": 309,
+      "groups": 5
+    },
+    {
+      "variant": 3,
+      "train": 3410,
+      "tune": 155,
+      "pretrain": 12672,
+      "preval": 319,
+      "groups": 6
+    },
+    {
+      "variant": 4,
+      "train": 3410,
+      "tune": 155,
+      "pretrain": 9097,
+      "preval": 309,
+      "groups": 6
+    }
+  ],
+  "age_windows": [
+    {
+      "age_group": "0-4",
+      "train_valid": 383,
+      "tune_valid": 52,
+      "train_windows": 341,
+      "tune_windows": 31,
+      "sd": 178.96841839621825
+    },
+    {
+      "age_group": "5-14",
+      "train_valid": 383,
+      "tune_valid": 52,
+      "train_windows": 341,
+      "tune_windows": 31,
+      "sd": 148.32400692491532
+    },
+    {
+      "age_group": "15-29",
+      "train_valid": 383,
+      "tune_valid": 52,
+      "train_windows": 341,
+      "tune_windows": 31,
+      "sd": 101.55186324394673
+    },
+    {
+      "age_group": "30-64",
+      "train_valid": 383,
+      "tune_valid": 52,
+      "train_windows": 341,
+      "tune_windows": 31,
+      "sd": 93.73533772944131
+    },
+    {
+      "age_group": "65+",
+      "train_valid": 383,
+      "tune_valid": 52,
+      "train_windows": 341,
+      "tune_windows": 31,
+      "sd": 56.81594363588013
+    }
+  ],
+  "test_keys": 2080,
+  "cal_keys": 1040,
+  "checks": [
+    "country exclusions",
+    "common source cutoff",
+    "chronological raw-dependency purge",
+    "cal/test perturbation leaves fitting tensors and scalers invariant",
+    "delayed inputs invariant to contemporaneous/future targets",
+    "complete cal/test key grid"
+  ]
+}

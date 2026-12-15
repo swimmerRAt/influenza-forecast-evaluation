@@ -1,0 +1,10 @@
+{
+  "exact_training_reproduction_passed": false,
+  "max_abs": 29.157394726325954,
+  "same_job_config_modelconfig_scaler_and_source_split": true,
+  "old_validation_smae": 0.3773883842906844,
+  "new_validation_smae": 0.4103560087843801,
+  "final_checkpoint_inference_reproduced": true,
+  "completed": "2026-12-05T18:01:15.733126+09:00",
+  "limitation": "Original training is not configured for deterministic CUDA execution; numerical cause not isolated. Original baseline is retained, not replaced by this retrain."
+}

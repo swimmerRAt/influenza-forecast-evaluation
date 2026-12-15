@@ -1,0 +1,121 @@
+region,subset,arm,model,smae,n,rank
+Korea,all,B,Analog,0.9388117620048186,672,4
+Korea,all,B,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,B,Log-scale AR,1.0672140479467653,672,7
+Korea,all,B,ModernTCN,0.9573940103098175,672,5
+Korea,all,B,PP-Former,0.8338765968081551,672,3
+Korea,all,B,PatchTST,1.114302676667496,672,10
+Korea,all,B,Persistence,1.332836538948888,672,12
+Korea,all,B,Seasonal AR,0.7603311437273975,672,2
+Korea,all,B,Seasonal Naive,1.0676375882115774,672,8
+Korea,all,B,TimeBridge,1.0762287884751303,672,9
+Korea,all,B,TimeMixer,0.9880449335691284,672,6
+Korea,all,B,iTransformer,1.1960694698827368,672,11
+Korea,all,B_wlag,Analog,0.9388117620048186,672,4
+Korea,all,B_wlag,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,B_wlag,Log-scale AR,1.0672140479467653,672,7
+Korea,all,B_wlag,ModernTCN,0.9516177256200776,672,5
+Korea,all,B_wlag,PP-Former,0.8299906923077592,672,3
+Korea,all,B_wlag,PatchTST,1.114302676667496,672,10
+Korea,all,B_wlag,Persistence,1.332836538948888,672,12
+Korea,all,B_wlag,Seasonal AR,0.7603311437273975,672,2
+Korea,all,B_wlag,Seasonal Naive,1.0676375882115774,672,8
+Korea,all,B_wlag,TimeBridge,1.0836791612771164,672,9
+Korea,all,B_wlag,TimeMixer,0.9987378206341612,672,6
+Korea,all,B_wlag,iTransformer,1.228881559605531,672,11
+Korea,all,C,Analog,1.0391558627470452,672,4
+Korea,all,C,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,C,Log-scale AR,1.1792546508497177,672,8
+Korea,all,C,ModernTCN,1.1317967948479641,672,6
+Korea,all,C,PP-Former,1.011837691731704,672,3
+Korea,all,C,PatchTST,1.1997403360084253,672,9
+Korea,all,C,Persistence,1.5451934259666944,672,12
+Korea,all,C,Seasonal AR,0.8279724114951222,672,2
+Korea,all,C,Seasonal Naive,1.0676375882115774,672,5
+Korea,all,C,TimeBridge,1.2065463401104277,672,10
+Korea,all,C,TimeMixer,1.1495222820942093,672,7
+Korea,all,C,iTransformer,1.3264533863043333,672,11
+Korea,all,C_same,Analog,0.9563215422979835,672,4
+Korea,all,C_same,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,C_same,Log-scale AR,1.104252295452051,672,9
+Korea,all,C_same,ModernTCN,1.0763736417477257,672,6
+Korea,all,C_same,PP-Former,0.9251278136394939,672,3
+Korea,all,C_same,PatchTST,1.0848753324740068,672,8
+Korea,all,C_same,Persistence,1.4171836329546288,672,12
+Korea,all,C_same,Seasonal AR,0.8010320763295152,672,2
+Korea,all,C_same,Seasonal Naive,1.0676375882115774,672,5
+Korea,all,C_same,TimeBridge,1.1859043493176795,672,10
+Korea,all,C_same,TimeMixer,1.0825241893470972,672,7
+Korea,all,C_same,iTransformer,1.2796359310068062,672,11
+Korea,all,D,Analog,1.0390656713925404,672,4
+Korea,all,D,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,D,Log-scale AR,1.1792760677838945,672,8
+Korea,all,D,ModernTCN,1.1318002602592545,672,6
+Korea,all,D,PP-Former,1.0118416935001524,672,3
+Korea,all,D,PatchTST,1.1996892253728766,672,9
+Korea,all,D,Persistence,1.5451934259666944,672,12
+Korea,all,D,Seasonal AR,0.8279724114951222,672,2
+Korea,all,D,Seasonal Naive,1.0676375882115774,672,5
+Korea,all,D,TimeBridge,1.2065083430408456,672,10
+Korea,all,D,TimeMixer,1.149514336029041,672,7
+Korea,all,D,iTransformer,1.3263869064183083,672,11
+Korea,all,D_dr,Analog,1.0390656713925404,672,4
+Korea,all,D_dr,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,D_dr,Log-scale AR,1.1792760677838945,672,8
+Korea,all,D_dr,ModernTCN,1.1496569840391015,672,6
+Korea,all,D_dr,PP-Former,1.0104175264426876,672,3
+Korea,all,D_dr,PatchTST,1.1996892253728766,672,9
+Korea,all,D_dr,Persistence,1.5451934259666944,672,12
+Korea,all,D_dr,Seasonal AR,0.8279724114951222,672,2
+Korea,all,D_dr,Seasonal Naive,1.0676375882115774,672,5
+Korea,all,D_dr,TimeBridge,1.2082086805891277,672,10
+Korea,all,D_dr,TimeMixer,1.1779982724855251,672,7
+Korea,all,D_dr,iTransformer,1.331942613579331,672,11
+Korea,all,D_dr_same,Analog,0.9563215422979835,672,4
+Korea,all,D_dr_same,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,D_dr_same,Log-scale AR,1.104252295452051,672,9
+Korea,all,D_dr_same,ModernTCN,1.0862873921237455,672,7
+Korea,all,D_dr_same,PP-Former,0.9232097732503136,672,3
+Korea,all,D_dr_same,PatchTST,1.0848215137329653,672,6
+Korea,all,D_dr_same,Persistence,1.4171836329546288,672,12
+Korea,all,D_dr_same,Seasonal AR,0.8010320763295152,672,2
+Korea,all,D_dr_same,Seasonal Naive,1.0676375882115774,672,5
+Korea,all,D_dr_same,TimeBridge,1.1870050727518768,672,10
+Korea,all,D_dr_same,TimeMixer,1.0949707090964773,672,8
+Korea,all,D_dr_same,iTransformer,1.2829391147277638,672,11
+Korea,all,D_dr_wlag,Analog,1.0390656713925404,672,4
+Korea,all,D_dr_wlag,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,D_dr_wlag,Log-scale AR,1.1792760677838945,672,7
+Korea,all,D_dr_wlag,ModernTCN,1.144308810836028,672,6
+Korea,all,D_dr_wlag,PP-Former,1.007744216506327,672,3
+Korea,all,D_dr_wlag,PatchTST,1.1996892253728766,672,10
+Korea,all,D_dr_wlag,Persistence,1.5451934259666944,672,12
+Korea,all,D_dr_wlag,Seasonal AR,0.8279724114951222,672,2
+Korea,all,D_dr_wlag,Seasonal Naive,1.0676375882115774,672,5
+Korea,all,D_dr_wlag,TimeBridge,1.196473406628272,672,9
+Korea,all,D_dr_wlag,TimeMixer,1.1820511906038347,672,8
+Korea,all,D_dr_wlag,iTransformer,1.3629248326654129,672,11
+Korea,all,D_same,Analog,0.9563215422979835,672,4
+Korea,all,D_same,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,D_same,Log-scale AR,1.104252295452051,672,9
+Korea,all,D_same,ModernTCN,1.0763907961681274,672,6
+Korea,all,D_same,PP-Former,0.9251250766311365,672,3
+Korea,all,D_same,PatchTST,1.0848215130246617,672,8
+Korea,all,D_same,Persistence,1.4171836329546288,672,12
+Korea,all,D_same,Seasonal AR,0.8010320763295152,672,2
+Korea,all,D_same,Seasonal Naive,1.0676375882115774,672,5
+Korea,all,D_same,TimeBridge,1.1858611643270618,672,10
+Korea,all,D_same,TimeMixer,1.0825220643485192,672,7
+Korea,all,D_same,iTransformer,1.2795543853076783,672,11
+Korea,all,D_wlag,Analog,1.0390656713925404,672,4
+Korea,all,D_wlag,Historical Seasonal Mean,0.7193768148753257,672,1
+Korea,all,D_wlag,Log-scale AR,1.1792760677838945,672,8
+Korea,all,D_wlag,ModernTCN,1.126503081833569,672,6
+Korea,all,D_wlag,PP-Former,1.0089765412517346,672,3
+Korea,all,D_wlag,PatchTST,1.199689226792463,672,10
+Korea,all,D_wlag,Persistence,1.5451934259666944,672,12
+Korea,all,D_wlag,Seasonal AR,0.8279724114951222,672,2
+Korea,all,D_wlag,Seasonal Naive,1.0676375882115774,672,5
+Korea,all,D_wlag,TimeBridge,1.194535664290903,672,9
+Korea,all,D_wlag,TimeMixer,1.1551610374780854,672,7
+Korea,all,D_wlag,iTransformer,1.3564758133688375,672,11

@@ -1,0 +1,121 @@
+region,subset,arm,model,smae,n,rank
+England,all origins,B,Analog,0.188060226531424,416,3
+England,all origins,B,Historical Seasonal Mean,0.1922792754010097,416,4
+England,all origins,B,Log-scale AR,0.2251711240414595,416,6
+England,all origins,B,ModernTCN,0.22561544203527878,416,8
+England,all origins,B,PP-Former,0.17048905060227565,416,2
+England,all origins,B,PatchTST,0.24531226782352156,416,10
+England,all origins,B,Persistence,0.29586050462389735,416,12
+England,all origins,B,Seasonal AR,0.14581417853797363,416,1
+England,all origins,B,Seasonal Naive,0.28751483802082334,416,11
+England,all origins,B,TimeBridge,0.213096363619012,416,5
+England,all origins,B,TimeMixer,0.22544268344272422,416,7
+England,all origins,B,iTransformer,0.23045637984447281,416,9
+England,all origins,C,Analog,0.2757664146286908,416,4
+England,all origins,C,Historical Seasonal Mean,0.1922792754010097,416,2
+England,all origins,C,Log-scale AR,0.312589469911701,416,11
+England,all origins,C,ModernTCN,0.3118610873776993,416,10
+England,all origins,C,PP-Former,0.214028451804012,416,3
+England,all origins,C,PatchTST,0.31150189099767556,416,9
+England,all origins,C,Persistence,0.3838476753820207,416,12
+England,all origins,C,Seasonal AR,0.1783422670732464,416,1
+England,all origins,C,Seasonal Naive,0.28751483802082334,416,6
+England,all origins,C,TimeBridge,0.2798903470733315,416,5
+England,all origins,C,TimeMixer,0.2987025684654575,416,7
+England,all origins,C,iTransformer,0.30271271306563685,416,8
+England,all origins,C_same,Analog,0.25404841576087034,416,6
+England,all origins,C_same,Historical Seasonal Mean,0.1922792754010097,416,3
+England,all origins,C_same,Log-scale AR,0.27659546568908855,416,10
+England,all origins,C_same,ModernTCN,0.25654377034032894,416,7
+England,all origins,C_same,PP-Former,0.18694442729628333,416,2
+England,all origins,C_same,PatchTST,0.2650944471078028,416,9
+England,all origins,C_same,Persistence,0.32926966521588574,416,12
+England,all origins,C_same,Seasonal AR,0.16562157356438745,416,1
+England,all origins,C_same,Seasonal Naive,0.28751483802082334,416,11
+England,all origins,C_same,TimeBridge,0.23737749476764725,416,4
+England,all origins,C_same,TimeMixer,0.25400909462997,416,5
+England,all origins,C_same,iTransformer,0.26213584368943343,416,8
+England,all origins,D,Analog,0.26759668379198,416,4
+England,all origins,D,Historical Seasonal Mean,0.1922792754010097,416,2
+England,all origins,D,Log-scale AR,0.3152256696451601,416,11
+England,all origins,D,ModernTCN,0.3075511063965654,416,9
+England,all origins,D,PP-Former,0.2136045336559067,416,3
+England,all origins,D,PatchTST,0.3107993769052123,416,10
+England,all origins,D,Persistence,0.37650218829614945,416,12
+England,all origins,D,Seasonal AR,0.18049185429735015,416,1
+England,all origins,D,Seasonal Naive,0.28751483802082334,416,6
+England,all origins,D,TimeBridge,0.27664799659054384,416,5
+England,all origins,D,TimeMixer,0.29784515677813345,416,7
+England,all origins,D,iTransformer,0.29996313580940115,416,8
+England,all origins,D_same,Analog,0.24607799926818402,416,5
+England,all origins,D_same,Historical Seasonal Mean,0.1922792754010097,416,3
+England,all origins,D_same,Log-scale AR,0.2792489676780605,416,10
+England,all origins,D_same,ModernTCN,0.25502662787742664,416,7
+England,all origins,D_same,PP-Former,0.1864308478399601,416,2
+England,all origins,D_same,PatchTST,0.2678336416845317,416,9
+England,all origins,D_same,Persistence,0.3228205591576443,416,12
+England,all origins,D_same,Seasonal AR,0.1692537428454035,416,1
+England,all origins,D_same,Seasonal Naive,0.28751483802082334,416,11
+England,all origins,D_same,TimeBridge,0.23925448185991052,416,4
+England,all origins,D_same,TimeMixer,0.2549027774623758,416,6
+England,all origins,D_same,iTransformer,0.25935932965328173,416,8
+England,winter origins (Oct-May),B,Analog,0.25345887806184975,272,3
+England,winter origins (Oct-May),B,Historical Seasonal Mean,0.2746209740173231,272,4
+England,winter origins (Oct-May),B,Log-scale AR,0.30473778445963495,272,7
+England,winter origins (Oct-May),B,ModernTCN,0.313663922795475,272,8
+England,winter origins (Oct-May),B,PP-Former,0.23804755693229945,272,2
+England,winter origins (Oct-May),B,PatchTST,0.3282008246718409,272,10
+England,winter origins (Oct-May),B,Persistence,0.4060155113786827,272,11
+England,winter origins (Oct-May),B,Seasonal AR,0.20516795805575505,272,1
+England,winter origins (Oct-May),B,Seasonal Naive,0.414484297993268,272,12
+England,winter origins (Oct-May),B,TimeBridge,0.2906966340190449,272,5
+England,winter origins (Oct-May),B,TimeMixer,0.30301684971731746,272,6
+England,winter origins (Oct-May),B,iTransformer,0.31389570421334445,272,9
+England,winter origins (Oct-May),C,Analog,0.3024725345075901,272,4
+England,winter origins (Oct-May),C,Historical Seasonal Mean,0.2746209740173231,272,2
+England,winter origins (Oct-May),C,Log-scale AR,0.37759840229547803,272,6
+England,winter origins (Oct-May),C,ModernTCN,0.41628041510621405,272,11
+England,winter origins (Oct-May),C,PP-Former,0.2819730805502063,272,3
+England,winter origins (Oct-May),C,PatchTST,0.415653830902504,272,10
+England,winter origins (Oct-May),C,Persistence,0.5254699752054648,272,12
+England,winter origins (Oct-May),C,Seasonal AR,0.254121991196037,272,1
+England,winter origins (Oct-May),C,Seasonal Naive,0.414484297993268,272,9
+England,winter origins (Oct-May),C,TimeBridge,0.370430472921509,272,5
+England,winter origins (Oct-May),C,TimeMixer,0.39553679440405876,272,7
+England,winter origins (Oct-May),C,iTransformer,0.4044022147523889,272,8
+England,winter origins (Oct-May),C_same,Analog,0.2692567715332766,272,3
+England,winter origins (Oct-May),C_same,Historical Seasonal Mean,0.2746209740173231,272,4
+England,winter origins (Oct-May),C_same,Log-scale AR,0.32254874877854145,272,6
+England,winter origins (Oct-May),C_same,ModernTCN,0.33167745963729467,272,8
+England,winter origins (Oct-May),C_same,PP-Former,0.24055045483250365,272,2
+England,winter origins (Oct-May),C_same,PatchTST,0.3446777402474044,272,10
+England,winter origins (Oct-May),C_same,Persistence,0.4419977243631408,272,12
+England,winter origins (Oct-May),C_same,Seasonal AR,0.23466681288837035,272,1
+England,winter origins (Oct-May),C_same,Seasonal Naive,0.414484297993268,272,11
+England,winter origins (Oct-May),C_same,TimeBridge,0.3054108164539919,272,5
+England,winter origins (Oct-May),C_same,TimeMixer,0.3271820697144896,272,7
+England,winter origins (Oct-May),C_same,iTransformer,0.3423434733534896,272,9
+England,winter origins (Oct-May),D,Analog,0.2929168722982277,272,4
+England,winter origins (Oct-May),D,Historical Seasonal Mean,0.2746209740173231,272,2
+England,winter origins (Oct-May),D,Log-scale AR,0.38171465712638136,272,6
+England,winter origins (Oct-May),D,ModernTCN,0.40981275002420736,272,9
+England,winter origins (Oct-May),D,PP-Former,0.2813830572657676,272,3
+England,winter origins (Oct-May),D,PatchTST,0.414444165025017,272,10
+England,winter origins (Oct-May),D,Persistence,0.5142120350474462,272,12
+England,winter origins (Oct-May),D,Seasonal AR,0.2574166113626867,272,1
+England,winter origins (Oct-May),D,Seasonal Naive,0.414484297993268,272,11
+England,winter origins (Oct-May),D,TimeBridge,0.36570624641183114,272,5
+England,winter origins (Oct-May),D,TimeMixer,0.39449084021082303,272,7
+England,winter origins (Oct-May),D,iTransformer,0.40047869373561257,272,8
+England,winter origins (Oct-May),D_same,Analog,0.26000594302653973,272,3
+England,winter origins (Oct-May),D_same,Historical Seasonal Mean,0.2746209740173231,272,4
+England,winter origins (Oct-May),D_same,Log-scale AR,0.326691465882582,272,6
+England,winter origins (Oct-May),D_same,ModernTCN,0.3294811946419951,272,8
+England,winter origins (Oct-May),D_same,PP-Former,0.23982330250739964,272,1
+England,winter origins (Oct-May),D_same,PatchTST,0.3487318641295777,272,10
+England,winter origins (Oct-May),D_same,Persistence,0.4321107198944384,272,12
+England,winter origins (Oct-May),D_same,Seasonal AR,0.2402289114950035,272,2
+England,winter origins (Oct-May),D_same,Seasonal Naive,0.414484297993268,272,11
+England,winter origins (Oct-May),D_same,TimeBridge,0.30851616505909785,272,5
+England,winter origins (Oct-May),D_same,TimeMixer,0.32881426005053327,272,7
+England,winter origins (Oct-May),D_same,iTransformer,0.33837875490860647,272,9

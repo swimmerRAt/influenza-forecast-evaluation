@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "model": "TimeBridge",
+  "points_per_mode": 4690,
+  "checks": [
+    {
+      "fold": "F2",
+      "candidate": "c4",
+      "device": "cuda",
+      "replay_max_abs": 7.105427357601002e-15,
+      "replay_smae_diff": 0.0
+    },
+    {
+      "fold": "F3",
+      "candidate": "c4",
+      "device": "cuda",
+      "replay_max_abs": 2.842170943040401e-14,
+      "replay_smae_diff": 0.0
+    },
+    {
+      "fold": "F4",
+      "candidate": "c4",
+      "device": "cuda",
+      "replay_max_abs": 2.842170943040401e-14,
+      "replay_smae_diff": 5.551115123125783e-17
+    },
+    {
+      "fold": "F4",
+      "candidate": "c5",
+      "device": "cuda",
+      "replay_max_abs": 1.4210854715202004e-14,
+      "replay_smae_diff": 5.551115123125783e-17
+    },
+    {
+      "fold": "F5",
+      "candidate": "c4",
+      "device": "cuda",
+      "replay_max_abs": 2.842170943040401e-14,
+      "replay_smae_diff": 0.0
+    }
+  ],
+  "selection_sha256": "72a0772650a89a88a938f5a1438c2a02ab2baca58b2989ee97625e2e1668743e",
+  "predictions_sha256": "a9022545a18d698cd3ed864d704aeabfe32cd4e40508dca478baaa27fbe1455d"
+}

@@ -1,0 +1,1 @@
+{"id": "ModernTCN_F3_c1_s2", "model": "ModernTCN", "fold": "F3", "spec": {"candidate": "c1", "width": 64, "depth": 2, "dropout": 0.1, "lr": 0.0003, "loss": "mae", "source": null, "joint": false, "anchor": false}, "seed": 2}

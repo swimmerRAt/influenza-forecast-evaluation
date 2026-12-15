@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "input_hashes_verified": 113,
+  "external_systems": 69,
+  "external_country_regions": 59,
+  "external_paired_points": 12438,
+  "korea_paired_points": 4690,
+  "external_exclusions": 0,
+  "checks": [
+    "raw source date lookups",
+    "prior-only denominators",
+    "four arms paired",
+    "horizon-one target-mixture identity",
+    "equal country weighting including USA grouping",
+    "independent country and system means",
+    "neural equal keys, targets and sd",
+    "independent 4x7x4 Korean aggregation",
+    "raw and calibrated PP reported separately"
+  ]
+}

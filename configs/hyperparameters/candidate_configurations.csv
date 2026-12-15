@@ -1,0 +1,625 @@
+condition,model,fold,candidate,loss,pretraining_corpus,finetune,width,depth,dropout,lr,anchored_output,seed0_val_smae,trainable_parameters,epochs_run,seed0_rank,top2
+origin-week weather,PP-Former,F2,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.3987586250507991,106146,pretrain:44|adapt:20|finetune:63,5,False
+origin-week weather,PP-Former,F2,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.38708726441014124,106146,pretrain:33|adapt:20|finetune:69,3,False
+origin-week weather,PP-Former,F2,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.4173030376180085,106154,pretrain:44|adapt:20|finetune:56,6,False
+origin-week weather,PP-Former,F2,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.3930647629996953,106154,pretrain:26|adapt:20|finetune:59,4,False
+origin-week weather,PP-Former,F2,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.37738838429068433,106146,pretrain:66|adapt:20|finetune:45,2,True
+origin-week weather,PP-Former,F2,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.43664214603577106,106146,pretrain:37|adapt:20|finetune:96,7,False
+origin-week weather,PP-Former,F2,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.46932863236998557,106154,pretrain:63|adapt:20|finetune:183,8,False
+origin-week weather,PP-Former,F2,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.3610974931634519,106154,pretrain:28|adapt:20|finetune:44,1,True
+origin-week weather,PP-Former,F3,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.43905235993492486,106146,pretrain:48|adapt:20|finetune:30,6,False
+origin-week weather,PP-Former,F3,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.4442885445758399,106146,pretrain:33|adapt:20|finetune:30,7,False
+origin-week weather,PP-Former,F3,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.3227765272238246,106154,pretrain:39|adapt:20|finetune:30,1,True
+origin-week weather,PP-Former,F3,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.3910600210863011,106154,pretrain:34|adapt:20|finetune:42,5,False
+origin-week weather,PP-Former,F3,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.3501655912892125,106146,pretrain:38|adapt:20|finetune:36,2,True
+origin-week weather,PP-Former,F3,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.4505572259115658,106146,pretrain:29|adapt:20|finetune:30,8,False
+origin-week weather,PP-Former,F3,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.37448062651162195,106154,pretrain:30|adapt:20|finetune:62,4,False
+origin-week weather,PP-Former,F3,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.3637508424388975,106154,pretrain:31|adapt:20|finetune:61,3,False
+origin-week weather,PP-Former,F4,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.30453799287396627,106146,pretrain:43|adapt:20|finetune:30,3,False
+origin-week weather,PP-Former,F4,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.3453727685968393,106146,pretrain:29|adapt:20|finetune:30,8,False
+origin-week weather,PP-Former,F4,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.308912679145186,106154,pretrain:43|adapt:20|finetune:30,4,False
+origin-week weather,PP-Former,F4,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.3118105285788198,106154,pretrain:29|adapt:20|finetune:30,5,False
+origin-week weather,PP-Former,F4,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.31788924913149363,106146,pretrain:34|adapt:20|finetune:31,6,False
+origin-week weather,PP-Former,F4,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.30397766094641926,106146,pretrain:32|adapt:20|finetune:30,2,True
+origin-week weather,PP-Former,F4,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.32122739040749515,106154,pretrain:30|adapt:20|finetune:30,7,False
+origin-week weather,PP-Former,F4,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.3004099078130072,106154,pretrain:28|adapt:20|finetune:30,1,True
+origin-week weather,PP-Former,F5,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.42980899081132007,106146,pretrain:46|adapt:20|finetune:125,6,False
+origin-week weather,PP-Former,F5,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.4310727242315316,106146,pretrain:62|adapt:20|finetune:92,7,False
+origin-week weather,PP-Former,F5,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.4822573986953353,106154,pretrain:48|adapt:20|finetune:62,8,False
+origin-week weather,PP-Former,F5,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.4038933292832568,106154,pretrain:45|adapt:20|finetune:81,4,False
+origin-week weather,PP-Former,F5,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.3880693073066738,106146,pretrain:39|adapt:20|finetune:94,2,True
+origin-week weather,PP-Former,F5,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.3826421652988654,106146,pretrain:39|adapt:20|finetune:96,1,True
+origin-week weather,PP-Former,F5,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.416383639196141,106154,pretrain:33|adapt:20|finetune:149,5,False
+origin-week weather,PP-Former,F5,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.3902771876489117,106154,pretrain:33|adapt:20|finetune:118,3,False
+origin-week weather,PatchTST,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.4998562726523881,69860,finetune:38,6,False
+origin-week weather,PatchTST,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4888005096418064,69860,finetune:48,4,False
+origin-week weather,PatchTST,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5711262171120334,69860,finetune:49,8,False
+origin-week weather,PatchTST,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.49409041094068906,403237,finetune:39,5,False
+origin-week weather,PatchTST,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4259355694845754,69860,pretrain:38|finetune:33,1,True
+origin-week weather,PatchTST,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4829257966287697,69860,pretrain:47|finetune:35,3,False
+origin-week weather,PatchTST,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.42905124412845497,69860,pretrain:57|finetune:31,2,True
+origin-week weather,PatchTST,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.5342061199714516,270756,pretrain:27|finetune:35,7,False
+origin-week weather,PatchTST,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.42062690936079467,69860,finetune:42,2,True
+origin-week weather,PatchTST,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4251126188553815,69860,finetune:98,4,False
+origin-week weather,PatchTST,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4376015479660174,69860,finetune:61,8,False
+origin-week weather,PatchTST,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.42191173014047284,403237,finetune:37,3,False
+origin-week weather,PatchTST,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.41167026097485165,69860,pretrain:55|finetune:40,1,True
+origin-week weather,PatchTST,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.42837211857380186,69860,pretrain:41|finetune:63,6,False
+origin-week weather,PatchTST,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.42740570408433737,69860,pretrain:72|finetune:42,5,False
+origin-week weather,PatchTST,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4344830118955349,270756,pretrain:31|finetune:46,7,False
+origin-week weather,PatchTST,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.4139983882115928,69860,finetune:48,2,True
+origin-week weather,PatchTST,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4357446397375453,69860,finetune:52,5,False
+origin-week weather,PatchTST,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.47813072718213334,69860,finetune:65,8,False
+origin-week weather,PatchTST,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4280192539494653,403237,finetune:48,4,False
+origin-week weather,PatchTST,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.40117411990227864,69860,pretrain:66|finetune:30,1,True
+origin-week weather,PatchTST,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4422430635868578,69860,pretrain:61|finetune:31,7,False
+origin-week weather,PatchTST,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4159413597888278,69860,pretrain:67|finetune:36,3,False
+origin-week weather,PatchTST,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.441018676066772,270756,pretrain:31|finetune:31,6,False
+origin-week weather,PatchTST,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5642459742837346,69860,finetune:55,5,False
+origin-week weather,PatchTST,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5626593997095061,69860,finetune:78,4,False
+origin-week weather,PatchTST,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.726701706102567,69860,finetune:46,8,False
+origin-week weather,PatchTST,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5927660486732443,403237,finetune:52,6,False
+origin-week weather,PatchTST,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.53293324944444,69860,pretrain:74|finetune:35,2,True
+origin-week weather,PatchTST,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.5429710429139131,69860,pretrain:80|finetune:47,3,False
+origin-week weather,PatchTST,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.5245919961394012,69860,pretrain:81|finetune:42,1,True
+origin-week weather,PatchTST,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.6444351678943605,270756,pretrain:30|finetune:31,7,False
+origin-week weather,TimeMixer,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5399912301673914,72829,finetune:128,6,False
+origin-week weather,TimeMixer,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5622319948386935,72829,finetune:176,8,False
+origin-week weather,TimeMixer,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.540668456224145,72829,finetune:154,7,False
+origin-week weather,TimeMixer,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5365226746878494,407317,finetune:194,5,False
+origin-week weather,TimeMixer,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.49156756337118956,72829,pretrain:54|finetune:36,3,False
+origin-week weather,TimeMixer,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.41328275445633833,72829,pretrain:77|finetune:34,1,True
+origin-week weather,TimeMixer,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.49366801499548546,72829,pretrain:63|finetune:31,4,False
+origin-week weather,TimeMixer,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.44969331189926903,274429,pretrain:40|finetune:41,2,True
+origin-week weather,TimeMixer,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.45377693775909284,72829,finetune:59,6,False
+origin-week weather,TimeMixer,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4373967790102249,72829,finetune:300,5,False
+origin-week weather,TimeMixer,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.43043083502660645,72829,finetune:62,4,False
+origin-week weather,TimeMixer,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.47196639512481336,407317,finetune:100,8,False
+origin-week weather,TimeMixer,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.3757038294776186,72829,pretrain:55|finetune:39,1,True
+origin-week weather,TimeMixer,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.42287942219623503,72829,pretrain:59|finetune:44,3,False
+origin-week weather,TimeMixer,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.40401451492505375,72829,pretrain:79|finetune:35,2,True
+origin-week weather,TimeMixer,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.46764561552215234,274429,pretrain:60|finetune:38,7,False
+origin-week weather,TimeMixer,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.41459021721961337,72829,finetune:48,5,False
+origin-week weather,TimeMixer,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4373171581691862,72829,finetune:98,6,False
+origin-week weather,TimeMixer,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.40046746252319376,72829,finetune:55,3,False
+origin-week weather,TimeMixer,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4968587788972873,407317,finetune:53,7,False
+origin-week weather,TimeMixer,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.40676495334541024,72829,pretrain:49|finetune:31,4,False
+origin-week weather,TimeMixer,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.3798799607183012,72829,pretrain:51|finetune:39,2,True
+origin-week weather,TimeMixer,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.37945547342292824,72829,pretrain:59|finetune:34,1,True
+origin-week weather,TimeMixer,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.5495249033193893,274429,pretrain:47|finetune:30,8,False
+origin-week weather,TimeMixer,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.6658600184255654,72829,finetune:37,6,False
+origin-week weather,TimeMixer,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.6339966747840646,72829,finetune:47,3,False
+origin-week weather,TimeMixer,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.7326724068135505,72829,finetune:57,7,False
+origin-week weather,TimeMixer,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.6419585462531093,407317,finetune:50,5,False
+origin-week weather,TimeMixer,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.5595303260895491,72829,pretrain:57|finetune:49,2,True
+origin-week weather,TimeMixer,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.6359166717698199,72829,pretrain:58|finetune:36,4,False
+origin-week weather,TimeMixer,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.5436170596439809,72829,pretrain:53|finetune:37,1,True
+origin-week weather,TimeMixer,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.779588923346021,274429,pretrain:76|finetune:34,8,False
+origin-week weather,TimeBridge,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5247197702409597,117966,finetune:86,6,False
+origin-week weather,TimeBridge,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5291404827224213,117966,finetune:74,7,False
+origin-week weather,TimeBridge,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5339801654864594,117966,finetune:61,8,False
+origin-week weather,TimeBridge,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5122108093024815,664078,finetune:80,5,False
+origin-week weather,TimeBridge,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4611552529342201,117966,pretrain:88|finetune:31,2,True
+origin-week weather,TimeBridge,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4668619680009795,117966,pretrain:51|finetune:36,4,False
+origin-week weather,TimeBridge,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4599757046705674,117966,pretrain:33|finetune:32,1,True
+origin-week weather,TimeBridge,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4631105009706586,465294,pretrain:41|finetune:43,3,False
+origin-week weather,TimeBridge,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.43002166885426896,117966,finetune:87,5,False
+origin-week weather,TimeBridge,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4899235585481579,117966,finetune:83,8,False
+origin-week weather,TimeBridge,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.3821902692441066,117966,finetune:138,1,True
+origin-week weather,TimeBridge,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4552409358351795,664078,finetune:197,7,False
+origin-week weather,TimeBridge,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.40040701806669754,117966,pretrain:36|finetune:72,2,True
+origin-week weather,TimeBridge,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4462236526840105,117966,pretrain:45|finetune:56,6,False
+origin-week weather,TimeBridge,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.41948078104897857,117966,pretrain:33|finetune:57,4,False
+origin-week weather,TimeBridge,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.40781494192354667,465294,pretrain:67|finetune:38,3,False
+origin-week weather,TimeBridge,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.47603098868327337,117966,finetune:70,6,False
+origin-week weather,TimeBridge,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.444102254721388,117966,finetune:111,5,False
+origin-week weather,TimeBridge,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4764244233203834,117966,finetune:64,7,False
+origin-week weather,TimeBridge,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4813759047019263,664078,finetune:96,8,False
+origin-week weather,TimeBridge,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.3909263416846581,117966,pretrain:84|finetune:32,2,True
+origin-week weather,TimeBridge,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.3737123776727907,117966,pretrain:74|finetune:30,1,True
+origin-week weather,TimeBridge,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.41254924934993137,117966,pretrain:86|finetune:33,3,False
+origin-week weather,TimeBridge,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4255959343453456,465294,pretrain:60|finetune:40,4,False
+origin-week weather,TimeBridge,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5693056772493811,117966,finetune:42,5,False
+origin-week weather,TimeBridge,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5734237173926381,117966,finetune:49,6,False
+origin-week weather,TimeBridge,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.7288947727889376,117966,finetune:42,8,False
+origin-week weather,TimeBridge,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5793565488386216,664078,finetune:49,7,False
+origin-week weather,TimeBridge,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.501530476849908,117966,pretrain:57|finetune:67,1,True
+origin-week weather,TimeBridge,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.5120770198209358,117966,pretrain:54|finetune:92,2,True
+origin-week weather,TimeBridge,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.5284714470279671,117966,pretrain:86|finetune:36,4,False
+origin-week weather,TimeBridge,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.5275182940005944,465294,pretrain:34|finetune:59,3,False
+origin-week weather,iTransformer,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.514805859413271,68420,finetune:74,5,False
+origin-week weather,iTransformer,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.538151127402185,68420,finetune:65,8,False
+origin-week weather,iTransformer,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5322191572094485,68420,finetune:80,7,False
+origin-week weather,iTransformer,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5168142881907773,400388,finetune:112,6,False
+origin-week weather,iTransformer,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4330531711942699,68420,pretrain:79|finetune:31,2,True
+origin-week weather,iTransformer,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.42827877154303273,68420,pretrain:110|finetune:36,1,True
+origin-week weather,iTransformer,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4599985855602086,68420,pretrain:39|finetune:31,3,False
+origin-week weather,iTransformer,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.478178311494866,267908,pretrain:33|finetune:36,4,False
+origin-week weather,iTransformer,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.4368999892856585,68420,finetune:71,4,False
+origin-week weather,iTransformer,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.48597060266772407,68420,finetune:53,8,False
+origin-week weather,iTransformer,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4226760286370074,68420,finetune:147,1,True
+origin-week weather,iTransformer,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.42811253825724815,400388,finetune:164,2,True
+origin-week weather,iTransformer,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4382643356243441,68420,pretrain:61|finetune:68,5,False
+origin-week weather,iTransformer,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4695691009466102,68420,pretrain:63|finetune:58,7,False
+origin-week weather,iTransformer,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4301567302357843,68420,pretrain:58|finetune:88,3,False
+origin-week weather,iTransformer,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4418836406802792,267908,pretrain:66|finetune:56,6,False
+origin-week weather,iTransformer,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.3931782576297933,68420,finetune:54,4,False
+origin-week weather,iTransformer,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.41560243802732616,68420,finetune:183,8,False
+origin-week weather,iTransformer,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4045145970082013,68420,finetune:53,6,False
+origin-week weather,iTransformer,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.40324419851332166,400388,finetune:83,5,False
+origin-week weather,iTransformer,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.3809981215548119,68420,pretrain:51|finetune:40,3,False
+origin-week weather,iTransformer,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.35822488618669734,68420,pretrain:84|finetune:30,1,True
+origin-week weather,iTransformer,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.37893702192849565,68420,pretrain:50|finetune:41,2,True
+origin-week weather,iTransformer,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.40742800519605976,267908,pretrain:27|finetune:48,7,False
+origin-week weather,iTransformer,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.6273608997823289,68420,finetune:44,5,False
+origin-week weather,iTransformer,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.581086981214215,68420,finetune:53,2,True
+origin-week weather,iTransformer,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.6826039081513559,68420,finetune:40,7,False
+origin-week weather,iTransformer,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.610992415900567,400388,finetune:41,4,False
+origin-week weather,iTransformer,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.6089907242183472,68420,pretrain:57|finetune:47,3,False
+origin-week weather,iTransformer,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.6327936283620338,68420,pretrain:65|finetune:48,6,False
+origin-week weather,iTransformer,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.5737087862728496,68420,pretrain:85|finetune:35,1,True
+origin-week weather,iTransformer,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.7266079992035636,267908,pretrain:37|finetune:38,8,False
+origin-week weather,ModernTCN,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5038651769002762,802294,finetune:56,3,False
+origin-week weather,ModernTCN,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5146037812030341,802294,finetune:110,6,False
+origin-week weather,ModernTCN,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5559604973219294,802294,finetune:108,8,False
+origin-week weather,ModernTCN,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.509437869526687,2833334,finetune:91,5,False
+origin-week weather,ModernTCN,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.5051676288879526,802294,pretrain:61|finetune:34,4,False
+origin-week weather,ModernTCN,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.5351148443562411,802294,pretrain:75|finetune:36,7,False
+origin-week weather,ModernTCN,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4901603212048557,802294,pretrain:57|finetune:34,2,True
+origin-week weather,ModernTCN,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4455109033736466,2833334,pretrain:34|finetune:35,1,True
+origin-week weather,ModernTCN,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.3789221175685524,802294,finetune:54,3,False
+origin-week weather,ModernTCN,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.37429529983693477,802294,finetune:105,2,True
+origin-week weather,ModernTCN,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.3943490190503266,802294,finetune:57,6,False
+origin-week weather,ModernTCN,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.3804066869247635,2833334,finetune:89,4,False
+origin-week weather,ModernTCN,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.38086360672842706,802294,pretrain:48|finetune:45,5,False
+origin-week weather,ModernTCN,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.40942831263085566,802294,pretrain:41|finetune:54,7,False
+origin-week weather,ModernTCN,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.37396290916571223,802294,pretrain:50|finetune:38,1,True
+origin-week weather,ModernTCN,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.41410621814999077,2833334,pretrain:34|finetune:56,8,False
+origin-week weather,ModernTCN,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.40304279613524996,802294,finetune:40,5,False
+origin-week weather,ModernTCN,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.39152836520342904,802294,finetune:54,4,False
+origin-week weather,ModernTCN,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.43844404218579375,802294,finetune:44,6,False
+origin-week weather,ModernTCN,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.38472149057870786,2833334,finetune:52,3,False
+origin-week weather,ModernTCN,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.36610824736805936,802294,pretrain:45|finetune:31,2,True
+origin-week weather,ModernTCN,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.46178053541750985,802294,pretrain:39|finetune:31,7,False
+origin-week weather,ModernTCN,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.36431390809431885,802294,pretrain:43|finetune:31,1,True
+origin-week weather,ModernTCN,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.5131509646570546,2833334,pretrain:31|finetune:33,8,False
+origin-week weather,ModernTCN,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5768980789908661,802294,finetune:33,6,False
+origin-week weather,ModernTCN,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5531142449093652,802294,finetune:40,3,False
+origin-week weather,ModernTCN,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.6173744493485461,802294,finetune:167,8,False
+origin-week weather,ModernTCN,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5554329275501364,2833334,finetune:35,4,False
+origin-week weather,ModernTCN,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.5576350241489552,802294,pretrain:33|finetune:35,5,False
+origin-week weather,ModernTCN,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.531354490466463,802294,pretrain:87|finetune:63,2,True
+origin-week weather,ModernTCN,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.5160709783056936,802294,pretrain:47|finetune:34,1,True
+origin-week weather,ModernTCN,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.615556426260085,2833334,pretrain:34|finetune:164,7,False
+completed-week weather,PP-Former,F2,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.42265297657769824,106146,pretrain:44|adapt:20|finetune:64,5,False
+completed-week weather,PP-Former,F2,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.3677735110505967,106146,pretrain:33|adapt:20|finetune:58,1,True
+completed-week weather,PP-Former,F2,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.4219030618744851,106154,pretrain:44|adapt:20|finetune:85,4,False
+completed-week weather,PP-Former,F2,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.40958591178425646,106154,pretrain:26|adapt:20|finetune:59,2,True
+completed-week weather,PP-Former,F2,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.4242470864701567,106146,pretrain:47|adapt:20|finetune:37,6,False
+completed-week weather,PP-Former,F2,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.49336511025131097,106146,pretrain:37|adapt:20|finetune:30,8,False
+completed-week weather,PP-Former,F2,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.42871248204833917,106154,pretrain:46|adapt:20|finetune:44,7,False
+completed-week weather,PP-Former,F2,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.4096796387001835,106154,pretrain:42|adapt:20|finetune:60,3,False
+completed-week weather,PP-Former,F3,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.4014859261257918,106146,pretrain:44|adapt:20|finetune:33,7,False
+completed-week weather,PP-Former,F3,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.38959431324523475,106146,pretrain:37|adapt:20|finetune:30,6,False
+completed-week weather,PP-Former,F3,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.3796411386416279,106154,pretrain:62|adapt:20|finetune:30,5,False
+completed-week weather,PP-Former,F3,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.35637251925150765,106154,pretrain:41|adapt:20|finetune:30,2,True
+completed-week weather,PP-Former,F3,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.34027512901469625,106146,pretrain:38|adapt:20|finetune:58,1,True
+completed-week weather,PP-Former,F3,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.45036589295326673,106146,pretrain:29|adapt:20|finetune:30,8,False
+completed-week weather,PP-Former,F3,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.37743614513781143,106154,pretrain:30|adapt:20|finetune:70,4,False
+completed-week weather,PP-Former,F3,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.36588991314468805,106154,pretrain:34|adapt:20|finetune:60,3,False
+completed-week weather,PP-Former,F4,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.308961067634063,106146,pretrain:30|adapt:20|finetune:30,3,False
+completed-week weather,PP-Former,F4,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.3566891263231527,106146,pretrain:29|adapt:20|finetune:30,7,False
+completed-week weather,PP-Former,F4,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.30990373810251853,106154,pretrain:43|adapt:20|finetune:30,4,False
+completed-week weather,PP-Former,F4,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.3194847343008507,106154,pretrain:29|adapt:20|finetune:30,6,False
+completed-week weather,PP-Former,F4,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.3134347612017539,106146,pretrain:34|adapt:20|finetune:30,5,False
+completed-week weather,PP-Former,F4,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.28939993034846545,106146,pretrain:34|adapt:20|finetune:30,1,True
+completed-week weather,PP-Former,F4,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.40496127409244703,106154,pretrain:40|adapt:20|finetune:30,8,False
+completed-week weather,PP-Former,F4,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.3059069717733999,106154,pretrain:28|adapt:20|finetune:30,2,True
+completed-week weather,PP-Former,F5,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.46400811933214164,106146,pretrain:46|adapt:20|finetune:62,7,False
+completed-week weather,PP-Former,F5,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.46559164824810095,106146,pretrain:52|adapt:20|finetune:65,8,False
+completed-week weather,PP-Former,F5,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.45148052683576717,106154,pretrain:48|adapt:20|finetune:72,6,False
+completed-week weather,PP-Former,F5,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.424149580858474,106154,pretrain:45|adapt:20|finetune:68,4,False
+completed-week weather,PP-Former,F5,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.38935319553445547,106146,pretrain:33|adapt:20|finetune:153,2,True
+completed-week weather,PP-Former,F5,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.36987948511879426,106146,pretrain:39|adapt:20|finetune:102,1,True
+completed-week weather,PP-Former,F5,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.4406060079225585,106154,pretrain:39|adapt:20|finetune:133,5,False
+completed-week weather,PP-Former,F5,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.39050351780457987,106154,pretrain:33|adapt:20|finetune:86,3,False
+completed-week weather,PatchTST,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5008021824092507,69860,finetune:38,6,False
+completed-week weather,PatchTST,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4928337307214305,69860,finetune:48,4,False
+completed-week weather,PatchTST,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5617522465338415,69860,finetune:82,8,False
+completed-week weather,PatchTST,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.49520030155900846,403237,finetune:39,5,False
+completed-week weather,PatchTST,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4254704568891331,69860,pretrain:38|finetune:33,1,True
+completed-week weather,PatchTST,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4825794457669072,69860,pretrain:47|finetune:35,3,False
+completed-week weather,PatchTST,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.42908355251972713,69860,pretrain:57|finetune:31,2,True
+completed-week weather,PatchTST,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.5350385038363985,270756,pretrain:27|finetune:35,7,False
+completed-week weather,PatchTST,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.42059543154982987,69860,finetune:42,2,True
+completed-week weather,PatchTST,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4242219929415133,69860,finetune:98,4,False
+completed-week weather,PatchTST,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.43783431028382797,69860,finetune:61,8,False
+completed-week weather,PatchTST,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.42213150833051083,403237,finetune:42,3,False
+completed-week weather,PatchTST,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4115658279592593,69860,pretrain:55|finetune:40,1,True
+completed-week weather,PatchTST,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4283882220890452,69860,pretrain:41|finetune:63,6,False
+completed-week weather,PatchTST,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4267496848426958,69860,pretrain:72|finetune:42,5,False
+completed-week weather,PatchTST,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4312942793509874,270756,pretrain:31|finetune:46,7,False
+completed-week weather,PatchTST,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.40829578596154964,69860,finetune:60,2,True
+completed-week weather,PatchTST,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4334530602439514,69860,finetune:78,5,False
+completed-week weather,PatchTST,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.47783852588561937,69860,finetune:72,8,False
+completed-week weather,PatchTST,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.42636985280682776,403237,finetune:48,4,False
+completed-week weather,PatchTST,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.40117411990227864,69860,pretrain:66|finetune:30,1,True
+completed-week weather,PatchTST,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.44212262254424944,69860,pretrain:61|finetune:31,7,False
+completed-week weather,PatchTST,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.416311487361256,69860,pretrain:67|finetune:36,3,False
+completed-week weather,PatchTST,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.44102001948322533,270756,pretrain:31|finetune:31,6,False
+completed-week weather,PatchTST,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5523082166914322,69860,finetune:78,4,False
+completed-week weather,PatchTST,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5629719138738846,69860,finetune:78,5,False
+completed-week weather,PatchTST,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.7249687755361994,69860,finetune:53,8,False
+completed-week weather,PatchTST,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5889308935222617,403237,finetune:91,6,False
+completed-week weather,PatchTST,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.5332437454025626,69860,pretrain:74|finetune:35,2,True
+completed-week weather,PatchTST,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.5429783129761617,69860,pretrain:80|finetune:47,3,False
+completed-week weather,PatchTST,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.525045305105586,69860,pretrain:81|finetune:42,1,True
+completed-week weather,PatchTST,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.6443651000986131,270756,pretrain:30|finetune:31,7,False
+completed-week weather,TimeMixer,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5373320542512844,72829,finetune:173,6,False
+completed-week weather,TimeMixer,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5580841052758035,72829,finetune:177,8,False
+completed-week weather,TimeMixer,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.548434837799238,72829,finetune:77,7,False
+completed-week weather,TimeMixer,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.53682473991195,407317,finetune:206,5,False
+completed-week weather,TimeMixer,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4825778489181446,72829,pretrain:54|finetune:36,3,False
+completed-week weather,TimeMixer,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4282472339382453,72829,pretrain:77|finetune:36,1,True
+completed-week weather,TimeMixer,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4988280770379297,72829,pretrain:63|finetune:33,4,False
+completed-week weather,TimeMixer,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4509672461627381,274429,pretrain:40|finetune:41,2,True
+completed-week weather,TimeMixer,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.46627603309543125,72829,finetune:66,5,False
+completed-week weather,TimeMixer,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4699796327467782,72829,finetune:252,6,False
+completed-week weather,TimeMixer,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4189693341783573,72829,finetune:113,3,False
+completed-week weather,TimeMixer,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4941079266890816,407317,finetune:96,8,False
+completed-week weather,TimeMixer,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.3911282812243512,72829,pretrain:55|finetune:40,2,True
+completed-week weather,TimeMixer,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.42843789247698505,72829,pretrain:59|finetune:44,4,False
+completed-week weather,TimeMixer,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.38814033120954716,72829,pretrain:55|finetune:37,1,True
+completed-week weather,TimeMixer,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4852887077333072,274429,pretrain:60|finetune:37,7,False
+completed-week weather,TimeMixer,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.43618795367888774,72829,finetune:48,5,False
+completed-week weather,TimeMixer,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.45993795626136036,72829,finetune:106,6,False
+completed-week weather,TimeMixer,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4135093429417815,72829,finetune:45,4,False
+completed-week weather,TimeMixer,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.49003205401643396,407317,finetune:55,7,False
+completed-week weather,TimeMixer,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.40930370951094125,72829,pretrain:49|finetune:36,3,False
+completed-week weather,TimeMixer,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.37179052002241636,72829,pretrain:51|finetune:39,1,True
+completed-week weather,TimeMixer,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.3752428745729553,72829,pretrain:59|finetune:35,2,True
+completed-week weather,TimeMixer,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.5470686374288293,274429,pretrain:47|finetune:30,8,False
+completed-week weather,TimeMixer,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.6626464281133958,72829,finetune:61,7,False
+completed-week weather,TimeMixer,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.6360089153644616,72829,finetune:45,4,False
+completed-week weather,TimeMixer,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.7177300100252256,72829,finetune:79,8,False
+completed-week weather,TimeMixer,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.6258630498413496,407317,finetune:50,3,False
+completed-week weather,TimeMixer,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.5706755513570341,72829,pretrain:57|finetune:49,2,True
+completed-week weather,TimeMixer,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.6360697008393459,72829,pretrain:58|finetune:36,5,False
+completed-week weather,TimeMixer,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.5555069519765058,72829,pretrain:53|finetune:40,1,True
+completed-week weather,TimeMixer,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.6479909306749086,274429,pretrain:34|finetune:104,6,False
+completed-week weather,TimeBridge,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5252265486482238,117966,finetune:61,6,False
+completed-week weather,TimeBridge,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5264351687818504,117966,finetune:112,7,False
+completed-week weather,TimeBridge,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5338993600655938,117966,finetune:65,8,False
+completed-week weather,TimeBridge,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5155489787093281,664078,finetune:73,5,False
+completed-week weather,TimeBridge,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4160707413543066,117966,pretrain:63|finetune:32,1,True
+completed-week weather,TimeBridge,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4624934516857753,117966,pretrain:118|finetune:34,4,False
+completed-week weather,TimeBridge,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.421900166448311,117966,pretrain:66|finetune:34,2,True
+completed-week weather,TimeBridge,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4588226587236517,465294,pretrain:45|finetune:37,3,False
+completed-week weather,TimeBridge,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.4182125624560903,117966,finetune:123,4,False
+completed-week weather,TimeBridge,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4611289520533467,117966,finetune:150,7,False
+completed-week weather,TimeBridge,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.40448005455540664,117966,finetune:118,2,True
+completed-week weather,TimeBridge,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4760601150192859,664078,finetune:70,8,False
+completed-week weather,TimeBridge,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.43340577729479907,117966,pretrain:79|finetune:53,6,False
+completed-week weather,TimeBridge,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.42736377689571364,117966,pretrain:68|finetune:95,5,False
+completed-week weather,TimeBridge,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.40771254085419395,117966,pretrain:33|finetune:68,3,False
+completed-week weather,TimeBridge,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.39370096176587144,465294,pretrain:67|finetune:42,1,True
+completed-week weather,TimeBridge,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.4650003918155717,117966,finetune:52,8,False
+completed-week weather,TimeBridge,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4284360196479885,117966,finetune:104,5,False
+completed-week weather,TimeBridge,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4632852128429009,117966,finetune:46,7,False
+completed-week weather,TimeBridge,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4533746571443637,664078,finetune:112,6,False
+completed-week weather,TimeBridge,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.35125107419081053,117966,pretrain:60|finetune:30,1,True
+completed-week weather,TimeBridge,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.36289527878015193,117966,pretrain:81|finetune:31,2,True
+completed-week weather,TimeBridge,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.38960834534431904,117966,pretrain:76|finetune:32,3,False
+completed-week weather,TimeBridge,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.40152627092448523,465294,pretrain:84|finetune:36,4,False
+completed-week weather,TimeBridge,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5975712447439891,117966,finetune:42,6,False
+completed-week weather,TimeBridge,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5771669428163049,117966,finetune:49,5,False
+completed-week weather,TimeBridge,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.7390745573740182,117966,finetune:42,8,False
+completed-week weather,TimeBridge,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5765894754629423,664078,finetune:63,4,False
+completed-week weather,TimeBridge,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4975370156622783,117966,pretrain:68|finetune:57,1,True
+completed-week weather,TimeBridge,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.5152194247681249,117966,pretrain:42|finetune:93,2,True
+completed-week weather,TimeBridge,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.515287106425491,117966,pretrain:43|finetune:54,3,False
+completed-week weather,TimeBridge,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.6253422010937172,465294,pretrain:37|finetune:47,7,False
+completed-week weather,iTransformer,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5088110495701539,68420,finetune:74,6,False
+completed-week weather,iTransformer,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5216794417812146,68420,finetune:131,7,False
+completed-week weather,iTransformer,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5296715118161248,68420,finetune:76,8,False
+completed-week weather,iTransformer,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5062499153467012,400388,finetune:106,5,False
+completed-week weather,iTransformer,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.49410362628972687,68420,pretrain:64|finetune:34,4,False
+completed-week weather,iTransformer,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4296522481893028,68420,pretrain:110|finetune:37,1,True
+completed-week weather,iTransformer,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4604366959825095,68420,pretrain:39|finetune:34,2,True
+completed-week weather,iTransformer,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4673996415379272,267908,pretrain:33|finetune:36,3,False
+completed-week weather,iTransformer,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.43927313832962017,68420,finetune:60,4,False
+completed-week weather,iTransformer,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.4854160336469317,68420,finetune:53,8,False
+completed-week weather,iTransformer,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4528884094738488,68420,finetune:54,6,False
+completed-week weather,iTransformer,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4509275367392155,400388,finetune:89,5,False
+completed-week weather,iTransformer,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.4274868262141978,68420,pretrain:42|finetune:53,3,False
+completed-week weather,iTransformer,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.468847521371151,68420,pretrain:63|finetune:44,7,False
+completed-week weather,iTransformer,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4049849957589582,68420,pretrain:70|finetune:45,1,True
+completed-week weather,iTransformer,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.42210622367521883,267908,pretrain:34|finetune:36,2,True
+completed-week weather,iTransformer,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.39186468484325243,68420,finetune:51,5,False
+completed-week weather,iTransformer,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.3945561623059965,68420,finetune:142,6,False
+completed-week weather,iTransformer,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.41089678004685665,68420,finetune:52,7,False
+completed-week weather,iTransformer,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.4116079171948946,400388,finetune:84,8,False
+completed-week weather,iTransformer,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.3845021690130932,68420,pretrain:51|finetune:30,3,False
+completed-week weather,iTransformer,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.35036671424359145,68420,pretrain:84|finetune:30,1,True
+completed-week weather,iTransformer,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.3702314344794223,68420,pretrain:46|finetune:39,2,True
+completed-week weather,iTransformer,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.385826071567631,267908,pretrain:39|finetune:46,4,False
+completed-week weather,iTransformer,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.645413105040421,68420,finetune:44,5,False
+completed-week weather,iTransformer,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5891574069068441,68420,finetune:53,1,True
+completed-week weather,iTransformer,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.7101365915670227,68420,finetune:40,8,False
+completed-week weather,iTransformer,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.6224924385710493,400388,finetune:41,3,False
+completed-week weather,iTransformer,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.662019408982233,68420,pretrain:57|finetune:33,6,False
+completed-week weather,iTransformer,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.6357930294950443,68420,pretrain:65|finetune:40,4,False
+completed-week weather,iTransformer,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.607029997691105,68420,pretrain:75|finetune:35,2,True
+completed-week weather,iTransformer,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.6640363298273536,267908,pretrain:40|finetune:101,7,False
+completed-week weather,ModernTCN,F2,c0,mse,none,target-only,64,2,0.1,0.001,False,0.5054980622421381,802294,finetune:56,4,False
+completed-week weather,ModernTCN,F2,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.515735469330987,802294,finetune:75,6,False
+completed-week weather,ModernTCN,F2,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5586043734357293,802294,finetune:87,8,False
+completed-week weather,ModernTCN,F2,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5142526277112452,2833334,finetune:86,5,False
+completed-week weather,ModernTCN,F2,c4,mae,big,target-only,64,2,0.1,0.001,False,0.49574708158773995,802294,pretrain:61|finetune:34,3,False
+completed-week weather,ModernTCN,F2,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.5359444786500387,802294,pretrain:75|finetune:36,7,False
+completed-week weather,ModernTCN,F2,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.4313126024071558,802294,pretrain:43|finetune:33,1,True
+completed-week weather,ModernTCN,F2,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.44955721686141753,2833334,pretrain:34|finetune:35,2,True
+completed-week weather,ModernTCN,F3,c0,mse,none,target-only,64,2,0.1,0.001,False,0.3838246218455755,802294,finetune:54,5,False
+completed-week weather,ModernTCN,F3,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.3722928582309234,802294,finetune:89,1,True
+completed-week weather,ModernTCN,F3,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.3928023031502366,802294,finetune:57,6,False
+completed-week weather,ModernTCN,F3,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.3789264327952187,2833334,finetune:85,3,False
+completed-week weather,ModernTCN,F3,c4,mae,big,target-only,64,2,0.1,0.001,False,0.38266314241756566,802294,pretrain:46|finetune:51,4,False
+completed-week weather,ModernTCN,F3,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4106059007615909,802294,pretrain:41|finetune:46,7,False
+completed-week weather,ModernTCN,F3,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.3724790384181512,802294,pretrain:50|finetune:38,2,True
+completed-week weather,ModernTCN,F3,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.4163131224697426,2833334,pretrain:34|finetune:65,8,False
+completed-week weather,ModernTCN,F4,c0,mse,none,target-only,64,2,0.1,0.001,False,0.3939618816452222,802294,finetune:40,5,False
+completed-week weather,ModernTCN,F4,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.3939341823049149,802294,finetune:54,4,False
+completed-week weather,ModernTCN,F4,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4468686587496417,802294,finetune:43,6,False
+completed-week weather,ModernTCN,F4,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.3883277864254771,2833334,finetune:51,3,False
+completed-week weather,ModernTCN,F4,c4,mae,big,target-only,64,2,0.1,0.001,False,0.373814745161992,802294,pretrain:45|finetune:31,2,True
+completed-week weather,ModernTCN,F4,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.46169391752193156,802294,pretrain:39|finetune:31,7,False
+completed-week weather,ModernTCN,F4,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.3725041399166972,802294,pretrain:43|finetune:31,1,True
+completed-week weather,ModernTCN,F4,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.5151198131642473,2833334,pretrain:31|finetune:33,8,False
+completed-week weather,ModernTCN,F5,c0,mse,none,target-only,64,2,0.1,0.001,False,0.575805750232996,802294,finetune:35,6,False
+completed-week weather,ModernTCN,F5,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.5484238414287818,802294,finetune:39,3,False
+completed-week weather,ModernTCN,F5,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.5973079493077813,802294,finetune:195,7,False
+completed-week weather,ModernTCN,F5,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.5538430362061514,2833334,finetune:35,4,False
+completed-week weather,ModernTCN,F5,c4,mae,big,target-only,64,2,0.1,0.001,False,0.5594118032336486,802294,pretrain:33|finetune:33,5,False
+completed-week weather,ModernTCN,F5,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.5392964597765505,802294,pretrain:63|finetune:63,2,True
+completed-week weather,ModernTCN,F5,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.5214179622382077,802294,pretrain:46|finetune:34,1,True
+completed-week weather,ModernTCN,F5,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.6065101570330012,2833334,pretrain:34|finetune:263,8,False
+external (no weather input),PP-Former,CH,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.2884436433782588,104450,pretrain:32|adapt:20|finetune:30,6,False
+external (no weather input),PP-Former,CH,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.33798162403354004,104450,pretrain:35|adapt:20|finetune:30,8,False
+external (no weather input),PP-Former,CH,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.2670336472801755,104458,pretrain:31|adapt:20|finetune:30,5,False
+external (no weather input),PP-Former,CH,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.3094495663561228,104458,pretrain:35|adapt:20|finetune:30,7,False
+external (no weather input),PP-Former,CH,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.17481867553940625,104450,pretrain:46|adapt:20|finetune:30,2,True
+external (no weather input),PP-Former,CH,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.19283021493132718,104450,pretrain:31|adapt:20|finetune:30,4,False
+external (no weather input),PP-Former,CH,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.16036105215462185,104458,pretrain:35|adapt:20|finetune:32,1,True
+external (no weather input),PP-Former,CH,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.19272511575246074,104458,pretrain:28|adapt:20|finetune:30,3,False
+external (no weather input),PP-Former,FR,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.16882926924176897,104418,pretrain:31|adapt:20|finetune:30,5,False
+external (no weather input),PP-Former,FR,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.18043496115877164,104418,pretrain:35|adapt:20|finetune:30,7,False
+external (no weather input),PP-Former,FR,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.1729781023732426,104426,pretrain:31|adapt:20|finetune:30,6,False
+external (no weather input),PP-Former,FR,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.18832085484836886,104426,pretrain:35|adapt:20|finetune:30,8,False
+external (no weather input),PP-Former,FR,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.12760005127211577,104418,pretrain:38|adapt:20|finetune:32,2,True
+external (no weather input),PP-Former,FR,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.168337519839061,104418,pretrain:31|adapt:20|finetune:30,4,False
+external (no weather input),PP-Former,FR,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.13512372069633016,104426,pretrain:38|adapt:20|finetune:30,3,False
+external (no weather input),PP-Former,FR,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.12561014453762726,104426,pretrain:42|adapt:20|finetune:53,1,True
+external (no weather input),PP-Former,PT,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.19593393462494557,104418,pretrain:27|adapt:20|finetune:53,7,False
+external (no weather input),PP-Former,PT,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.29534054987861147,104418,pretrain:27|adapt:20|finetune:32,8,False
+external (no weather input),PP-Former,PT,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.16271082782444052,104426,pretrain:31|adapt:20|finetune:73,6,False
+external (no weather input),PP-Former,PT,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.14883746090870464,104426,pretrain:27|adapt:20|finetune:87,4,False
+external (no weather input),PP-Former,PT,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.14887099096177137,104418,pretrain:48|adapt:20|finetune:34,5,False
+external (no weather input),PP-Former,PT,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.1041688050620597,104418,pretrain:43|adapt:20|finetune:32,3,False
+external (no weather input),PP-Former,PT,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.07956499046293364,104426,pretrain:26|adapt:20|finetune:51,1,True
+external (no weather input),PP-Former,PT,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.08870859882289872,104426,pretrain:26|adapt:20|finetune:39,2,True
+external (no weather input),PP-Former,TW,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.34280482462112793,104474,pretrain:27|adapt:20|finetune:34,8,False
+external (no weather input),PP-Former,TW,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.3121710706172187,104474,pretrain:27|adapt:20|finetune:36,6,False
+external (no weather input),PP-Former,TW,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.3004088720236139,104482,pretrain:27|adapt:20|finetune:30,5,False
+external (no weather input),PP-Former,TW,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.31395460006242126,104482,pretrain:27|adapt:20|finetune:30,7,False
+external (no weather input),PP-Former,TW,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.29446683503113735,104474,pretrain:56|adapt:20|finetune:31,3,False
+external (no weather input),PP-Former,TW,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.26841868182071327,104474,pretrain:26|adapt:20|finetune:40,1,True
+external (no weather input),PP-Former,TW,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.2954482149318736,104482,pretrain:39|adapt:20|finetune:41,4,False
+external (no weather input),PP-Former,TW,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.28830936147481934,104482,pretrain:26|adapt:20|finetune:45,2,True
+external (no weather input),PP-Former,UK,c0,pinball(q=0.75),big,target-only,64,3,0.3,0.001,True,0.14938766746477433,104418,pretrain:27|adapt:20|finetune:34,7,False
+external (no weather input),PP-Former,UK,c1,pinball(q=0.75),bignh,target-only,64,3,0.3,0.001,True,0.17153535351877905,104418,pretrain:27|adapt:20|finetune:33,8,False
+external (no weather input),PP-Former,UK,c2,pinball(q=0.75),big,joint (target + external),64,3,0.3,0.001,True,0.12627600127135508,104426,pretrain:31|adapt:20|finetune:45,4,False
+external (no weather input),PP-Former,UK,c3,pinball(q=0.75),bignh,joint (target + external),64,3,0.3,0.001,True,0.1320057516258969,104426,pretrain:27|adapt:20|finetune:67,6,False
+external (no weather input),PP-Former,UK,c4,mae,big,target-only,64,3,0.1,0.0003,True,0.08057650304658662,104418,pretrain:48|adapt:20|finetune:51,2,True
+external (no weather input),PP-Former,UK,c5,mae,bignh,target-only,64,3,0.1,0.0003,True,0.11559553064343779,104418,pretrain:26|adapt:20|finetune:117,3,False
+external (no weather input),PP-Former,UK,c6,mae,big,joint (target + external),64,3,0.1,0.0003,True,0.07305985262305957,104426,pretrain:38|adapt:20|finetune:122,1,True
+external (no weather input),PP-Former,UK,c7,mae,bignh,joint (target + external),64,3,0.1,0.0003,True,0.1276925466479761,104426,pretrain:26|adapt:20|finetune:93,5,False
+external (no weather input),PatchTST,CH,c0,mse,none,target-only,64,2,0.1,0.001,False,0.2001794480620498,69846,finetune:34,3,False
+external (no weather input),PatchTST,CH,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.1946148981867007,69846,finetune:45,2,True
+external (no weather input),PatchTST,CH,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.25689339261445954,69846,finetune:38,7,False
+external (no weather input),PatchTST,CH,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.20514496200086918,403223,finetune:38,4,False
+external (no weather input),PatchTST,CH,c4,mae,big,target-only,64,2,0.1,0.001,False,0.1863305735237695,69846,pretrain:63|finetune:30,1,True
+external (no weather input),PatchTST,CH,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.22308140323610282,69846,pretrain:60|finetune:30,6,False
+external (no weather input),PatchTST,CH,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.21764440347330488,69846,pretrain:49|finetune:30,5,False
+external (no weather input),PatchTST,CH,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.3508653275018815,270742,pretrain:51|finetune:32,8,False
+external (no weather input),PatchTST,FR,c0,mse,none,target-only,64,2,0.1,0.001,False,0.14059072324941818,69846,finetune:66,1,True
+external (no weather input),PatchTST,FR,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.15303882052208656,69846,finetune:123,3,False
+external (no weather input),PatchTST,FR,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.19707036783718349,69846,finetune:110,7,False
+external (no weather input),PatchTST,FR,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.14779732430776965,403223,finetune:75,2,True
+external (no weather input),PatchTST,FR,c4,mae,big,target-only,64,2,0.1,0.001,False,0.157109900343715,69846,pretrain:89|finetune:53,5,False
+external (no weather input),PatchTST,FR,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.1841162303728377,69846,pretrain:60|finetune:30,6,False
+external (no weather input),PatchTST,FR,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.1566784758561895,69846,pretrain:49|finetune:63,4,False
+external (no weather input),PatchTST,FR,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.24230959001109326,270742,pretrain:51|finetune:96,8,False
+external (no weather input),PatchTST,PT,c0,mse,none,target-only,64,2,0.1,0.001,False,0.049279575563331464,69846,finetune:44,1,True
+external (no weather input),PatchTST,PT,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.07556306981622313,69846,finetune:53,4,False
+external (no weather input),PatchTST,PT,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.11554445444297476,69846,finetune:60,7,False
+external (no weather input),PatchTST,PT,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.06764514404030794,403223,finetune:44,2,True
+external (no weather input),PatchTST,PT,c4,mae,big,target-only,64,2,0.1,0.001,False,0.07519774157417769,69846,pretrain:65|finetune:30,3,False
+external (no weather input),PatchTST,PT,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.09948947473931535,69846,pretrain:44|finetune:30,6,False
+external (no weather input),PatchTST,PT,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.07798774164965444,69846,pretrain:35|finetune:39,5,False
+external (no weather input),PatchTST,PT,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.15034499181914093,270742,pretrain:71|finetune:110,8,False
+external (no weather input),PatchTST,TW,c0,mse,none,target-only,64,2,0.1,0.001,False,0.31587638856980993,69846,finetune:45,4,False
+external (no weather input),PatchTST,TW,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.31985241889530514,69846,finetune:78,6,False
+external (no weather input),PatchTST,TW,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.2720252087870939,69846,finetune:61,1,True
+external (no weather input),PatchTST,TW,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.3158575795463205,403223,finetune:65,3,False
+external (no weather input),PatchTST,TW,c4,mae,big,target-only,64,2,0.1,0.001,False,0.31597761690748016,69846,pretrain:58|finetune:41,5,False
+external (no weather input),PatchTST,TW,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.3501163490476426,69846,pretrain:60|finetune:67,8,False
+external (no weather input),PatchTST,TW,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.3201876388397592,69846,pretrain:31|finetune:43,7,False
+external (no weather input),PatchTST,TW,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.2790849003303816,270742,pretrain:51|finetune:65,2,True
+external (no weather input),PatchTST,UK,c0,mse,none,target-only,64,2,0.1,0.001,False,0.11332503941468011,69846,finetune:61,4,False
+external (no weather input),PatchTST,UK,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.11242360243318025,69846,finetune:126,3,False
+external (no weather input),PatchTST,UK,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.20070649456427436,69846,finetune:105,7,False
+external (no weather input),PatchTST,UK,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.132145758697701,403223,finetune:58,6,False
+external (no weather input),PatchTST,UK,c4,mae,big,target-only,64,2,0.1,0.001,False,0.10296644976393601,69846,pretrain:60|finetune:31,1,True
+external (no weather input),PatchTST,UK,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.12473407276615917,69846,pretrain:60|finetune:47,5,False
+external (no weather input),PatchTST,UK,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.10578985372960004,69846,pretrain:49|finetune:30,2,True
+external (no weather input),PatchTST,UK,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.2904751392917696,270742,pretrain:46|finetune:94,8,False
+external (no weather input),TimeMixer,CH,c0,mse,none,target-only,64,2,0.1,0.001,False,0.2691897622933863,70988,finetune:34,7,False
+external (no weather input),TimeMixer,CH,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.2401848060712703,70988,finetune:39,5,False
+external (no weather input),TimeMixer,CH,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.4190224578318493,70988,finetune:33,8,False
+external (no weather input),TimeMixer,CH,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.22337876416537802,403684,finetune:48,4,False
+external (no weather input),TimeMixer,CH,c4,mae,big,target-only,64,2,0.1,0.001,False,0.1650517654379707,70988,pretrain:63|finetune:30,1,True
+external (no weather input),TimeMixer,CH,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.179638873647667,70988,pretrain:45|finetune:30,2,True
+external (no weather input),TimeMixer,CH,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.19634566859789512,70988,pretrain:61|finetune:30,3,False
+external (no weather input),TimeMixer,CH,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.2607366160363431,270796,pretrain:36|finetune:30,6,False
+external (no weather input),TimeMixer,FR,c0,mse,none,target-only,64,2,0.1,0.001,False,0.20438593145550887,70988,finetune:102,6,False
+external (no weather input),TimeMixer,FR,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.2291349379065045,70988,finetune:49,7,False
+external (no weather input),TimeMixer,FR,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.25701846912965365,70988,finetune:79,8,False
+external (no weather input),TimeMixer,FR,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.19077288709175733,403684,finetune:68,4,False
+external (no weather input),TimeMixer,FR,c4,mae,big,target-only,64,2,0.1,0.001,False,0.1301533484832616,70988,pretrain:63|finetune:41,1,True
+external (no weather input),TimeMixer,FR,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.13236902729176525,70988,pretrain:45|finetune:30,2,True
+external (no weather input),TimeMixer,FR,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.14448763323574,70988,pretrain:55|finetune:31,3,False
+external (no weather input),TimeMixer,FR,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.2004461846030258,270796,pretrain:39|finetune:30,5,False
+external (no weather input),TimeMixer,PT,c0,mse,none,target-only,64,2,0.1,0.001,False,0.11905319034180631,70988,finetune:52,7,False
+external (no weather input),TimeMixer,PT,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.11341686347069171,70988,finetune:75,6,False
+external (no weather input),TimeMixer,PT,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.1417263518376258,70988,finetune:133,8,False
+external (no weather input),TimeMixer,PT,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.08816091238698692,403684,finetune:118,4,False
+external (no weather input),TimeMixer,PT,c4,mae,big,target-only,64,2,0.1,0.001,False,0.057118346385056765,70988,pretrain:39|finetune:37,1,True
+external (no weather input),TimeMixer,PT,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.07229341139752696,70988,pretrain:38|finetune:35,3,False
+external (no weather input),TimeMixer,PT,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.06556614879815653,70988,pretrain:42|finetune:30,2,True
+external (no weather input),TimeMixer,PT,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.09656941155667773,270796,pretrain:43|finetune:34,5,False
+external (no weather input),TimeMixer,TW,c0,mse,none,target-only,64,2,0.1,0.001,False,0.3532050984471117,70988,finetune:51,8,False
+external (no weather input),TimeMixer,TW,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.34662395334982027,70988,finetune:84,6,False
+external (no weather input),TimeMixer,TW,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.3050818303274351,70988,finetune:52,1,True
+external (no weather input),TimeMixer,TW,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.35057971856392,403684,finetune:85,7,False
+external (no weather input),TimeMixer,TW,c4,mae,big,target-only,64,2,0.1,0.001,False,0.33367780488297005,70988,pretrain:39|finetune:46,4,False
+external (no weather input),TimeMixer,TW,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.33306959991113333,70988,pretrain:41|finetune:59,3,False
+external (no weather input),TimeMixer,TW,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.34230080281086217,70988,pretrain:39|finetune:51,5,False
+external (no weather input),TimeMixer,TW,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.3158006007859461,270796,pretrain:43|finetune:44,2,True
+external (no weather input),TimeMixer,UK,c0,mse,none,target-only,64,2,0.1,0.001,False,0.1825389795869699,70988,finetune:47,7,False
+external (no weather input),TimeMixer,UK,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.16592621942887908,70988,finetune:78,6,False
+external (no weather input),TimeMixer,UK,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.37151497984800885,70988,finetune:61,8,False
+external (no weather input),TimeMixer,UK,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.13739723472771084,403684,finetune:52,3,False
+external (no weather input),TimeMixer,UK,c4,mae,big,target-only,64,2,0.1,0.001,False,0.13811278647365519,70988,pretrain:39|finetune:36,4,False
+external (no weather input),TimeMixer,UK,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.11261666636175846,70988,pretrain:41|finetune:49,2,True
+external (no weather input),TimeMixer,UK,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.10015724692489783,70988,pretrain:44|finetune:64,1,True
+external (no weather input),TimeMixer,UK,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.15903440859843213,270796,pretrain:43|finetune:36,5,False
+external (no weather input),TimeBridge,CH,c0,mse,none,target-only,64,2,0.1,0.001,False,0.2049298833656498,117966,finetune:41,4,False
+external (no weather input),TimeBridge,CH,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.20283805867947988,117966,finetune:33,3,False
+external (no weather input),TimeBridge,CH,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.2731456658859588,117966,finetune:40,7,False
+external (no weather input),TimeBridge,CH,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.22095175499622038,664078,finetune:31,6,False
+external (no weather input),TimeBridge,CH,c4,mae,big,target-only,64,2,0.1,0.001,False,0.1842867668588528,117966,pretrain:87|finetune:30,2,True
+external (no weather input),TimeBridge,CH,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.18058425152194882,117966,pretrain:65|finetune:30,1,True
+external (no weather input),TimeBridge,CH,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.2079399749315193,117966,pretrain:33|finetune:31,5,False
+external (no weather input),TimeBridge,CH,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.28942859137616966,465294,pretrain:46|finetune:30,8,False
+external (no weather input),TimeBridge,FR,c0,mse,none,target-only,64,2,0.1,0.001,False,0.1645652796093494,117966,finetune:44,4,False
+external (no weather input),TimeBridge,FR,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.1747667542221176,117966,finetune:118,7,False
+external (no weather input),TimeBridge,FR,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.186254352350009,117966,finetune:51,8,False
+external (no weather input),TimeBridge,FR,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.16891093124147255,664078,finetune:47,5,False
+external (no weather input),TimeBridge,FR,c4,mae,big,target-only,64,2,0.1,0.001,False,0.1401940384621804,117966,pretrain:42|finetune:30,2,True
+external (no weather input),TimeBridge,FR,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.17262356786444216,117966,pretrain:52|finetune:44,6,False
+external (no weather input),TimeBridge,FR,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.14501470492852633,117966,pretrain:33|finetune:30,3,False
+external (no weather input),TimeBridge,FR,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.13373473868492008,465294,pretrain:46|finetune:30,1,True
+external (no weather input),TimeBridge,PT,c0,mse,none,target-only,64,2,0.1,0.001,False,0.08531750261044108,117966,finetune:66,8,False
+external (no weather input),TimeBridge,PT,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.08469244324011249,117966,finetune:130,7,False
+external (no weather input),TimeBridge,PT,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.07955077477625883,117966,finetune:83,4,False
+external (no weather input),TimeBridge,PT,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.08223332969943861,664078,finetune:84,6,False
+external (no weather input),TimeBridge,PT,c4,mae,big,target-only,64,2,0.1,0.001,False,0.06363106892477978,117966,pretrain:60|finetune:68,1,True
+external (no weather input),TimeBridge,PT,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.07700711386714883,117966,pretrain:48|finetune:30,3,False
+external (no weather input),TimeBridge,PT,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.07439903049739743,117966,pretrain:60|finetune:30,2,True
+external (no weather input),TimeBridge,PT,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.07975248154148672,465294,pretrain:35|finetune:35,5,False
+external (no weather input),TimeBridge,TW,c0,mse,none,target-only,64,2,0.1,0.001,False,0.323926721596785,117966,finetune:43,2,True
+external (no weather input),TimeBridge,TW,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.3324733224309617,117966,finetune:84,4,False
+external (no weather input),TimeBridge,TW,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.3383404576198549,117966,finetune:50,5,False
+external (no weather input),TimeBridge,TW,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.35793996371273595,664078,finetune:71,7,False
+external (no weather input),TimeBridge,TW,c4,mae,big,target-only,64,2,0.1,0.001,False,0.3409039324371942,117966,pretrain:38|finetune:41,6,False
+external (no weather input),TimeBridge,TW,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.3953274006419024,117966,pretrain:48|finetune:67,8,False
+external (no weather input),TimeBridge,TW,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.33154058414217275,117966,pretrain:33|finetune:59,3,False
+external (no weather input),TimeBridge,TW,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.3122458922508813,465294,pretrain:35|finetune:31,1,True
+external (no weather input),TimeBridge,UK,c0,mse,none,target-only,64,2,0.1,0.001,False,0.17523031961238536,117966,finetune:35,6,False
+external (no weather input),TimeBridge,UK,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.1585875599969084,117966,finetune:41,5,False
+external (no weather input),TimeBridge,UK,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.18429655362947134,117966,finetune:105,7,False
+external (no weather input),TimeBridge,UK,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.19896222964230365,664078,finetune:35,8,False
+external (no weather input),TimeBridge,UK,c4,mae,big,target-only,64,2,0.1,0.001,False,0.11054442588746458,117966,pretrain:41|finetune:53,2,True
+external (no weather input),TimeBridge,UK,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.15796138609292387,117966,pretrain:48|finetune:30,4,False
+external (no weather input),TimeBridge,UK,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.08627946397307812,117966,pretrain:33|finetune:42,1,True
+external (no weather input),TimeBridge,UK,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.15437862582871106,465294,pretrain:45|finetune:85,3,False
+external (no weather input),iTransformer,CH,c0,mse,none,target-only,64,2,0.1,0.001,False,0.20545458607097572,68420,finetune:35,5,False
+external (no weather input),iTransformer,CH,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.21078467066045214,68420,finetune:43,6,False
+external (no weather input),iTransformer,CH,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.26285842635911344,68420,finetune:37,8,False
+external (no weather input),iTransformer,CH,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.2011816614170121,400388,finetune:40,4,False
+external (no weather input),iTransformer,CH,c4,mae,big,target-only,64,2,0.1,0.001,False,0.15861080610472825,68420,pretrain:39|finetune:30,1,True
+external (no weather input),iTransformer,CH,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.16347189388584124,68420,pretrain:64|finetune:30,2,True
+external (no weather input),iTransformer,CH,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.1888513133321093,68420,pretrain:39|finetune:30,3,False
+external (no weather input),iTransformer,CH,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.25400472508966343,267908,pretrain:43|finetune:30,7,False
+external (no weather input),iTransformer,FR,c0,mse,none,target-only,64,2,0.1,0.001,False,0.1719006339096466,68420,finetune:43,7,False
+external (no weather input),iTransformer,FR,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.15968112619110947,68420,finetune:67,6,False
+external (no weather input),iTransformer,FR,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.18538101600656948,68420,finetune:49,8,False
+external (no weather input),iTransformer,FR,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.1496009739484886,400388,finetune:67,5,False
+external (no weather input),iTransformer,FR,c4,mae,big,target-only,64,2,0.1,0.001,False,0.12551621816502592,68420,pretrain:44|finetune:68,1,True
+external (no weather input),iTransformer,FR,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.13918243644947015,68420,pretrain:63|finetune:30,3,False
+external (no weather input),iTransformer,FR,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.13755447129038217,68420,pretrain:47|finetune:30,2,True
+external (no weather input),iTransformer,FR,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.14333248503778806,267908,pretrain:36|finetune:30,4,False
+external (no weather input),iTransformer,PT,c0,mse,none,target-only,64,2,0.1,0.001,False,0.08352367752246151,68420,finetune:45,5,False
+external (no weather input),iTransformer,PT,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.08409330704645843,68420,finetune:72,6,False
+external (no weather input),iTransformer,PT,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.08628290475703872,68420,finetune:64,7,False
+external (no weather input),iTransformer,PT,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.08265147564405459,400388,finetune:48,4,False
+external (no weather input),iTransformer,PT,c4,mae,big,target-only,64,2,0.1,0.001,False,0.07871500456541047,68420,pretrain:39|finetune:64,3,False
+external (no weather input),iTransformer,PT,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.09583533909496991,68420,pretrain:52|finetune:30,8,False
+external (no weather input),iTransformer,PT,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.06185420954370645,68420,pretrain:33|finetune:30,1,True
+external (no weather input),iTransformer,PT,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.06422008169179616,267908,pretrain:43|finetune:30,2,True
+external (no weather input),iTransformer,TW,c0,mse,none,target-only,64,2,0.1,0.001,False,0.34748200143387176,68420,finetune:41,2,True
+external (no weather input),iTransformer,TW,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.3659700197262427,68420,finetune:54,6,False
+external (no weather input),iTransformer,TW,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.33180491065912243,68420,finetune:40,1,True
+external (no weather input),iTransformer,TW,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.3520254515974586,400388,finetune:51,4,False
+external (no weather input),iTransformer,TW,c4,mae,big,target-only,64,2,0.1,0.001,False,0.3647723279689442,68420,pretrain:39|finetune:43,5,False
+external (no weather input),iTransformer,TW,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.4040886129453879,68420,pretrain:52|finetune:47,8,False
+external (no weather input),iTransformer,TW,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.36828889489051075,68420,pretrain:38|finetune:49,7,False
+external (no weather input),iTransformer,TW,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.3484065280996408,267908,pretrain:45|finetune:41,3,False
+external (no weather input),iTransformer,UK,c0,mse,none,target-only,64,2,0.1,0.001,False,0.17830598771941403,68420,finetune:50,5,False
+external (no weather input),iTransformer,UK,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.19847560864887892,68420,finetune:49,7,False
+external (no weather input),iTransformer,UK,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.2504069127152015,68420,finetune:56,8,False
+external (no weather input),iTransformer,UK,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.19335611152995685,400388,finetune:59,6,False
+external (no weather input),iTransformer,UK,c4,mae,big,target-only,64,2,0.1,0.001,False,0.11933090597942904,68420,pretrain:44|finetune:32,1,True
+external (no weather input),iTransformer,UK,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.14525056672742145,68420,pretrain:57|finetune:53,2,True
+external (no weather input),iTransformer,UK,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.15338823304091834,68420,pretrain:33|finetune:45,3,False
+external (no weather input),iTransformer,UK,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.1617563126501812,267908,pretrain:58|finetune:30,4,False
+external (no weather input),ModernTCN,CH,c0,mse,none,target-only,64,2,0.1,0.001,False,0.18503078520960703,458216,finetune:34,3,False
+external (no weather input),ModernTCN,CH,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.19220401807984744,458216,finetune:42,4,False
+external (no weather input),ModernTCN,CH,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.25084687270754336,458216,finetune:35,7,False
+external (no weather input),ModernTCN,CH,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.19257049444272806,1686440,finetune:35,5,False
+external (no weather input),ModernTCN,CH,c4,mae,big,target-only,64,2,0.1,0.001,False,0.1693274670200658,458216,pretrain:39|finetune:30,1,True
+external (no weather input),ModernTCN,CH,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.19411108506839098,458216,pretrain:41|finetune:30,6,False
+external (no weather input),ModernTCN,CH,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.18042258641752834,458216,pretrain:33|finetune:30,2,True
+external (no weather input),ModernTCN,CH,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.28319649277827386,1686440,pretrain:33|finetune:30,8,False
+external (no weather input),ModernTCN,FR,c0,mse,none,target-only,64,2,0.1,0.001,False,0.14811373998108737,458216,finetune:62,5,False
+external (no weather input),ModernTCN,FR,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.13905165449489454,458216,finetune:50,3,False
+external (no weather input),ModernTCN,FR,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.18893837790966755,458216,finetune:41,7,False
+external (no weather input),ModernTCN,FR,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.14552186680857376,1686440,finetune:46,4,False
+external (no weather input),ModernTCN,FR,c4,mae,big,target-only,64,2,0.1,0.001,False,0.13519809692924453,458216,pretrain:39|finetune:57,1,True
+external (no weather input),ModernTCN,FR,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.1633094696187702,458216,pretrain:41|finetune:30,6,False
+external (no weather input),ModernTCN,FR,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.13648077908688647,458216,pretrain:42|finetune:42,2,True
+external (no weather input),ModernTCN,FR,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.20224023448934464,1686440,pretrain:33|finetune:64,8,False
+external (no weather input),ModernTCN,PT,c0,mse,none,target-only,64,2,0.1,0.001,False,0.044812028351317375,458216,finetune:45,1,True
+external (no weather input),ModernTCN,PT,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.06109414550809562,458216,finetune:63,5,False
+external (no weather input),ModernTCN,PT,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.09978246032869781,458216,finetune:49,7,False
+external (no weather input),ModernTCN,PT,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.0562908969796663,1686440,finetune:56,4,False
+external (no weather input),ModernTCN,PT,c4,mae,big,target-only,64,2,0.1,0.001,False,0.056215137440686444,458216,pretrain:39|finetune:64,3,False
+external (no weather input),ModernTCN,PT,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.08001187785665353,458216,pretrain:39|finetune:30,6,False
+external (no weather input),ModernTCN,PT,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.05269591833004304,458216,pretrain:33|finetune:121,2,True
+external (no weather input),ModernTCN,PT,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.149773932039129,1686440,pretrain:33|finetune:30,8,False
+external (no weather input),ModernTCN,TW,c0,mse,none,target-only,64,2,0.1,0.001,False,0.3441205890683382,458216,finetune:39,6,False
+external (no weather input),ModernTCN,TW,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.32776923055323737,458216,finetune:51,4,False
+external (no weather input),ModernTCN,TW,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.2903215181440369,458216,finetune:43,2,True
+external (no weather input),ModernTCN,TW,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.3275353889211511,1686440,finetune:46,3,False
+external (no weather input),ModernTCN,TW,c4,mae,big,target-only,64,2,0.1,0.001,False,0.35034764967022414,458216,pretrain:39|finetune:97,7,False
+external (no weather input),ModernTCN,TW,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.3528191715263049,458216,pretrain:65|finetune:122,8,False
+external (no weather input),ModernTCN,TW,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.34259937018642916,458216,pretrain:33|finetune:41,5,False
+external (no weather input),ModernTCN,TW,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.2850237356090962,1686440,pretrain:33|finetune:51,1,True
+external (no weather input),ModernTCN,UK,c0,mse,none,target-only,64,2,0.1,0.001,False,0.11852281178795962,458216,finetune:49,4,False
+external (no weather input),ModernTCN,UK,c1,mae,none,target-only,64,2,0.1,0.0003,False,0.12006375647634822,458216,finetune:78,5,False
+external (no weather input),ModernTCN,UK,c2,pinball(q=0.75),none,target-only,64,2,0.3,0.001,False,0.22081555125692018,458216,finetune:56,8,False
+external (no weather input),ModernTCN,UK,c3,mae,none,target-only,128,3,0.1,0.0003,False,0.12471137739786667,1686440,finetune:67,6,False
+external (no weather input),ModernTCN,UK,c4,mae,big,target-only,64,2,0.1,0.001,False,0.07019865877357456,458216,pretrain:39|finetune:46,1,True
+external (no weather input),ModernTCN,UK,c5,mse,big,target-only,64,2,0.3,0.0003,False,0.11187649112127729,458216,pretrain:39|finetune:44,3,False
+external (no weather input),ModernTCN,UK,c6,mae,bignh,target-only,64,2,0.1,0.001,False,0.08395709128105187,458216,pretrain:33|finetune:73,2,True
+external (no weather input),ModernTCN,UK,c7,pinball(q=0.75),bignh,target-only,128,2,0.3,0.0003,False,0.21448258290619637,1686440,pretrain:33|finetune:141,7,False

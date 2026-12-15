@@ -1,0 +1,1 @@
+{"id": "TimeBridge_TW_c7_s1", "model": "TimeBridge", "fold": "TW", "spec": {"candidate": "c7", "width": 128, "depth": 2, "dropout": 0.3, "lr": 0.0003, "loss": "pinball", "source": "bignh", "joint": false, "anchor": false}, "seed": 1}

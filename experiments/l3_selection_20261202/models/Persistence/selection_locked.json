@@ -1,0 +1,31 @@
+{
+  "created": "2026-12-02T17:14:21.872615+09:00",
+  "model": "Persistence",
+  "specs": {
+    "c0": {}
+  },
+  "local": {
+    "F2": "c0",
+    "F3": "c0",
+    "F4": "c0",
+    "F5": "c0"
+  },
+  "pooled": {
+    "F2": "c0",
+    "F3": "c0",
+    "F4": "c0",
+    "F5": "c0"
+  },
+  "pooled_scores": {
+    "c0": 0.5576530255553479
+  },
+  "provenance": {
+    "F3_c0.pkl": "6c21466070e4f88374f423d9c7661136f17b9b0f73202e1e7b32a594718455bf",
+    "F2_c0.pkl": "bd0b8146330e7243c7f52018450389033cd793b472fa1ad799972bc587d91960",
+    "F5_c0.pkl": "a46c8ca1ee043deba7832932144758adc770381c82332255a2078ddd2d9dc6b4",
+    "F4_c0.pkl": "def1fddd4f98efd9cd486453ff77e7dc7896aad3037dde15bee2079a7b16bcf1"
+  },
+  "seed": 0,
+  "protocol_sha256": "709354c40ad6e150f92717ee4fa23bfd43edd91fbe19eb55cd89d6c873c4c674",
+  "code_sha256": "3f7409be5c3240b44e598225b3a85308bcfa2bb173766e2390594237ce546489"
+}

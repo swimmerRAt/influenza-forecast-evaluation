@@ -1,0 +1,26 @@
+{
+  "scientific_controls_passed": 5,
+  "synthetic_report_passed": true,
+  "fixed_test_keys": 4690,
+  "real_test_scores_computed": false,
+  "gpu_smoke_jobs": [
+    "ModernTCN_F2_c0_s0",
+    "ModernTCN_F2_c3_s0",
+    "ModernTCN_F2_c7_s0",
+    "PP-Former_F2_c0_s0",
+    "PP-Former_F2_c3_s0",
+    "PatchTST_F2_c0_s0",
+    "PatchTST_F2_c3_s0",
+    "PatchTST_F2_c7_s0",
+    "TimeBridge_F2_c0_s0",
+    "TimeBridge_F2_c3_s0",
+    "TimeBridge_F2_c7_s0",
+    "TimeMixer_F2_c0_s0",
+    "TimeMixer_F2_c3_s0",
+    "TimeMixer_F2_c7_s0",
+    "iTransformer_F2_c0_s0",
+    "iTransformer_F2_c3_s0",
+    "iTransformer_F2_c7_s0"
+  ],
+  "gpu_smoke_jobs_passed": 17
+}

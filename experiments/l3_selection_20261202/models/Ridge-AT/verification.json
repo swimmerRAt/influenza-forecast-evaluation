@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "model": "Ridge-AT",
+  "points_per_mode": 4690,
+  "checks": [
+    {
+      "train_only_fit": true,
+      "candidates": 4,
+      "seed": 0
+    }
+  ],
+  "selection_sha256": "76e84154ce7af28174511453d7866eaa56ce429bb84461cc9b45497149deb6b8",
+  "predictions_sha256": "c0c2902f9d9d883561bd831ce28988e5d42d3e9d61842e066abd645dbe45e6f8"
+}

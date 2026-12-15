@@ -1,0 +1,110 @@
+{
+  "created": "2026-12-05T21:28:16.902113+09:00",
+  "selections": [
+    {
+      "arm": "nopretrain",
+      "model": "PP-Former",
+      "fold": "F2",
+      "choice": "c3",
+      "val_smae": 0.3362022651432565,
+      "members": [
+        "PP-Former_F2_c3_s0",
+        "PP-Former_F2_c3_s1",
+        "PP-Former_F2_c3_s2",
+        "PP-Former_F2_c3_s3",
+        "PP-Former_F2_c3_s4"
+      ]
+    },
+    {
+      "arm": "nopretrain",
+      "model": "PP-Former",
+      "fold": "F3",
+      "choice": "equal_top2",
+      "val_smae": 0.288954930662936,
+      "members": [
+        "PP-Former_F3_c6_s0",
+        "PP-Former_F3_c6_s1",
+        "PP-Former_F3_c6_s2",
+        "PP-Former_F3_c6_s3",
+        "PP-Former_F3_c6_s4",
+        "PP-Former_F3_c7_s0",
+        "PP-Former_F3_c7_s1",
+        "PP-Former_F3_c7_s2",
+        "PP-Former_F3_c7_s3",
+        "PP-Former_F3_c7_s4"
+      ]
+    },
+    {
+      "arm": "nopretrain",
+      "model": "PP-Former",
+      "fold": "F4",
+      "choice": "c7",
+      "val_smae": 0.2951993822041215,
+      "members": [
+        "PP-Former_F4_c7_s0",
+        "PP-Former_F4_c7_s1",
+        "PP-Former_F4_c7_s2",
+        "PP-Former_F4_c7_s3",
+        "PP-Former_F4_c7_s4"
+      ]
+    },
+    {
+      "arm": "nopretrain",
+      "model": "PP-Former",
+      "fold": "F5",
+      "choice": "c4",
+      "val_smae": 0.3747216264192006,
+      "members": [
+        "PP-Former_F5_c4_s0",
+        "PP-Former_F5_c4_s1",
+        "PP-Former_F5_c4_s2",
+        "PP-Former_F5_c4_s3",
+        "PP-Former_F5_c4_s4"
+      ]
+    }
+  ],
+  "evaluation_jobs": [
+    "PP-Former_F2_c3_s0",
+    "PP-Former_F2_c3_s1",
+    "PP-Former_F2_c3_s2",
+    "PP-Former_F2_c3_s3",
+    "PP-Former_F2_c3_s4",
+    "PP-Former_F2_c2_s0",
+    "PP-Former_F2_c2_s1",
+    "PP-Former_F2_c2_s2",
+    "PP-Former_F2_c2_s3",
+    "PP-Former_F2_c2_s4",
+    "PP-Former_F3_c6_s0",
+    "PP-Former_F3_c6_s1",
+    "PP-Former_F3_c6_s2",
+    "PP-Former_F3_c6_s3",
+    "PP-Former_F3_c6_s4",
+    "PP-Former_F3_c7_s0",
+    "PP-Former_F3_c7_s1",
+    "PP-Former_F3_c7_s2",
+    "PP-Former_F3_c7_s3",
+    "PP-Former_F3_c7_s4",
+    "PP-Former_F4_c7_s0",
+    "PP-Former_F4_c7_s1",
+    "PP-Former_F4_c7_s2",
+    "PP-Former_F4_c7_s3",
+    "PP-Former_F4_c7_s4",
+    "PP-Former_F4_c3_s0",
+    "PP-Former_F4_c3_s1",
+    "PP-Former_F4_c3_s2",
+    "PP-Former_F4_c3_s3",
+    "PP-Former_F4_c3_s4",
+    "PP-Former_F5_c4_s0",
+    "PP-Former_F5_c4_s1",
+    "PP-Former_F5_c4_s2",
+    "PP-Former_F5_c4_s3",
+    "PP-Former_F5_c4_s4",
+    "PP-Former_F5_c5_s0",
+    "PP-Former_F5_c5_s1",
+    "PP-Former_F5_c5_s2",
+    "PP-Former_F5_c5_s3",
+    "PP-Former_F5_c5_s4"
+  ],
+  "test_scoring_before_lock": false,
+  "rule": "fold_local_two_stage"
+}

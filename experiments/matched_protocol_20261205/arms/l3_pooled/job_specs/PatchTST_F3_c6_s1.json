@@ -1,0 +1,17 @@
+{
+  "id": "PatchTST_F3_c6_s1",
+  "model": "PatchTST",
+  "fold": "F3",
+  "spec": {
+    "candidate": "c6",
+    "width": 64,
+    "depth": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "loss": "mae",
+    "source": "bignh",
+    "joint": false,
+    "anchor": false
+  },
+  "seed": 1
+}

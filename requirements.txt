@@ -1,0 +1,24 @@
+# Versions used for the paper (Python 3.12.3, Linux). See configs/environment/korea_environment.json.
+torch==2.10.0          # paper runs: 2.10.0+cu128 (CUDA 12.8); CPU wheel is enough for verification
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.17.0
+scikit-learn==1.8.0
+lightgbm==4.6.0        # GBM-AT baselines (L3) and LightGBM-based comparators
+matplotlib==3.10.7
+requests==2.32.5
+joblib==1.5.3
+PyYAML==6.0.3
+pillow==12.0.0
+einops==0.8.1
+# Dependencies of the vendored official models (also bundled in experiments/*/dependencies/)
+reformer-pytorch==1.4.4
+axial-positional-embedding==0.3.12
+local-attention==1.11.2
+product-key-memory==0.3.0
+colt5-attention==0.11.1
+hyper-connections==0.2.1
+# Optional, data acquisition only: reading UKHSA .ods files and parsing KDCA bulletins
+# odfpy
+# Optional, development-stage baseline tuning in frozen source/ copies only
+# optuna==4.5.0

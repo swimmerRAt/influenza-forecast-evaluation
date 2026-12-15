@@ -1,0 +1,32 @@
+{
+  "runner_pid": 2484849,
+  "active": [
+    {
+      "arm": "l3_pooled",
+      "job": "PP-Former_F5_c7_s1",
+      "pid": 2491978,
+      "gpu": 0,
+      "progress": {
+        "phase": "finetune",
+        "epoch": 64,
+        "max_epochs": 300,
+        "best_val_smae": 0.43094706535339355,
+        "seconds": 30.5809184378013
+      }
+    },
+    {
+      "arm": "l3_pooled",
+      "job": "PP-Former_F5_c7_s2",
+      "pid": 2492421,
+      "gpu": 1,
+      "progress": {
+        "phase": "finetune",
+        "epoch": 78,
+        "max_epochs": 300,
+        "best_val_smae": 0.39548632502555847,
+        "seconds": 38.850401762872934
+      }
+    }
+  ],
+  "next_slots": "0,0,1,1"
+}

@@ -1,0 +1,114 @@
+{
+  "passed": true,
+  "at": "2026-11-19T09:54:16.537985+00:00",
+  "variants": [
+    {
+      "variant": 1,
+      "train": 1496,
+      "tune": 248,
+      "pretrain": 12672,
+      "preval": 319,
+      "groups": 8
+    },
+    {
+      "variant": 2,
+      "train": 1496,
+      "tune": 248,
+      "pretrain": 9097,
+      "preval": 309,
+      "groups": 8
+    },
+    {
+      "variant": 3,
+      "train": 2992,
+      "tune": 248,
+      "pretrain": 12672,
+      "preval": 319,
+      "groups": 9
+    },
+    {
+      "variant": 4,
+      "train": 2992,
+      "tune": 248,
+      "pretrain": 9097,
+      "preval": 309,
+      "groups": 9
+    }
+  ],
+  "age_windows": [
+    {
+      "age_group": "0-2",
+      "train_valid": 228,
+      "tune_valid": 52,
+      "train_windows": 187,
+      "tune_windows": 31,
+      "sd": 8.205739015347676
+    },
+    {
+      "age_group": "3-6",
+      "train_valid": 228,
+      "tune_valid": 52,
+      "train_windows": 187,
+      "tune_windows": 31,
+      "sd": 11.08072213695204
+    },
+    {
+      "age_group": "7-12",
+      "train_valid": 228,
+      "tune_valid": 52,
+      "train_windows": 187,
+      "tune_windows": 31,
+      "sd": 13.585396693181421
+    },
+    {
+      "age_group": "13-15",
+      "train_valid": 228,
+      "tune_valid": 52,
+      "train_windows": 187,
+      "tune_windows": 31,
+      "sd": 13.82804350347711
+    },
+    {
+      "age_group": "16-18",
+      "train_valid": 228,
+      "tune_valid": 52,
+      "train_windows": 187,
+      "tune_windows": 31,
+      "sd": 10.074820395966187
+    },
+    {
+      "age_group": "19-24",
+      "train_valid": 228,
+      "tune_valid": 52,
+      "train_windows": 187,
+      "tune_windows": 31,
+      "sd": 6.140040901298233
+    },
+    {
+      "age_group": "25-64",
+      "train_valid": 228,
+      "tune_valid": 52,
+      "train_windows": 187,
+      "tune_windows": 31,
+      "sd": 4.331329719384917
+    },
+    {
+      "age_group": "65+",
+      "train_valid": 228,
+      "tune_valid": 52,
+      "train_windows": 187,
+      "tune_windows": 31,
+      "sd": 1.790339712725212
+    }
+  ],
+  "test_keys": 3360,
+  "cal_keys": 1664,
+  "checks": [
+    "country exclusions",
+    "common source cutoff",
+    "chronological raw-dependency purge",
+    "cal/test perturbation leaves fitting tensors and scalers invariant",
+    "delayed inputs invariant to contemporaneous/future targets",
+    "complete cal/test key grid"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "p0_same_korean_training_validation_calibration_test_keys": true,
+  "random_batch_invariant": true,
+  "random_does_not_consume_training_rng": true,
+  "nopeak_attention_coefficient": 0.9,
+  "nopeak_removes_both_selected_paths": true,
+  "created": "2026-12-05T17:02:26.649304+09:00"
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "model": "GBM-AT",
+  "points_per_mode": 4690,
+  "checks": [
+    {
+      "train_only_fit": true,
+      "candidates": 4,
+      "seed": 0
+    }
+  ],
+  "selection_sha256": "b89896246c2971ac1f9d64a3d6c82251fc830e42d7797781d0551f0bbe673876",
+  "predictions_sha256": "262b9bd4ee5d6e1ffc340dfec0c2be1d3d55414d77d3a4e3d2e272636f299232"
+}

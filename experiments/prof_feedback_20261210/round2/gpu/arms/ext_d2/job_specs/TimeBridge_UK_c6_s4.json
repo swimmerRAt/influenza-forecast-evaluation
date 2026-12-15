@@ -1,0 +1,1 @@
+{"id": "TimeBridge_UK_c6_s4", "model": "TimeBridge", "fold": "UK", "spec": {"candidate": "c6", "width": 64, "depth": 2, "dropout": 0.1, "lr": 0.001, "loss": "mae", "source": "bignh", "joint": false, "anchor": false}, "seed": 4}

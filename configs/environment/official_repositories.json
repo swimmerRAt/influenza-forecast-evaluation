@@ -1,0 +1,22 @@
+{
+  "TimeMixer": {
+    "commit": "e24610583b36fdd8c76cc17a8df4e65759a5f460",
+    "url": "https://github.com/kwuking/TimeMixer.git"
+  },
+  "TimeBridge": {
+    "commit": "0f9a83fbc3e1260c9ddd527c522dff0ce4b9554b",
+    "url": "https://github.com/Hank0626/TimeBridge.git"
+  },
+  "PatchTST": {
+    "commit": "204c21efe0b39603ad6e2ca640ef5896646ab1a9",
+    "url": "https://github.com/yuqinie98/PatchTST.git"
+  },
+  "iTransformer": {
+    "commit": "c2426e68ca13f74aaec08045c5c724d8ad328124",
+    "url": "https://github.com/thuml/iTransformer.git"
+  },
+  "ModernTCN": {
+    "commit": "56a9a2c018385cd5acef015378cae7f084d1b11c",
+    "url": "https://github.com/luodhhh/ModernTCN.git"
+  }
+}

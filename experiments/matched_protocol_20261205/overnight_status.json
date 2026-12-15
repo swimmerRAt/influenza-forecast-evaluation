@@ -1,0 +1,27 @@
+{
+  "updated": "2026-12-05T21:43:04.983809+09:00",
+  "pid": 2642250,
+  "state": "complete",
+  "training_pids": [],
+  "worker_pids": [],
+  "report_pids": [],
+  "restarts": {
+    "training": 1,
+    "report": 0
+  },
+  "training": {
+    "state": "complete",
+    "updated": "2026-12-05T21:42:41.732662+09:00",
+    "final_checks": "final_checks.json",
+    "report": "RESULTS_KO.md",
+    "exact_retraining_reproduction": false,
+    "known_limitations": "RESULTS_KO.md"
+  },
+  "reporting": {
+    "state": "complete",
+    "updated": "2026-12-05T21:42:41.732893+09:00",
+    "l3_report_complete": true,
+    "final_checks": "final_checks.json",
+    "report": "RESULTS_KO.md"
+  }
+}

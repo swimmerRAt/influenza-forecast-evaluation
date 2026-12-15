@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "main": [
+    "PP-Former",
+    "Persistence",
+    "Ridge-AT",
+    "GBM-AT",
+    "PatchTST"
+  ],
+  "all_models": [
+    "PP-Former",
+    "Persistence",
+    "Ridge-AT",
+    "GBM-AT",
+    "PatchTST",
+    "TimeBridge",
+    "TimeMixer",
+    "ModernTCN",
+    "iTransformer",
+    "GBM-tuned"
+  ],
+  "neural_source": "korea_six_models_20261123/selection_locked.json",
+  "previously_seen_results": true,
+  "new_selection": false,
+  "protocol_sha256": "60196d42ad0544c303208ed39a591aaf752a66ee51a172071990811afcff658f"
+}

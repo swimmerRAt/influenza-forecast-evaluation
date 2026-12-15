@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "new_training": false,
+  "new_inference": false,
+  "model_selection": "fixed_local",
+  "corpus_systems": 69,
+  "seed": 0,
+  "n_fixed": 4690,
+  "n_restricted": 4410,
+  "n_excluded": 280,
+  "excluded_only_fold": "F2",
+  "excluded_input_spans_verified": true,
+  "input_and_checkpoint_hashes_verified": true,
+  "same_keys_targets_sd_across_models": true,
+  "independent_macro_aggregation_verified": true,
+  "earlier_control_results_reproduced": true,
+  "completed": "2026-12-03T01:24:36.133471+09:00"
+}

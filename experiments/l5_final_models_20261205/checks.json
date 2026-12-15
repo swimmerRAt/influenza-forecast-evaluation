@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "completed": "2026-12-05T16:28:03.027460+09:00",
+  "models": [
+    "PP-Former",
+    "Persistence",
+    "Ridge-AT",
+    "GBM-AT",
+    "PatchTST",
+    "TimeBridge",
+    "TimeMixer",
+    "ModernTCN",
+    "iTransformer",
+    "GBM-tuned"
+  ],
+  "n_full": 4690,
+  "n_restricted": 4410,
+  "n_excluded": 280,
+  "same_keys_targets_sd": true,
+  "mask_rebuilt_from_panel": true,
+  "constituent_prediction_hashes_verified": true,
+  "neural_ensembles_reconstructed": true,
+  "max_ensemble_difference": 8.526512829121202e-14,
+  "original_scores_reproduced": true,
+  "baseline_scores_reproduced": true,
+  "independent_aggregation_verified": true,
+  "new_training": false,
+  "new_inference": false,
+  "new_selection": false,
+  "main_rank_changed_models": 4,
+  "main_rank_reversal_pairs": 3
+}

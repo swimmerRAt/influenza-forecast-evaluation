@@ -1,0 +1,18 @@
+{
+  "archived_dependency_coverage": true,
+  "original_ili_feature_reconstruction": true,
+  "common_origins": 24,
+  "tensor_shape": [
+    1008,
+    16,
+    15
+  ],
+  "checkpoint_reproduction": true,
+  "complete_20_member_ensembles": true,
+  "same_targets_and_keys": true,
+  "finite_predictions": true,
+  "gbm_exact_fit_reproduction": true,
+  "protocol_sha256": "4f348d77cd7cc958cb2e21fdc6c4453dfee163b150d6c1ce4cda054ef1c5bf3a",
+  "panel_sha256": "3638ca54134204960374b19bcf88d29a241b166c38b0a535e209b1bf62fa3b95",
+  "release_manifest_sha256": "89e21c81dc5ff5c5be35e9d0d4ffd7ea28b71e3a449366ec45beaec047eb3744"
+}

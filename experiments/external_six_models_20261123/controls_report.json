@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "countries": [
+    {
+      "country": "TW",
+      "ages": 8,
+      "test_keys": 3360,
+      "cal_keys": 1664,
+      "val_keys": 1040,
+      "checks_passed": true
+    },
+    {
+      "country": "CH",
+      "ages": 5,
+      "test_keys": 2080,
+      "cal_keys": 1040,
+      "val_keys": 650,
+      "checks_passed": true
+    },
+    {
+      "country": "UK",
+      "ages": 1,
+      "test_keys": 416,
+      "cal_keys": 208,
+      "val_keys": 130,
+      "checks_passed": true
+    },
+    {
+      "country": "FR",
+      "ages": 1,
+      "test_keys": 416,
+      "cal_keys": 208,
+      "val_keys": 130,
+      "checks_passed": true
+    },
+    {
+      "country": "PT",
+      "ages": 1,
+      "test_keys": 416,
+      "cal_keys": 208,
+      "val_keys": 130,
+      "checks_passed": true
+    }
+  ],
+  "checks": [
+    "all five target countries excluded from both source corpora; source precedes tuning",
+    "disjoint chronological source raw dependencies and target split outcomes",
+    "cal/test perturbations cannot alter train/validation/source tensors or scalers",
+    "contemporaneous/future outcomes cannot alter delayed origin inputs",
+    "exact archived cal/test keys; variable target age counts; eight common features"
+  ]
+}

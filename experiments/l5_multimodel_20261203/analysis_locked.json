@@ -1,0 +1,20 @@
+{
+  "main": [
+    "PP-Former",
+    "Persistence",
+    "Ridge-AT",
+    "GBM-AT",
+    "PatchTST"
+  ],
+  "extra": [
+    "TimeBridge",
+    "TimeMixer",
+    "ModernTCN",
+    "iTransformer",
+    "GBM-tuned"
+  ],
+  "mode": "local",
+  "protocol_sha256": "a1ef959aed24a1ab9e05f83c5f2ab6011bee2ed3d0095458cb3e455c4a5ca723",
+  "created": "2026-12-03T01:39:04.789834+09:00",
+  "retrospective_followup": true
+}

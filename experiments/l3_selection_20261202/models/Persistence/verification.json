@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "model": "Persistence",
+  "points_per_mode": 4690,
+  "checks": [
+    {
+      "train_only_fit": true,
+      "candidates": 1,
+      "seed": 0
+    }
+  ],
+  "selection_sha256": "f9e1adb488e3f3217dc9e1882357fcf9002f9ea5fa407a305265e91747d25d0a",
+  "predictions_sha256": "b6a479aa65b16ff509776aefa42ab65ed1ca7036fc07fa6b2f0fdf92513a0e23"
+}

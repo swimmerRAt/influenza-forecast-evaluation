@@ -1,0 +1,64 @@
+{
+  "created": "2026-12-02T17:13:19.367980+09:00",
+  "source_manifest_sha256": "8eccfbb9dc0e0c272c3f56b2b975c1a8deab5dba22e7ca86d9557fcf478b126a",
+  "source_hashes_checked": 443,
+  "protocol_sha256": "709354c40ad6e150f92717ee4fa23bfd43edd91fbe19eb55cd89d6c873c4c674",
+  "code_sha256": "3f7409be5c3240b44e598225b3a85308bcfa2bb173766e2390594237ce546489",
+  "corpus_sha256": "796306faaa2450300fb55eaf545e64eb0f837ddbd30c35067117f41bc05296b7",
+  "corpus_audit": [
+    {
+      "fold": "F2",
+      "corpus_systems": 69,
+      "training_systems": 44,
+      "source_validation_systems": 4
+    },
+    {
+      "fold": "F3",
+      "corpus_systems": 69,
+      "training_systems": 61,
+      "source_validation_systems": 31
+    },
+    {
+      "fold": "F4",
+      "corpus_systems": 69,
+      "training_systems": 64,
+      "source_validation_systems": 39
+    },
+    {
+      "fold": "F5",
+      "corpus_systems": 69,
+      "training_systems": 66,
+      "source_validation_systems": 39
+    }
+  ],
+  "pp_default": {
+    "source": "big",
+    "corpus_systems": 69,
+    "candidates": [
+      "c0",
+      "c2",
+      "c4",
+      "c6"
+    ],
+    "seed": 0,
+    "calibration": false
+  },
+  "models": [
+    "PP-Former",
+    "PatchTST",
+    "TimeBridge",
+    "TimeMixer",
+    "ModernTCN",
+    "iTransformer",
+    "Ridge-AT",
+    "GBM-AT",
+    "GBM-tuned",
+    "Persistence"
+  ],
+  "primary_models": [
+    "PP-Former",
+    "Ridge-AT",
+    "GBM-AT",
+    "PatchTST"
+  ]
+}

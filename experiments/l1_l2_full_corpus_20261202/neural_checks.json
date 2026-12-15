@@ -1,0 +1,61 @@
+{
+  "passed": true,
+  "new_training": false,
+  "reused_separately_trained_protocols": true,
+  "pp_exact_two_big_arms_five_seeds": true,
+  "n_points": 4690,
+  "equal_keys_targets_sd": true,
+  "old_comparators_reproduced": true,
+  "pretraining_corpus_systems": 69,
+  "pretraining_country_regions": 59,
+  "eligible_source_windows_reconstruction": [
+    {
+      "fold": "F2",
+      "protocol": "P0_hindcast",
+      "eligible_systems": 44,
+      "windows": 15654
+    },
+    {
+      "fold": "F2",
+      "protocol": "P1b_realtime",
+      "eligible_systems": 44,
+      "windows": 15544
+    },
+    {
+      "fold": "F3",
+      "protocol": "P0_hindcast",
+      "eligible_systems": 66,
+      "windows": 17614
+    },
+    {
+      "fold": "F3",
+      "protocol": "P1b_realtime",
+      "eligible_systems": 66,
+      "windows": 17444
+    },
+    {
+      "fold": "F4",
+      "protocol": "P0_hindcast",
+      "eligible_systems": 69,
+      "windows": 20106
+    },
+    {
+      "fold": "F4",
+      "protocol": "P1b_realtime",
+      "eligible_systems": 69,
+      "windows": 19919
+    },
+    {
+      "fold": "F5",
+      "protocol": "P0_hindcast",
+      "eligible_systems": 69,
+      "windows": 22617
+    },
+    {
+      "fold": "F5",
+      "protocol": "P1b_realtime",
+      "eligible_systems": 69,
+      "windows": 22412
+    }
+  ]
+}
