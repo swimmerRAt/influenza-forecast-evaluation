@@ -49,7 +49,7 @@ about 200 MB:
 | Part | Content | How to get it |
 |---|---|---|
 | Repository | all code (`*.py`, `*.sh`), documentation, configurations, experiment records (`*.json`, `*.md`, `*.txt`), `results/` (tables, figure data, verification outputs), `reproduce/` | `git clone` |
-| Release asset `influenza-forecast-evaluation_v2_results-data.zip` | every `*.csv` and `*.csv.gz` under `experiments/` (archived forecasts with observed values, per-experiment result tables) | download from the release page and unpack at the repository root: `unzip influenza-forecast-evaluation_v2_results-data.zip -d .` |
+| Release asset `influenza-forecast-evaluation_v2_results-data.zip` | every `*.csv` and `*.csv.gz` under `experiments/` (archived forecasts with observed values, per-experiment result tables) | download from the release page and unpack at the repository root using the commands below |
 
 `MANIFEST.sha256` covers both parts; after unpacking the asset, `sha256sum -c MANIFEST.sha256`
 checks every file. Model weights are not distributed (see [Model weights](#model-weights)).
@@ -106,7 +106,11 @@ python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 # GPU: install the PyTorch wheel that matches your driver, e.g.
 # pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cu128
-unzip influenza-forecast-evaluation_v2_results-data.zip -d .   # release asset, see above
+# Run from the repository root; the ZIP contains a top-level repository folder.
+tmpdir=$(mktemp -d)
+unzip influenza-forecast-evaluation_v2_results-data.zip -d "$tmpdir"
+cp -R "$tmpdir/influenza-forecast-evaluation/." .
+rm -r "$tmpdir"
 ```
 
 The vendored official implementations and their small pure-Python dependencies are already in
@@ -134,10 +138,8 @@ python reproduce/make_result_mapping.py      # writes PAPER_RESULT_MAPPING.csv f
   point forecasts — persistence and neural forecasts, matched L2 forecasts, L3 single-seed and
   ensemble forecasts, L4 alarm thresholds and calibration, L5 evaluation-set masks — including the
   paired block-bootstrap intervals with the original seeds, and compares each value with the
-  manuscript and with the archived result file. Expected output: 112 of 115 values equal the
-  manuscript at its rounding; the other 3 are confidence limits whose unrounded value lies on a
-  rounding boundary (for example 0.145467, reported as 0.146 after rounding first to 4 and then to
-  3 decimals). They are listed, not adjusted. All recomputed values equal the archived result
+  manuscript and with the archived result file. Expected output: 115 of 115 values equal the
+  manuscript at its rounding. All recomputed values equal the archived result
   files (largest difference < 1e-14).
 * `reproduce_korea_figure1.py` re-runs the original analysis behind Table 3 (Korea) and Figure 1,
   including the paired block bootstrap and the 28-peak bootstrap, and compares the re-computed

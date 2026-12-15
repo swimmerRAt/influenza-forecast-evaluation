@@ -1,5 +1,5 @@
 """Recompute Table 2 (evaluation-design experiments L1-L5) and Appendix Tables A3-1 to A3-5, A9-1 and
-A9-6 from archived point forecasts, and compare every value with the submitted manuscript (v53).
+A9-6 from archived point forecasts, and compare every value with the submitted manuscript (v54).
 
 No model is trained and no archived file is modified. Every number is recomputed from point-level
 forecasts and observations with the original aggregation and bootstrap code and seeds:
@@ -170,9 +170,9 @@ def l2_neural(base):
     w['dd|PatchTST'] = w['delay|PatchTST'] - w['delay|PP-Former']
     ser = {c: (c, None) for c in w.columns if c.startswith(('delay|', 'dd|')) or c.endswith('|P0')}
     dr = {b: BL.boot(w, ser, b, seed=7600 + b) for b in [4, 8]}
-    rep = {'PP-Former': dict(p0=0.4358, p1=0.5379, d=0.102, lo4=0.059, hi4=0.146, lo8=0.058, hi8=0.147,
+    rep = {'PP-Former': dict(p0=0.4358, p1=0.5379, d=0.102, lo4=0.059, hi4=0.145, lo8=0.058, hi8=0.147,
                              rel=23.4, rlo=14.4, rhi=31.4),
-           'PatchTST': dict(p0=0.4920, p1=0.6213, d=0.129, lo4=0.070, hi4=0.195, lo8=0.074, hi8=0.203,
+           'PatchTST': dict(p0=0.4920, p1=0.6213, d=0.129, lo4=0.070, hi4=0.195, lo8=0.073, hi8=0.203,
                             rel=26.3, rlo=16.2, rhi=36.6)}
     for m in models:
         r = rep[m]
@@ -200,7 +200,7 @@ def l2_neural(base):
         check('Appendix Table A9-6', f'{m} relative increase %, 4-week CI upper', np.quantile(rel, .975), r['rhi'], 1, src)
     est = BL.macro(w, 'dd|PatchTST')
     check('Appendix Table A9-6 / A9 text', 'PatchTST minus PP-Former delay increase', est, 0.027, 3, src)
-    for b, lo, hi in [(4, -0.002, 0.060), (8, 0.003, 0.066)]:
+    for b, lo, hi in [(4, -0.002, 0.059), (8, 0.003, 0.066)]:
         x = dr[b]['dd|PatchTST'][0]
         check('Appendix Table A9-6 / A9 text', f'PatchTST minus PP-Former, {b}-week CI lower', np.quantile(x, .025), lo, 3, src)
         check('Appendix Table A9-6 / A9 text', f'PatchTST minus PP-Former, {b}-week CI upper', np.quantile(x, .975), hi, 3, src)
